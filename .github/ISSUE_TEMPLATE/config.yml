@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions about using the knowledge base
+    url: https://github.com/filnik/game-design/blob/main/docs/FAQ.md
+    about: Most setup and usage questions are answered in the FAQ.
+  - name: Report a security problem privately
+    url: https://github.com/filnik/game-design/security/advisories/new
+    about: Instructions hidden in a file or a skill, or a secret committed by mistake. See SECURITY.md.

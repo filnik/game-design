@@ -1,0 +1,30 @@
+# Analyses of your own products: local only
+workspace/*
+!workspace/README.md
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/.cc-writes/
+CLAUDE.local.md
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editors
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Temp
+*.tmp
+*.bak

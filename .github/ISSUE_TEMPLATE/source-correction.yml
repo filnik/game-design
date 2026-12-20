@@ -1,0 +1,32 @@
+name: Source correction
+description: A statement in the knowledge base is wrong, outdated or badly sourced.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: Path of the file, for example topics/ethics/03-loot-boxes-and-monetization-law.md
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: What the file says
+      description: Copy the sentence or describe it.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What is correct
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A source you have opened, with a link, or a book with the page. For a legal statement, give the jurisdiction and the date of the source.
+    validations:
+      required: true

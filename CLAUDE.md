@@ -1,0 +1,144 @@
+# Game Design & Gamification KB
+
+## What is this project
+
+An open-source knowledge base that turns Claude Code into a game design and gamification consultant. It serves two
+jobs: structuring video games (concept, core loop, systems, balance, playtesting) and gamifying ordinary applications
+(habit, learning, fitness, B2B tools) with Octalysis, Self-Determination Theory, the Fogg Behavior Model, HEXAD and
+related frameworks, with ethics checked at every step.
+
+The repository is public. Never put private project material in tracked files: work on a user's own product goes to
+`workspace/` (gitignored) unless the user asks to write it into that product's repository.
+
+## Core rules
+
+1. **Read before answering.** Start from `synthesis/` and the decision matrix, then read the topic files the question
+   needs. Never answer from memory alone.
+2. **Proportion.** Rate every recommendation against the kind of product with `playbook/01-proportion-matrix.md`: a
+   B2B tool does not need leaderboards, a cozy game does not need a battle pass.
+3. **Motivation before mechanics.** Name the behavior or experience the design serves, and the player or user need
+   behind it, before proposing points, badges or loops.
+4. **Ethics is part of the design.** Run the black-hat and dark-pattern checks in `topics/ethics/` on every proposal,
+   and say plainly when a mechanic exploits users, targets minors or touches loot-box law.
+5. **Evidence over folklore.** Say how strong the evidence is. Never invent a statistic, a study or a company result.
+6. **Write in English** in the knowledge-base files of this repository. Answer the user in their own language, and
+   write skill output (in `workspace/` or in the user's repository) in that language too, unless the user asks otherwise.
+
+## Skills
+
+Three local skills in `.claude/skills/` run the playbook. They work from this repository: pass the path or the
+description of the product or game.
+
+| Skill | What it does | Procedure |
+|---|---|---|
+| `/game-design [question]` | Answers one question from the knowledge base, with sources and evidence strength | `synthesis/decision-matrix.md` |
+| `/gamify [product] [--audit]` | Designs the gamification of a non-game product, or audits the one it has | `playbook/02-gamify-procedure.md` |
+| `/game-concept [idea] [--review]` | Turns a game idea into a concept, or reviews an existing design | `playbook/04-game-concept-procedure.md` |
+
+Their output goes to `workspace/<product-slug>/` (gitignored), or to the product's own repository when the user asks.
+
+## Writing new content
+
+Follow `docs/authoring-guide.md`: templates, sourcing rules, quotation limits, the shared hypothetical examples.
+
+## File map
+
+```
+synthesis/
+  game-design.md                      # Learning paths and map of the game design topics
+  gamification.md                     # Learning paths and map of the gamification topics
+  decision-matrix.md                  # "I need X" → which file to read
+
+topics/
+  gamification/
+    01-octalysis.md                   # Yu-kai Chou: 8 Core Drives, white/black hat, left/right brain, levels
+    02-player-journey-and-game-thinking.md  # Discovery→Endgame phases, Amy Jo Kim's Game Thinking
+    03-hexad-user-types.md            # Marczewski: HEXAD, RAMP, periodic table of elements
+    04-werbach-6d-and-player-centered-design.md  # Werbach & Hunter DMC and 6D, Kumar's Player Centered Design
+    05-hook-model.md                  # Nir Eyal: trigger, action, variable reward, investment; manipulation matrix
+    06-fogg-behavior-model.md         # BJ Fogg: B=MAP, prompts, Tiny Habits, Behavior Grid
+    07-gamification-elements-catalog.md  # Points, badges, leaderboards, streaks, quests, levels… when each works
+    08-meaningful-gamification-and-critiques.md  # Nicholson's RECIPE, Deterding, Bogost, overjustification critics
+    09-gamification-for-learning-and-behavior-change.md  # Kapp, McGonigal, Landers, serious games, health
+  psychology/
+    01-self-determination-theory.md   # Deci & Ryan, CET, PENS (Rigby)
+    02-flow-and-challenge.md          # Csikszentmihalyi, flow channel, dynamic difficulty
+    03-reinforcement-and-variable-rewards.md  # Schedules, reward prediction error, compulsion
+    04-behavioral-economics-for-engagement.md  # Endowed progress, goal gradient, loss aversion, fresh start…
+    05-player-motivation-models.md    # Bartle, Yee, Quantic Foundry, Lazzaro, LeBlanc's kinds of fun
+    06-gamification-evidence.md       # Meta-analyses: what works, for whom, novelty effects
+  game-design/
+    foundations/
+      01-mda.md                       # Mechanics-Dynamics-Aesthetics and its critiques
+      02-schell-lenses.md             # The Art of Game Design: tetrad, key lenses
+      03-koster-theory-of-fun.md      # Fun as learning, grammar of gameplay
+      04-fullerton-playcentric-design.md  # Formal and dramatic elements, iterative process
+      05-rules-of-play-meaningful-play.md  # Salen & Zimmerman, magic circle, Suits
+      06-interesting-choices.md       # Sid Meier, Burgun, decision quality, dominant strategies
+      07-skill-atoms-loops-and-arcs.md  # Dan Cook: skill atoms, loops and arcs
+      08-pillars-and-player-fantasy.md  # Design pillars, player fantasy, vision statements
+    systems/
+      01-core-loops.md                # Loops at every time scale, compulsion-loop critique
+      02-progression-and-pacing.md    # Power, skill, content progression; difficulty curves; meta-progression
+      03-economy-design.md            # Sources and sinks, currencies, Machinations
+      04-balance.md                   # Schreiber & Romero, cost curves, feedback loops, snowballing
+      05-randomness-and-uncertainty.md  # Input vs output randomness, Costikyan, displayed probabilities
+      06-opponent-ai-design.md        # Designing AI opponents and personalities for players, not for winning
+      07-social-and-multiplayer.md    # Cooperation, competition, guilds, asynchronous play
+      08-monetization-and-live-ops.md # Premium, F2P, battle passes, ads, live events
+    craft/
+      01-level-design.md              # Kishōtenketsu, teach-test-twist, spatial design, map design
+      02-onboarding-and-tutorials.md  # Teaching through play, first session, app parallels
+      03-game-feel-and-juice.md       # Swink, juice, feedback
+      04-narrative-design.md          # Embedded and emergent narrative, ludonarrative dissonance
+      05-ux-and-accessibility.md      # Hodent's Gamer's Brain, game accessibility guidelines
+      06-playtesting-and-metrics.md   # Playtest methods, telemetry, retention metrics
+      07-design-documents.md          # GDD, one-page designs, pitch docs
+      08-prototyping-and-scope.md     # Paper prototypes, vertical slice, finding the fun, finishing
+    genres/
+      01-strategy-and-4x.md           # 4X, grand strategy, turn-based tactics
+      02-roguelikes-and-roguelites.md
+      03-puzzle.md
+      04-casual-mobile-idle-and-quiz.md
+      05-narrative-and-choice.md
+  ethics/
+    01-dark-patterns.md               # Dark patterns in games and apps, regulators' definitions
+    02-ethical-gamification.md        # White/black hat limits, autonomy, exits, streak anxiety
+    03-loot-boxes-and-monetization-law.md  # Rules by jurisdiction, dated
+    04-minors-and-wellbeing.md        # Age-appropriate design, gaming disorder, healthy engagement
+  resource-index.md                   # Every file and source with its review date
+
+gallery/
+  apps/                               # 12 app case studies
+    01-duolingo.md  02-strava.md  03-habitica.md  04-forest.md  05-stack-overflow.md
+    06-foursquare-and-swarm.md  07-robinhood.md  08-khan-academy.md  09-apple-fitness-activity-rings.md
+    10-linkedin-profile-strength.md  11-zombies-run.md  12-salesforce-trailhead.md
+  games/                              # 12 game case studies
+    01-slay-the-spire.md  02-into-the-breach.md  03-civilization.md  04-crusader-kings.md  05-polytopia.md
+    06-stardew-valley.md  07-hades.md  08-celeste.md  09-clash-royale.md  10-pokemon-go.md  11-balatro.md
+    12-reigns.md
+
+playbook/
+  01-proportion-matrix.md             # Product kind → essential, recommended, overkill, avoid
+  02-gamify-procedure.md              # Steps of a gamification design
+  03-gamification-checklist.md        # GAM-01…: audit items
+  04-game-concept-procedure.md        # Steps from idea to concept document
+  05-game-design-checklist.md         # GD-01…: review items
+  templates/                          # Gamification brief, Octalysis scorecard, one-page design, concept doc,
+                                      # playtest plan
+
+docs/
+  authoring-guide.md                  # How files are written
+  README.md                           # Index of the user guide and the developer docs
+  guide/                              # getting-started, skills, reading-the-knowledge-base
+  developers/maintaining.md           # Structure, adding files, review cycle, testing the skills
+  FAQ.md
+
+scripts/check_kb.py                   # Template, link and quotation checks: run before every commit
+.github/                              # CI running check_kb.py, Dependabot, issue forms
+SECURITY.md                           # Private reporting of prompt injection or committed secrets
+
+workspace/                            # Gitignored: output of the skills on the user's own products
+
+.claude/skills/                       # game-design, gamify, game-concept
+```

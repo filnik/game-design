@@ -1,0 +1,26 @@
+name: New file proposal
+description: Propose a new topic or case study before writing it, so work is not duplicated.
+title: "New file: "
+labels: [new-file]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Proposed path
+      description: For example topics/game-design/genres/06-cozy-and-life-sim.md
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What it covers and why it is missing
+      description: Which question it answers that the current files do not.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Three sources
+      description: Primary sources you have opened (papers, books with the page, official pages, talks).
+    validations:
+      required: true

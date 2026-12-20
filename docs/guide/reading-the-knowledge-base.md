@@ -7,25 +7,25 @@ The files are plain Markdown. You can read them on GitHub, in an editor, or thro
 | Layer | Folder | Read it when |
 |---|---|---|
 | Synthesis | [synthesis/](../../synthesis/) | You start: maps of each domain, learning paths, the decision matrix |
-| Topics | [topics/](../../topics/) | You need the idea, how to apply it, the evidence and the mistakes for one framework or system |
-| Gallery | [gallery/](../../gallery/) | You want a real product: what it did, what worked, what drew criticism, what transfers |
+| Topics | [topics/](../../topics/) | You need a procedure for a framework, genre, design system, or release decision, with evidence and common mistakes |
+| Gallery | [gallery/](../../gallery/) | You want a real example from 16 app cases or 15 game cases, with evidence, criticism, and lessons to transfer |
 | Playbook | [playbook/](../../playbook/) | You design or audit: the proportion matrix, procedures, checklists, templates |
 
-The [resource index](../../topics/resource-index.md) lists every file with its review date and the books and papers
-cited across files.
+The [resource index](../../topics/resource-index.md) lists topics and case studies with their review dates and
+source counts. It also lists books and papers cited across files.
 
 ## Finding the right file
 
 Start from the [decision matrix](../../synthesis/decision-matrix.md). It has one row per symptom or task, such as
-"nobody uses feature X" or "players feel cheated by randomness", and the files to read, in order. Its second table
-compares frameworks that compete for the same job, with when to use each.
+"nobody uses feature X", "design or audit retail loyalty", or "prototype an action platformer", with the files
+to read in order. The final table compares frameworks that address related decisions.
 
 For a broader route, the two synthesis files have learning paths:
 
-- [gamification](../../synthesis/gamification.md): "Gamify my app", "Fix a feature nobody uses", "Is this ethical and
-  legal?"
-- [game design](../../synthesis/game-design.md): "My first game concept", "Design a turn-based strategy game",
-  "Balance an economy"
+- [Gamification learning paths](../../synthesis/gamification.md#learning-paths) cover a first design, feature
+  diagnosis, retail loyalty, newcomer support, and shared streaks.
+- [Game design learning paths](../../synthesis/game-design.md#learning-paths) cover a first concept, genre-specific
+  prototypes, system balance, playtesting, and commercial release.
 
 ## How a topic file reads
 

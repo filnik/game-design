@@ -1,8 +1,8 @@
 ---
 name: game-concept
-description: Turns a video game idea into a concept with this knowledge base, or reviews an existing game design. A concept covers player fantasy, pillars, target aesthetics, the core loop at three time scales, the key systems (progression, economy, balance, randomness, opponent AI, social), genre conventions and differentiation, onboarding, monetization and ethics, risks, and a prototype and playtest plan; it is written as a one-page design and a concept document. With --review it checks a design document or a game repository against the GD checklist. Use for "/game-concept", "/game-concept --review", "I have an idea for a game", "help me design my game", "review my GDD", "is my core loop fun", "the late game of my strategy game is boring", and Italian requests such as "ho un'idea per un gioco" or "rivedi il design del mio gioco". Not for gamifying a non-game app (gamify) or a single theory question (game-design).
+description: Turns a video game idea into a concept with this knowledge base, or reviews an existing game design. A concept covers player fantasy, pillars, target aesthetics, the core loop at three time scales, the key systems (progression, economy, balance, randomness, opponent AI, social), genre conventions and differentiation, onboarding, monetization and ethics, risks, and a prototype and playtest plan; it is written as a one-page design and a concept document. With --review it checks a design document or a game repository against the GD checklist. Use for "/game-concept", "/game-concept --review", "I have an idea for a game", "help me design my game", "review my GDD", "is my core loop fun", "the late game of my strategy game is boring", and Italian requests such as "ho un'idea per un gioco" or "rivedi il design del mio gioco". Also for a minigame or other playable part inside a non-game app when the deliverable is that playable experience ("design a minigame inside my app"). Not for gamifying a non-game app's behavior (gamify) or a single theory question (game-design).
 user-invocable: true
-argument-hint: [idea, design document or game repo path] [--review] [--out PATH]
+argument-hint: "[idea, design document or game repo path] [--review] [--out PATH]"
 allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch
 ---
 
@@ -17,6 +17,10 @@ Paths are relative to the repository root, the folder that holds `CLAUDE.md`.
 - **Concept mode** (default): from an idea to a concept.
 - **Review mode** (`--review`): review an existing design. The user may name a focus (the economy, the AI, the first
   session): then review that area in depth and the rest only for blocking problems.
+- **Playable part of an app.** For a minigame or other playable component inside an app, lead with this skill when
+  the user asks for a concept or review of that component. When the app's behavior changes access to the game or its
+  stakes, use `playbook/01-proportion-matrix.md#apps-with-a-playable-game` to apply the relevant parts of
+  `playbook/02-gamify-procedure.md` to the host app, and record that review in the game document.
 - `--out PATH`: where to write the result. Default: `workspace/<game-slug>/` in this repository, which is gitignored.
   Write into the game's own repository only when the user asks for it.
 
@@ -41,6 +45,9 @@ Paths are relative to the repository root, the folder that holds `CLAUDE.md`.
   targets the riskiest assumption about fun.
 - **Ethics and monetization.** Run the gate in `topics/ethics/`: energy systems, loot boxes, pay-to-win and anything
   aimed at children are flagged with the law that applies as of the files' review date.
+- **Commercial release.** When the concept includes a commercial launch, apply
+  `topics/game-design/craft/09-indie-production-and-release.md` and the “Release check” in
+  `playbook/04-game-concept-procedure.md#release-check` at the matching step.
 
 ## Questions to the user
 

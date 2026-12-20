@@ -24,7 +24,7 @@ hypotheses. They help decide what to observe and which downsides to check.
 | **Badges and achievements.** An achievement records a milestone or feat. A badge can display it and recognize skill or contribution. Accomplishment and Social Influence, with potential competence and relatedness. | Make the criterion specific and the artifact optional to display. Use achievements to signal distinct kinds of mastery or contribution. | Trivial or overlapping criteria create clutter. Public badges can make private learning or sensitive activity visible. | Hamari's marketplace field study (2017) found higher activity in the post-badge cohort. The groups used the site in different periods. Sailer et al. (2017) included badges in a bundle associated with competence. |
 | **Levels.** A discrete stage makes progression legible and sets expectations for the next challenge. Accomplishment, with potential competence. | Link level changes to new challenges or demonstrated readiness. If levels measure cumulative participation, name them accordingly and explain the next threshold. | Players can grind easy actions through an XP threshold. A stage can then suggest readiness the player has yet to demonstrate. | Mekler et al. (2017) tested levels in a short task. That study offers limited evidence about multi-session mastery. |
 | **Progress bars and completion meters.** Visible distance to a goal helps people plan and can focus effort near completion. Accomplishment, with potential competence feedback. | Use a real endpoint and explain the denominator and remaining steps. Show actual status in text as well as visually. If work varies in effort, use milestones or an explicit estimate. | Fake starting progress, shifting totals and equal weighting for unequal steps can mislead. A full bar can be mistaken for mastery. | Kivetz, Urminsky and Zheng (2006) found goal-proximity effects in reward programs. This is adjacent evidence, with limited bearing on usability of a particular meter. |
-| **Streaks.** A run of completed opportunities gives continuity a visible form. Accomplishment can support competence, while Loss and Avoidance can add pressure. | Count the cadence the user chooses. A freeze preserves continuity during a planned or missed opportunity. Repair offers a way to resume after a break. Keep both legible in the log and leave total progress visible. | A daily count can encourage meaningless check-ins, anxious participation or quitting after a break. Charging for recovery makes that pressure part of the business model. | Silverman and Barasch (2023) found that showing a broken versus intact streak affected subsequent participation. A repair option reduced the difference in their experiment. |
+| **Streaks.** A run of completed opportunities gives continuity a visible form. Accomplishment can support competence, while Loss and Avoidance can add pressure. | Count the cadence the user chooses. A freeze arranged in advance protects continuity through an eligible missed opportunity. Repair addresses a streak that has already broken. Offer a fresh start with prior work still available. [Participant control](../ethics/02-ethical-gamification.md) | A daily count can encourage meaningless check-ins, anxious participation or quitting after a break. Charging for recovery makes that pressure part of the business model. | Silverman and Barasch (2023) found that showing a broken versus intact streak affected subsequent participation. A repair option reduced the difference in their experiment. |
 
 ### Comparison and social play
 
@@ -56,6 +56,21 @@ Choose the comparison group before choosing the leaderboard layout.
 | **Collections.** Related items invite discovery and set completion. Ownership, Curiosity and Accomplishment, with potential competence when a set reflects learning or exploration. | Give the set a recognizable theme and clear boundaries. Show known ways to obtain items and allow a collection to remain incomplete. | Forced scarcity, unreachable entries and punitive duplicate drops turn exploration into grind. | Gao, Huang and Simonson (2014) found that initial possession affected adoption of collection goals in consumer experiments. This is adjacent evidence. |
 | **Mystery rewards.** A surprise makes the payoff uncertain. Unpredictability and Curiosity can add interest. There is no inherent SDT need benefit. | Use bounded, optional surprises with low stakes and a reliable core outcome. Show what can vary and provide a clear stopping point. | Repeated paid chances, uncertain progress and escalating scarcity can encourage spending or play beyond intent. | Shen, Fishbach and Hsee (2015) found uncertainty increased investment under a process-focused condition. The experiments do not establish long-term benefit or safety. |
 
+Choose the goal and its feedback together. Locke and Latham's (2002) research synthesis distinguishes
+learning a strategy from applying an established one. Calibrate difficulty against observed attempts and
+available resources. Ask users to explain the goal and say whether they want to pursue it. Use progress and
+error patterns to adjust difficulty or add practice.
+
+| What the user can do now | Goal to set | Feedback to give |
+| --- | --- | --- |
+| The task is new or complex and the user still needs a strategy. | Set a learning goal such as trying a new strategy and explaining when it works. Scale the challenge with examples, hints, or simpler cases. | Identify which step worked or stalled. Offer a specific action to try and a chance to retry. |
+| The method is familiar and the user has the skills and resources to apply it. | Set a specific, challenging performance goal with a quality condition. Use baseline attempts to tune difficulty, and revisit it if errors rise or the goal requires shortcuts. | Show the gap to the criterion, identify a correctable cause where the evidence supports it, and give the next action. |
+
+Kluger and DeNisi's (1996) meta-analysis found that feedback helped on average and reduced performance in
+some studies. Feedback was less effective when it directed attention toward the self and away from the task.
+If a public score draws attention to status, test a private cue tied to a correctable action and check
+whether users can apply it in the next attempt.
+
 ### SAPS reward options
 
 Gabe Zichermann and Christopher Cunningham's *Gamification by Design* (2011) uses **SAPS** to categorize
@@ -84,8 +99,9 @@ ordering as a priority list.
    or change the criterion. Check whether people with less time, fewer resources or different accessibility
    needs face an unfair cost.
 5. **Compare with plain functionality.** Judge the intended outcome and watch task quality, opt-outs,
-   workload and perceived pressure. Track who benefits and who leaves. Retest after the novelty wears off
-   and after optional incentives are paused.
+   workload and perceived pressure. Track who benefits and who leaves. Compare early and later effects
+   under comparable exposure to test for novelty decay. Measure again after optional incentives end where
+   feasible. [Gamification evidence](../psychology/06-gamification-evidence.md#measure-time-value-and-harm)
 
 ## Worked example
 
@@ -98,6 +114,11 @@ underlying outcome is recall and appropriate use in an unfamiliar context.
 - Offer an optional conversation challenge with a choice of scenarios. A badge can record successful
   retrieval in different situations. Leave the badge private by default and let learners attempt the
   underlying exercises independently.
+- During the challenge, ask a learner who is new to clarifying meaning to try a rephrasing strategy and
+  explain when it helps. Give private feedback on the wording and invite a retry with a concrete next step,
+  such as replacing the unknown word with a description. Once the learner can use the strategy without
+  hints, raise the standard to resolving a misunderstanding in an unfamiliar conversation. Adjust scenario
+  difficulty using comprehension and successful clarification.
 - Compare with the same exercises and feedback without the meter or badge. Check delayed recall on new
   prompts, whether people repeatedly choose easy phrases, and whether progress changes make sense to
   learners.
@@ -146,12 +167,14 @@ feedback and recovery paths priority over optional rewards.
 - Yu-kai Chou, [*The Octalysis Framework*](https://yukaichou.com/gamification-examples/octalysis-gamification-framework/) (reviewed December 2026) — core drives and black-hat classification.
 - Elisa D. Mekler, Florian Brühlmann, Alexandre N. Tuch and Klaus Opwis, [*Towards Understanding the Effects of Individual Gamification Elements on Intrinsic Motivation and Performance*](https://www.sciencedirect.com/science/article/pii/S0747563215301229) (2017, *Computers in Human Behavior*, DOI 10.1016/j.chb.2015.08.048) — controlled comparison of points, levels and leaderboards.
 - Michael Sailer, Jan Ulrich Hense, Sarah Katharina Mayr and Heinz Mandl, [*How Gamification Motivates*](https://www.sciencedirect.com/science/article/pii/S074756321630855X) (2017, *Computers in Human Behavior*, DOI 10.1016/j.chb.2016.12.033) — randomized configurations and psychological needs.
-- Juho Hamari, [*Do Badges Increase User Activity?*](https://researchportal.tuni.fi/en/publications/do-badges-increase-user-activity-a-field-experiment-on-the-effect/) (2017, *Computers in Human Behavior*, DOI 10.1016/j.chb.2015.03.036) — marketplace field study using sequential cohorts.
+- Juho Hamari, [*Do Badges Increase User Activity?*](https://doi.org/10.1016/j.chb.2015.03.036) (2017, *Computers in Human Behavior*) — marketplace field study using sequential cohorts.
 - Richard N. Landers, Kristina N. Bauer and Rachel C. Callan, [*Gamification of Task Performance With Leaderboards*](https://www.sciencedirect.com/science/article/pii/S0747563215300868) (2017, *Computers in Human Behavior*, DOI 10.1016/j.chb.2015.08.008) — goal-setting experiment.
 - Li et al., [*The Use of Leaderboards in Education*](https://onlinelibrary.wiley.com/doi/10.1111/jcal.13077) (2024, *Journal of Computer Assisted Learning*, DOI 10.1111/jcal.13077) — systematic review of designs and responses in higher education.
-- Ran Kivetz, Oleg Urminsky and Yuhuang Zheng, [*The Goal-Gradient Hypothesis Resurrected*](https://journals.sagepub.com/doi/full/10.1509/jmkr.43.1.39) (2006, *Journal of Marketing Research*, DOI 10.1509/jmkr.43.1.39) — reward-goal proximity.
+- Ran Kivetz, Oleg Urminsky and Yuhuang Zheng, [*The Goal-Gradient Hypothesis Resurrected*](https://journals.sagepub.com/doi/abs/10.1509/jmkr.43.1.39) (2006, *Journal of Marketing Research*, DOI 10.1509/jmkr.43.1.39) — reward-goal proximity.
 - Jackie Silverman and Alixandra Barasch, [*On or Off Track: How (Broken) Streaks Affect Consumer Decisions*](https://academic.oup.com/jcr/article/49/6/1095/6623414) (2023, *Journal of Consumer Research*, DOI 10.1093/jcr/ucac029) — experiments on logged streaks and repair.
 - Michael Sailer and Lisa Homner, [*The Gamification of Learning: A Meta-Analysis*](https://link.springer.com/article/10.1007/s10648-019-09498-w) (2020, *Educational Psychology Review*, DOI 10.1007/s10648-019-09498-w) — educational outcomes and possible moderators.
 - Benedikt Wisniewski, Klaus Zierer and John Hattie, [*The Power of Feedback Revisited*](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.03087/full) (2020, *Frontiers in Psychology*, DOI 10.3389/fpsyg.2019.03087) — meta-analysis of educational feedback.
 - Leilei Gao, Yanliu Huang and Itamar Simonson, [*The Influence of Initial Possession Level on Consumers' Adoption of a Collection Goal*](https://journals.sagepub.com/doi/pdf/10.1509/jm.13.0475) (2014, *Journal of Marketing*, DOI 10.1509/jm.13.0475) — experiments on collection goals.
 - Luxi Shen, Ayelet Fishbach and Christopher K. Hsee, [*The Motivating-Uncertainty Effect*](https://academic.oup.com/jcr/article-abstract/41/5/1301/2962097) (2015, *Journal of Consumer Research*, DOI 10.1086/679418) — experiments on uncertainty and pursuit.
+- Edwin A. Locke and Gary P. Latham, [*Building a Practically Useful Theory of Goal Setting and Task Motivation*](https://doi.org/10.1037/0003-066X.57.9.705) (2002, *American Psychologist*) — secondary synthesis on goal difficulty, commitment, and learning goals.
+- Avraham N. Kluger and Angelo DeNisi, [*The Effects of Feedback Interventions on Performance*](https://doi.org/10.1037/0033-2909.119.2.254) (1996, *Psychological Bulletin*) — secondary evidence from a meta-analysis and a proposed theory of how feedback directs attention.

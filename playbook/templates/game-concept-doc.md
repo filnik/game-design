@@ -11,7 +11,7 @@
 - **Intended audience** — <genre familiarity, context, access needs and motivation evidence or hypothesis>.
 - **Target MDA aesthetics** — <experience and the moment it should emerge, desired dynamic and enabling rule>.
 
-[MDA](../../topics/game-design/foundations/01-mda.md) · [Player motivation models](../../topics/psychology/05-player-motivation-models.md)
+[MDA](../../topics/game-design/foundations/01-mda.md) · [Player motivation models](../../topics/psychology/05-player-motivation-models.md) · [UX and accessibility](../../topics/game-design/craft/05-ux-and-accessibility.md) · [Playtest recruitment](../../topics/game-design/craft/06-playtesting-and-metrics.md#observe-play-without-giving-away-the-answer)
 
 ## Pillars
 
@@ -43,9 +43,9 @@ List the smallest shippable scope and what to defer. Link to the owning specs or
 
 | Convention and relevant precedent | Expectation served | Keep, alter, or omit | How to test the distinctive experience |
 | --- | --- | --- | --- |
-| <genre guide and case study> | <expectation> | <reason and transfer conditions> | <player choice, reaction, or behavior> |
+| <genre guide and precedent for this design problem> | <expectation> | <reason and transfer conditions> | <player choice, reaction, or behavior> |
 
-[Design pillars](../../topics/game-design/foundations/08-pillars-and-player-fantasy.md)
+[Choose a genre guide and precedent](../../playbook/04-game-concept-procedure.md#5-check-conventions-and-differentiation) · [Design pillars](../../topics/game-design/foundations/08-pillars-and-player-fantasy.md)
 
 ## Onboarding and first session
 
@@ -53,13 +53,15 @@ List the smallest shippable scope and what to defer. Link to the owning specs or
 
 ## Monetization and ethics
 
-Record the business model and matrix fit. Trace ordinary free and paid paths, access for minors, promises of fair play, costs, and the impact of absence or refusing an offer. [Monetization and live ops](../../topics/game-design/systems/08-monetization-and-live-ops.md)
+Record the business model and [matrix fit](../../playbook/01-proportion-matrix.md). Apply the [ethics gate and approval rule](../../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) to the playable design. [Monetization and live ops](../../topics/game-design/systems/08-monetization-and-live-ops.md) · [Ethical gamification](../../topics/ethics/02-ethical-gamification.md)
 
 | Mechanic and fit | Risk, affected players, and evidence | Gate status | Fix or verification, owner, and scope decision |
 | --- | --- | --- | --- |
 | <mechanic and matrix rating> | <path, pressure, age or market flag, dated sources where applicable> | <pass, fail, or pending> | <change or hold> |
 
 [Dark patterns](../../topics/ethics/01-dark-patterns.md) · [Minors and wellbeing](../../topics/ethics/04-minors-and-wellbeing.md) · [Loot-box law](../../topics/ethics/03-loot-boxes-and-monetization-law.md)
+
+**Release status** — <market and storefront entries, declarations, rating route and result, review status, reassessment trigger and owner>. [Release check](../../playbook/04-game-concept-procedure.md#release-check)
 
 ## Risks and prototype plan
 

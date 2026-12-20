@@ -71,6 +71,15 @@ compelling the framing feels.
    classrooms, account for differences in authority and opportunities to participate. Define what you will
    revise or remove if participation rises while objective performance or user wellbeing worsens.
 
+For behavior change, use **COM-B** at step 2. Check physical and psychological capability, physical and
+social opportunity, and reflective and automatic motivation. The **Behaviour Change Wheel** (Michie, van
+Stralen and West, 2011) links that diagnosis to intervention functions. For example, training fits a skill
+gap, while changing the environment can create an opportunity to act. Choose the function that addresses
+the observed barrier and then name the active components using the **Behavior Change Technique Taxonomy
+v1 (BCTTv1)** (Michie et al., 2013). At steps 4 and 5, record the technique, channel, timing, frequency, and
+actual exposure in each arm. The taxonomy makes the comparison reproducible. Use independent outcome
+evidence to judge efficacy or support health claims.
+
 ### What transfers to consumer apps
 
 | Setting | What to borrow | Transfer condition |
@@ -98,12 +107,21 @@ handled the new wording. Treat progress views and retries as process measures.
 
 ### Habit-tracking app for daily exercise
 
-A person wants to be active regularly and has trouble getting back to a routine after travel. Let them
-choose an activity, connect it to an ordinary cue and pick a way to resume after a break. Offer an optional
-accountability partner who sends encouragement, with control over what data is shared. Compare with a
-baseline that includes the same goal and activity log. Look for activity on eligible days, resumption after
-a missed opportunity and continuation once social prompts pause. Distinguish reported activity from opening
-the app.
+A person wants to be active regularly and has trouble returning after travel. Check whether they can do
+their chosen activity (capability), have an accessible place and time (opportunity), and still want to
+resume but have lost the routine that used to cue them (motivation). If there is a feasible, valued action
+and the barrier is a lost cue, compare the same plan and activity log with and without an optional reminder.
+
+| Technique (Michie et al., 2013) | Active control | Treatment |
+| --- | --- | --- |
+| Action planning | At setup, choose the activity, when and where to do it, and a fallback for disruptions. The plan stays editable. | Same plan and setup. |
+| Self-monitoring of behavior | Keep an activity log available at each planned opportunity. Show the person their own entries. | Same log and view. |
+| Prompts/cues | No added app cue for activity. The person can still use their usual cues. | Offer a push reminder at the agreed opportunity if opted in, at most once per planned session. Record sends and honor pauses and changed plans. |
+
+Measure completed activity on eligible days and resumption after a missed opportunity, using the same
+activity measure in each arm independently of reminder opens. Repeat the measure after reminders end and
+check unwanted prompts and pressure to exercise. The comparison estimates the effect of offering the
+reminder alongside planning and self-monitoring.
 
 ## Evidence and limits
 
@@ -185,3 +203,5 @@ the app.
 - Michael Sailer and Lisa Homner, [*The Gamification of Learning: A Meta-Analysis*](https://link.springer.com/article/10.1007/s10648-019-09498-w) (2020, *Educational Psychology Review*, DOI 10.1007/s10648-019-09498-w) — educational outcomes and study quality.
 - Pieter Wouters, Christof van Nimwegen, Herre van Oostendorp and Erik D. van der Spek, [*A Meta-Analysis of the Cognitive and Motivational Effects of Serious Games*](https://research-portal.uu.nl/en/publications/a-meta-analysis-of-the-cognitive-and-motivational-effects-of-seri/) (2013, *Journal of Educational Psychology*, DOI 10.1037/a0031311) — learning, retention and motivation.
 - Traci Sitzmann, [*A Meta-Analytic Examination of the Instructional Effectiveness of Computer-Based Simulation Games*](https://onlinelibrary.wiley.com/doi/10.1111/j.1744-6570.2011.01190.x) (2011, *Personnel Psychology*, DOI 10.1111/j.1744-6570.2011.01190.x) — training outcomes, comparison conditions and publication bias.
+- Susan Michie, Maartje M. van Stralen and Robert West, [*The Behaviour Change Wheel*](https://doi.org/10.1186/1748-5908-6-42) (2011, *Implementation Science*) — COM-B and intervention functions.
+- Susan Michie et al., [*The Behavior Change Technique Taxonomy (v1)*](https://doi.org/10.1007/s12160-013-9486-6) (2013, *Annals of Behavioral Medicine*) — consensus taxonomy for specifying active components.

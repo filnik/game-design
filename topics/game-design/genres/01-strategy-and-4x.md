@@ -62,11 +62,15 @@ Record when a player first believes the result is settled, what remaining choice
 
 As of December 2026, Midjiwan's mobile listing for *The Battle of Polytopia* describes offline play, a range of map sizes, and the Perfection, Domination, and Creative modes (Midjiwan, Google Play). Compact maps shrink the area a player must inspect between actions. Separate modes give players a way to choose the kind of commitment they want before starting. Measure return time and orders per turn in your own game before setting a campaign length.
 
+Write an information contract for each fact that can change a decision. Specify who may know it, how they learn it, when it ages, and whether allies can share it. Apply that contract to map layers, advisor messages, forecasts, and rival policies. The *Civilization V* manual (2K Games, 2010) distinguishes currently visible terrain from revealed terrain outside sight and terrain yet to be explored. A game with diplomacy can also give reports their own status and provenance.
+
 ### Specify what the opponent is for
 
 Choose the experience each opponent should support, such as a credible rival for a score race, a predictable diplomatic partner under pressure, or a tactical adversary the player can read. Define what it sees, its priorities, how it signals intent, and which actions it can take. State any difficulty bonuses or information asymmetries. Hidden advantages are particularly damaging when they undermine the rules players are learning to reason with.
 
 Test opponent behavior from fixed saves with a strong lead, a losing position, an attractive alliance, and a fragile frontier. Look for futile movement, idle armies, unexplained treaty reversals, and failure to pursue or interrupt victory. Use AI-versus-AI runs to find repeatable faults, then have people explain what they thought the AI was trying to do. In tactics, test enemy forecasting separately from enemy strength. *Into the Breach* makes attack intent actionable through positioning and redirection (Subset Games, 2018). *XCOM* uses mission consequences to change campaign planning (2K, 2012).
+
+Treat diplomacy as a campaign commitment. Specify what each side gives up to ask, accept, honor, and break a deal, and what each can do after refusal or expiry. Make each party's priorities and the agreement's public terms available at the points where players can still act. Johnson's *Old World* diplomacy notes (2021) describe using paid, time-consuming missions to limit repeated requests.
 
 ### Design the ending as a playable phase
 
@@ -96,9 +100,32 @@ In a hypothetical turn-based historical strategy game for mobile, the player lea
 
 Prototype a shared order budget across scouting, trade, and defense. Make maintenance rise with exposed links. Let a rival interrupt the lead by negotiating access to a shared harbor or threatening an undefended crossing. Highlight the route responsible for each gain or loss in the turn summary. Give players a save point before they commit an order and a resume summary after an interruption.
 
+### What the league knows about a crossing
+
+| Status and source | Map and advisor | How each side's AI may use it |
+|---|---|---|
+| Current from own sight or a public event | Show observed units and current legal access on their respective layers. State what was seen or announced. | Use the observed fact for the current plan. Recheck visibility and legal access when committing. |
+| Stale from earlier sight | Keep charted terrain. On inspection, show a dated last-seen garrison marker with a distinct outline. The advisor names the observation turn. | Use it to prioritize scouting or take a precaution. Treat present strength as uncertain. |
+| Reported by a coalition partner | Show a separate report marker with sender, observation turn, and receipt turn. The advisor attributes the claim and gives its age. | Use it to plan a conditional response or check the claim. Direct sight supersedes a report about the same place and time. |
+| Unknown where no source covers the fact | Keep charted terrain where available and mark occupancy unknown. Leave unexplored terrain covered. The advisor can suggest scouting. | Use public rules and known geography to choose a search or fallback. Hidden state supplies no targets or inputs to threat estimates. |
+
+Spend an order to move a scout into sight for an immediate update. That leaves fewer orders for defense or trade. Standing sight updates after moves and across turn phases. When sight is lost, the last observation becomes stale. A partner can spend an order to send a snapshot of a crossing it sees. The report arrives at the recipient's next turn start, with no onward sharing or live sight under this pact. Retain the report for the following turn and then archive it as history. An old report retains its attribution. Treaty access can be current while garrison strength is stale.
+
+Load a save with a stale scout observation and a partner report awaiting delivery. Check the threat layer, advisor recap, and each side's available decisions before and after the report arrives and after scouting. Replay with a different hidden garrison and the same observations. Previews and recommendations should agree until the viewer receives new information. See [combat forecasts](../systems/05-randomness-and-uncertainty.md#worked-example) and [rival turn recaps](../systems/06-opponent-ai-design.md#worked-example) for the corresponding signals.
+
+### A safe-passage treaty
+
+The league can spend a council order to propose safe passage to the river state. The envoy brings back a response at the start of the league's next turn. The offer card names the crossing, eligible league convoys, prepaid toll, and the charter vote that ends the term. The league must accept by the end of the response turn. Acceptance reserves the toll until the term ends and grants passage immediately. The border troops remain the host's responsibility, and the host commits to keeping the route open for those convoys.
+
+The trade-minded ruler approves because tolls and a dependable route serve the state's markets. A security-minded ruler can refuse the same terms when the crossing is contested and say that it is closed to foreign traffic. A refusal leaves the envoy cost spent and permits a fresh proposal after the next turn. The league can route convoys through another harbor in the meantime. Show the expiry trigger and warn in time to request renewal. At the vote the host collects the toll, and passage ends unless both parties have agreed on a new term. Show the diversion for queued convoys before they can be locked into a route that will expire.
+
+If the host closes the crossing early, end access, refund the reserved toll to the league, and record a public breach against the host. If the league forces a crossing with a military unit, end access, release the toll to the host, and record the breach against the league. Preview these consequences before either party confirms the action, and give the affected player a chance to reroute. A third state that depends on league trade can offer its harbor after a published breach. A third state allied to the host can withhold support if it expects the dispute to spill into its territory. Evaluate each response using the commitment it risks and the public evidence it has.
+
+The successor inherits the state's active terms and public breach record. Personal favors expire at accession, and the new ruler's priorities determine whether to renew. Replay identical offers with both rulers and test refusal, closure, expiry, and accession before renewal. Log the decisive factor and source in the design replay. Ask the player what changed and which alternative remains. In the historical research notes, record evidence for who could grant passage and enforce promises in the model's reference institutions. Record why the prototype compresses the envoy's trip into a turn and binds the state until a vote.
+
 Test a charter victory that requires towns to renew their support when the league can meet public obligations. Show wavering members, when the agreement comes up for review, and why a member may defect. A challenger can make a competing offer. If the vote has resolved the competition, close the campaign with the route and alliance history.
 
-Compare opening, disputed-route, and final-vote saves. Observe whether players notice a credible second plan, whether the AI can take it, and how much work remains after the winner is clear. Ask a historical reviewer which forms of regional power the model hides. Revisit the map and objectives before expanding the content.
+Compare opening, disputed-route, and final-vote saves in short and full campaign variants. Record time to complete a decision without interruption, time to recover a plan after a break, and turns from the first save with no credible comeback to formal closure. Observe whether players notice a credible second plan and whether the AI can take it. Use the [touch-map resume test](../craft/05-ux-and-accessibility.md#worked-example) to diagnose return friction. Ask a historical reviewer which forms of regional power the model hides. Revisit the map and objectives before expanding the content.
 
 ## Evidence and limits
 
@@ -137,9 +164,10 @@ A simulation and its interface distribute attention. Added strategic detail has 
 - Sid Meier with Jennifer Lee Noonan, *Sid Meier's Memoir! A Life in Computer Games* (first edition, 2020), W. W. Norton — practitioner account of building *Civilization* around player decisions.
 - Soren Johnson, [*Playing to Lose: AI and Civilization*](https://gdcvault.com/play/364/Playing-to-Lose-AI-and) (GDC, 2008) — AI as in-world actor or competitive opponent.
 - Soren Johnson, [*Introducing Old World*](https://mohawkgames.com/2020/04/14/old-world-first-post/) (Mohawk Games, 2020) — Orders, dynasties, and Ambitions.
-- 2K Games, [*Sid Meier's Civilization V* manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/manuals/Civ_V_Manual_EN_Combined.pdf?t=1724341158#page=53) (2010), “Stacking Limitations” — combat and non-combat units can share a tile.
+- 2K Games, [*Sid Meier's Civilization V* manual](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/manuals/Civ_V_Manual_EN_Combined.pdf#page=23) (2010), pp. 23–24 and 53 — exploration, current visibility, and stacking limits.
 - Dennis Shirk, [*Classic Postmortem: Firaxis' Civilization V*](https://www.gamedeveloper.com/design/classic-postmortem-firaxis-i-civilization-v-i-) (original postmortem, 2011) — combat and production context.
 - Jon Shafer, [*Revisiting the Design of Civ 5*](https://www.gamedeveloper.com/design/revisiting-the-design-of-civ-5) (2013) — first-person retrospective on combat, diplomacy, and interface.
+- Soren Johnson, [*Old World Designer Notes #10: Diplomacy*](https://www.designer-notes.com/old-world-designer-notes-10-diplomacy/) (2021) — time and resource costs for diplomatic requests.
 - Paradox Interactive, [*An Heir is Born: Crusader Kings III Announced*](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/an-heir-is-born-crusader-kings-iii-announced) (2019) — publisher description of dynasties, religion, and vassals.
 - 2K Games, [*2K Games Announces Action Strategy Game XCOM: Enemy Unknown*](https://ir.take2games.com/static-files/c4dcb7b5-47bd-48e3-a9f4-7aba06608452#page=1) (2012) — strategic management and turn-based tactics.
 - Subset Games, [*Into the Breach*](https://store.steampowered.com/app/590380/Into_the_Breach/) (2018), Steam — telegraphed attacks and tactical counterplay.

@@ -72,6 +72,12 @@ cooldowns, and ways to recover from setbacks. Surface the causal history in dial
 event log. Test for contradictory events and repeating beats, and save the seed and recent event state when
 a sequence fails.
 
+For short reactive lines, or barks, give each speaker a voice note with what they notice first, their register,
+and their sentence rhythm. Write the same event for different speakers and check whether a reader can attribute
+the lines with the names hidden. Attach the speaker, trigger and prerequisites, intent, priority, repeat limit,
+interrupt behavior, and fallback to a stable string key. Give translators the scene, voice note, term glossary,
+and the meaning of each placeholder. Use complete messages with locale-aware plural forms where counts appear.
+
 ### Work with historical settings
 
 Decide which historical facts constrain the game, which models compress the period, and which outcomes are
@@ -101,6 +107,23 @@ stronger logistics. The branches share a meeting and carry forward distinct cond
 shortage becomes eligible only if reserve supplies actually run low. The journal records which decisions
 and events led to the shortage.
 
+When a flood closes a supply route, the quartermaster reports consequences in short clauses. The council liaison
+starts with people and speaks in requests. Both barks use the same trigger and can name the ford only when it is open.
+
+| Key and speaker | Line and intent |
+| --- | --- |
+| `flood.route.quartermaster` · quartermaster | *{crossing} is closed. Route supplies through the ford.* Report the closure and propose the viable route. |
+| `flood.route.liaison` · council liaison | *The district is waiting. With {crossing} closed, could we send wagons through the ford?* Ask for the same reroute. |
+| `flood.route.quartermaster.fallback` / `flood.route.liaison.fallback` | *Supply route blocked. Check the map.* / *The district needs another route. Can we check the map?* Use the speaker's fallback when the map cannot name the crossing or confirm the ford. |
+
+Allow one completed delivery across both speakers per closure, even after reload or reselecting a unit. If an
+urgent warning interrupts, retry once at the next quiet turn boundary if the closure still applies. Keep the
+route status on the map throughout. Give translators the displayed crossing name and a clip of the closure. In
+each localized build, replay the named and fallback lines, repeated selection, interruption, and reload. Check
+longest names, plural forms in lines with counts, and right-to-left layout where supported. Verify subtitle fit
+and synchronization, and that localized voice finishes before the next cue. If a translation implies that
+supplies have run out, revise it and check that players can still distinguish a blocked route from an empty stockpile.
+
 Before authoring the council dialogue, the team checks historic titles, jurisdiction, and who could speak at
 such a gathering. It documents the accelerated repair schedule as a gameplay abstraction. If protecting the
 district is meant to matter, test that the rules support a viable defense of civilian needs and communicate
@@ -111,6 +134,8 @@ the consequences of ignoring them.
 Jenkins offers a critical model, Hocking analyzes a specific game, and Ashwell describes observed patterns in
 choice-based works. Smith and Worch and Sylvester offer practitioner design cases. Use these accounts to
 choose what to prototype, then observe whether players understand and experience the intended consequences.
+Kasavin and Korb's talk is a production case for writing and voicing a cast. Microsoft's localization guidance
+describes the context a translation team needs. Check voice and meaning with players in the localized build.
 
 Environmental details can be missed, state callbacks can fail in unusual orderings, and emergent events can
 feel arbitrary when the player cannot trace a cause. Check required comprehension directly. If a design claims
@@ -146,3 +171,5 @@ to teach historical understanding, evaluate what players infer separately from w
 - Tynan Sylvester, [*Designing Games: A Guide to Engineering Experiences*](https://www.oreilly.com/library/view/designing-games/9781449338015/index.html) (1st ed., O'Reilly Media, 2013) — narrative and rule-driven emergence.
 - Ludeon Studios, [*RimWorld*](https://rimworldgame.com/) (official product description, reviewed December 2026) — the storyteller's role in selecting colony events.
 - Sarah Slingluff, Deniz Vural, Glaire D. Anderson, and Dara Etefaghi, [*The 200-Million Student Classroom: Teaching Islamicate History, One Video Game at a Time?*](https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/200million-student-classroom-teaching-islamicate-history-one-video-game-at-a-time/8F4DB03AEA109C3F5AF21226C3F026BC) (*International Journal of Middle East Studies*, 2024 issue, published online 2025, DOI 10.1017/S0020743824000795) — historical consultants' account of representation choices.
+- Greg Kasavin and Darren Korb, [*Breathing Life into Greek Myth: The Dialogue of Hades*](https://gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth) (GDC, 2021, session overview) — practitioner account of developing distinct voices and producing dialogue.
+- Microsoft, [*Localize Games*](https://learn.microsoft.com/en-us/globalization/localization/localize-games) (2023) — production guidance on character briefs, performance, and localized review.

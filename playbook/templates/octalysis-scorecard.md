@@ -7,7 +7,7 @@
 
 ## Score by phase
 
-Use Yu-kai Chou's 0–10 scoring range and eight Core Drives as a practitioner heuristic. Use consistent anchors for the comparison, from **0** for no support observed on inspected paths (or, for a proposal, none designed) to **10** for a drive central and consistently supported in scope. Use **unknown** for gaps in evidence and **N/A** for phases outside the journey. Proposed scores represent hypotheses. Treat scores as structured judgments with evidence and uncertainty. [Octalysis and scoring](../../topics/gamification/01-octalysis.md)
+Use the [Octalysis scoring rubric](../../topics/gamification/01-octalysis.md#audit-an-existing-app) as a practitioner heuristic. Record any agreed anchor changes. Use **unknown** for evidence gaps and **N/A** for phases outside the journey. Mark proposed scores as hypotheses.
 
 Fill each cell with **score · evidence locator and rationale · confidence**. Include counterevidence where it changes the judgment. Use the same profile per meaningful audience segment. [Player journey](../../topics/gamification/02-player-journey-and-game-thinking.md)
 
@@ -24,7 +24,7 @@ Fill each cell with **score · evidence locator and rationale · confidence**. I
 
 ## Read the balances
 
-In Chou's 2015 framework, white hat covers drives 1–3, black hat covers 6–8, and 4–5 sit between them. The left-brain metaphor covers 2, 4, and 6, and the right-brain metaphor covers 3, 5, and 7. Drives 1 and 8 sit on the vertical axis. Use the axes to discuss the experience and the consequences of pressure. [Octalysis](../../topics/gamification/01-octalysis.md)
+Use [Octalysis's two axes](../../topics/gamification/01-octalysis.md#the-two-axes) to record the balance and assess pressure in each phase.
 
 | Phase | White / black balance and contextual drives | Left / right balance | Pressure, control, and evidence to collect |
 | --- | --- | --- | --- |

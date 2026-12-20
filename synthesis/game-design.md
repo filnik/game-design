@@ -4,6 +4,8 @@ Start with the role players inhabit, the decisions they make, and the experience
 
 Use the [decision matrix](decision-matrix.md) for a specific design problem and the [proportion matrix](../playbook/01-proportion-matrix.md) to check which mechanics fit the genre, business model, and audience.
 
+Check player control and pressure in the [ethics gate](../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) and review content and interactive features for each planned storefront in the [release check](../playbook/04-game-concept-procedure.md#release-check). For the non-game workflow in a hybrid product, see the [gamification map](gamification.md).
+
 ## Which framework answers which question?
 
 | Question | Framework and file | What to produce |
@@ -31,41 +33,54 @@ Use the [decision matrix](decision-matrix.md) for a specific design problem and 
 | Learning through play | [Skill atoms, loops, and arcs](../topics/game-design/foundations/07-skill-atoms-loops-and-arcs.md) | Map action, feedback, and skill dependencies within recurring or bounded play. |
 | Concept and priorities | [Design pillars and player fantasy](../topics/game-design/foundations/08-pillars-and-player-fantasy.md) | Express the role through action and consequence, then use pillars to decide what to protect or cut. |
 
+### Motivation, challenge, and autonomy
+
+| Topic | File | Key concept |
+| --- | --- | --- |
+| Motivation and audience | [Player motivation models](../topics/psychology/05-player-motivation-models.md) | Use observed choices to test motives for the intended play context. |
+| Motivation quality | [Self-Determination Theory](../topics/psychology/01-self-determination-theory.md) | Examine whether rules support player choice, competence, and connection. |
+| Challenge and attention | [Flow and challenge](../topics/psychology/02-flow-and-challenge.md) | Test challenge, skill, feedback, and accessibility separately where they explain failure. |
+| Autonomy and pressure | [Ethical gamification](../topics/ethics/02-ethical-gamification.md) | Check what players keep and can do when they decline an offer, take a break, or return. |
+
 ### Systems
 
 | Topic | File | Key concept |
 | --- | --- | --- |
 | Repeated activity | [Core loops](../topics/game-design/systems/01-core-loops.md) | Connect the decision, resolution, feedback, and next choice at each time scale. |
 | Growth and rhythm | [Progression and pacing](../topics/game-design/systems/02-progression-and-pacing.md) | Plan the time and decisions between changes in skill, options, power, or content. |
-| Resources and spending | [Economy design](../topics/game-design/systems/03-economy-design.md) | Reconcile stocks, sources, sinks, and transfers before tuning prices. |
+| Resources and spending | [Economy design](../topics/game-design/systems/03-economy-design.md) | Reconcile stocks, sources, sinks, and transfers. Trace delayed costs and access to essentials under competing policies. |
 | Trade-offs and counters | [Balance](../topics/game-design/systems/04-balance.md) | Test viable alternatives, cost curves, and feedback in representative states. |
 | Chance and information | [Randomness and uncertainty](../topics/game-design/systems/05-randomness-and-uncertainty.md) | Decide when the draw occurs and what players can anticipate or mitigate. |
 | Computer opponents | [Opponent AI design](../topics/game-design/systems/06-opponent-ai-design.md) | Specify the opponent's role, knowledge, policy, readable intent, and difficulty levers. |
-| Relationships and competition | [Social systems and multiplayer](../topics/game-design/systems/07-social-and-multiplayer.md) | Design dependence, matchmaking, moderation, and the ability to withdraw. |
-| Revenue and operations | [Monetization and live operations](../topics/game-design/systems/08-monetization-and-live-ops.md) | Match the price and content cadence to the play promise, fair access, and team capacity. |
+| Relationships and competition | [Social systems and multiplayer](../topics/game-design/systems/07-social-and-multiplayer.md) | Design dependence, matchmaking, moderation, and withdrawal. Plan how user-made content reaches players and what happens to existing saves at removal. |
+| Revenue and operations | [Monetization and live operations](../topics/game-design/systems/08-monetization-and-live-ops.md) | Match price and cadence to the play promise. Review event exposure, ordinary play, return, and player pressure before repeating an event. |
 
 ### Craft
 
 | Topic | File | Key concept |
 | --- | --- | --- |
-| Spaces and encounters | [Level design](../topics/game-design/craft/01-level-design.md) | Arrange routes, cues, and obstacles so players can learn and exercise the intended decisions. |
+| Spaces and encounters | [Level design](../topics/game-design/craft/01-level-design.md) | Arrange routes, cues, and obstacles. Check whether generated maps give players different viable decisions. |
 | First session | [Onboarding and tutorials](../topics/game-design/craft/02-onboarding-and-tutorials.md) | Teach through safe action, useful feedback, and independent use. |
-| Controls and feedback | [Game feel and juice](../topics/game-design/craft/03-game-feel-and-juice.md) | Tune core response and make salient state changes perceptible. |
-| Story in play | [Narrative design](../topics/game-design/craft/04-narrative-design.md) | Choose how events reach the player, what the rules remember, and where consequences appear. |
+| Controls and feedback | [Game feel and juice](../topics/game-design/craft/03-game-feel-and-juice.md) | Tune core response and verify cue priority when threats, cosmetics, and sound compete. |
+| Story in play | [Narrative design](../topics/game-design/craft/04-narrative-design.md) | Choose delivery, state, and consequences. Write distinct voices and verify contextual lines in localized builds. |
 | Usability and access | [UX and accessibility](../topics/game-design/craft/05-ux-and-accessibility.md) | Test settings, controls, perception, play, and recovery on the complete path. |
 | Observation and telemetry | [Playtesting and metrics](../topics/game-design/craft/06-playtesting-and-metrics.md) | Pair a design question with a neutral task, evidence threshold, and revision decision. |
 | Documentation | [Design documents](../topics/game-design/craft/07-design-documents.md) | Match the artifact to its reader and keep an authoritative record of buildable rules. |
 | Feasibility and cuts | [Prototyping and scope](../topics/game-design/craft/08-prototyping-and-scope.md) | Test the riskiest uncertainty cheaply and use a representative slice to test the pipeline. |
+| Commercial release | [Indie production and release](../topics/game-design/craft/09-indie-production-and-release.md) | Validate the audience, choose a publishing path, and assign owners to the store, launch, and patches. |
 
 ### Genres
 
 | Topic | File | Key concept |
 | --- | --- | --- |
-| Strategy and tactics | [Strategy and 4X](../topics/game-design/genres/01-strategy-and-4x.md) | Test a contested opening, decision load across turns, and a playable ending. |
+| Strategy and tactics | [Strategy and 4X](../topics/game-design/genres/01-strategy-and-4x.md) | Test a contested opening, decision load across turns, and a playable ending. Specify [who knows what](../topics/game-design/genres/01-strategy-and-4x.md#what-the-league-knows-about-a-crossing) and [what a treaty commits each side to](../topics/game-design/genres/01-strategy-and-4x.md#a-safe-passage-treaty). |
 | Run-based play | [Roguelikes and roguelites](../topics/game-design/genres/02-roguelikes-and-roguelites.md) | Design the run, generator, reset, and persistence together. |
 | Puzzles and match-3 | [Puzzle design](../topics/game-design/genres/03-puzzle.md) | Specify the intended insight and use a prerequisite ramp, state-aware hints, or a board distribution. |
 | Short and interrupted sessions | [Casual mobile, idle, and quiz games](../topics/game-design/genres/04-casual-mobile-idle-and-quiz.md) | Plan safe stopping, idle production and prestige, or a sustainable question pipeline. |
 | Consequential story choices | [Narrative and choice](../topics/game-design/genres/05-narrative-and-choice.md) | Use state and callbacks to sustain consequences within a branch budget. |
+| Movement, aiming, and action encounters | [Action, platforming, and shooters](../topics/game-design/genres/06-action-platforming-and-shooters.md) | Test controls, framing, and attack windows together, then tune difficulty and assists. |
+| Persistent character builds | [Role-playing games](../topics/game-design/genres/07-role-playing-games.md) | Play the same episode with different builds and trace gates, reward replacement, and respec. |
+| Cozy routines and life simulation | [Cozy games and life simulation](../topics/game-design/genres/08-cozy-and-life-sim.md) | Test an ordinary day and a return after absence, with self-set goals and recoverable setbacks. |
 
 ### Game case studies
 
@@ -83,6 +98,9 @@ Use the [decision matrix](decision-matrix.md) for a specific design problem and 
 | Location-based play | [Pokémon GO](../gallery/games/10-pokemon-go.md) | Test offline behavior, access, and safety across places and populations. |
 | Synergy and score growth | [Balatro](../gallery/games/11-balatro.md) | A familiar action supports experimentation with modifiers, shop choices, and rising targets. |
 | Light input, lasting consequences | [Reigns](../gallery/games/12-reigns.md) | A binary choice can carry effects through shared resources and later cards. |
+| Factory diagnosis and throughput | [Factorio](../gallery/games/13-factorio.md) | A shortage suggests the next project, and local signals and production graphs show the result. |
+| Deckbuilding and scoring tempo | [Dominion](../gallery/games/14-dominion.md) | The shared Supply and end trigger make taking points a choice about future draws and time left. |
+| Social deduction and public chat | [Among Us](../gallery/games/15-among-us.md) | Task cover and partial sightings feed a timed vote. Chat choices shape what players can convey. |
 
 ## Learning paths
 
@@ -93,9 +111,16 @@ Read each path from left to right.
 | My first game concept | [Concept procedure](../playbook/04-game-concept-procedure.md#concept-mode) → [Pillars and player fantasy](../topics/game-design/foundations/08-pillars-and-player-fantasy.md) → [Core loops](../topics/game-design/systems/01-core-loops.md) → [One-page design](../playbook/templates/one-page-design.md) → [Concept document](../playbook/templates/game-concept-doc.md) | A fantasy, pillars, representative decision, scope, and prototype plan. |
 | Design a turn-based strategy game | [Strategy and 4X](../topics/game-design/genres/01-strategy-and-4x.md) → [Interesting choices](../topics/game-design/foundations/06-interesting-choices.md) → [Into the Breach](../gallery/games/02-into-the-breach.md) for tactics or [Civilization](../gallery/games/03-civilization.md) for a campaign → [Concept procedure](../playbook/04-game-concept-procedure.md#concept-mode) | A contested turn, time and information budgets, and an opening and late-game test. |
 | Design a roguelite | [Roguelikes and roguelites](../topics/game-design/genres/02-roguelikes-and-roguelites.md) → [Randomness and uncertainty](../topics/game-design/systems/05-randomness-and-uncertainty.md) → [Slay the Spire](../gallery/games/01-slay-the-spire.md) for build decisions or [Hades](../gallery/games/07-hades.md) for narrative persistence → [Concept procedure](../playbook/04-game-concept-procedure.md#concept-mode) | A run loop with seeded test cases, explicit reset rules, and a reasoned next attempt. |
+| Prototype an action encounter | [Action, platforming, and shooters](../topics/game-design/genres/06-action-platforming-and-shooters.md) → [Game feel and juice](../topics/game-design/craft/03-game-feel-and-juice.md) → [Celeste](../gallery/games/08-celeste.md) | A test of movement, attack windows, framing, and assists in one encounter. |
+| Test persistent builds and quest choices | [Role-playing games](../topics/game-design/genres/07-role-playing-games.md) → [Narrative and choice](../topics/game-design/genres/05-narrative-and-choice.md) | A playable episode with distinct build paths, rewards, and consequences. |
+| Plan a cozy game’s routine | [Cozy games and life simulation](../topics/game-design/genres/08-cozy-and-life-sim.md) → [Stardew Valley](../gallery/games/06-stardew-valley.md) | A test of an ordinary day, a seasonal change, and a return after absence. |
+| Design a competitive deckbuilder | [Dominion](../gallery/games/14-dominion.md) → [Interesting choices](../topics/game-design/foundations/06-interesting-choices.md) | A playtest of when players switch from building to scoring. |
+| Design a social deduction round | [Among Us](../gallery/games/15-among-us.md) → [Social systems and multiplayer](../topics/game-design/systems/07-social-and-multiplayer.md) | A round test that covers sharing partial evidence, voting, and lobby controls. |
 | Balance an economy or a combat system | [Economy design](../topics/game-design/systems/03-economy-design.md) for resource flows or [Interesting choices](../topics/game-design/foundations/06-interesting-choices.md) for combat options → [Balance](../topics/game-design/systems/04-balance.md) → [Game design checklist](../playbook/05-game-design-checklist.md) → [Playtest plan](../playbook/templates/playtest-plan.md) | A resource model or encounter table, viable alternatives, and tests for outliers and feedback loops. |
+| Make a production bottleneck readable | [Factorio](../gallery/games/13-factorio.md) → [Economy design](../topics/game-design/systems/03-economy-design.md) | A production-chain test that checks whether players can identify a constraint and verify a change. |
 | Prepare a playtest | [Playcentric design](../topics/game-design/foundations/04-fullerton-playcentric-design.md) → [Playtesting and metrics](../topics/game-design/craft/06-playtesting-and-metrics.md) → [Playtest procedure](../playbook/04-game-concept-procedure.md#9-plan-playtests) → [Playtest plan](../playbook/templates/playtest-plan.md) | Questions, participant criteria, neutral tasks, observation rules, and decisions tied to evidence. |
-| Monetize without exploiting players | [Monetization and live ops](../topics/game-design/systems/08-monetization-and-live-ops.md) → [Proportion matrix](../playbook/01-proportion-matrix.md) → [Monetization and ethics gate](../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) → [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) and [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) where applicable | A revenue model and capacity budget with a trace of spending, refusal, and fair access. |
+| Monetize without exploiting players | [Monetization and live ops](../topics/game-design/systems/08-monetization-and-live-ops.md) → [Proportion matrix](../playbook/01-proportion-matrix.md) → [Monetization and ethics gate](../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) and [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) and [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) where applicable | A revenue model and capacity budget with a trace of spending, refusal, and fair access. |
+| Prepare a commercial release | [Indie production and release](../topics/game-design/craft/09-indie-production-and-release.md) → [Release check](../playbook/04-game-concept-procedure.md#release-check) | An audience hypothesis, publishing decision, storefront milestones, and a plan for support and patches. |
 
 For a review of a build or document, follow the [review procedure](../playbook/04-game-concept-procedure.md#review-mode) with the [game design checklist](../playbook/05-game-design-checklist.md).
 

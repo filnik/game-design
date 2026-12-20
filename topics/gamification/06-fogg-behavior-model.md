@@ -88,6 +88,21 @@ Return a short diagnosis with the expected behavior, segment and context, strong
 barrier, proposed change and test. A drop-off location helps prioritize observation. It can have multiple
 causes.
 
+For habit formation, agree on the target action and its natural anchor. During practice, record eligible
+opportunities, whether the target action followed the cue, and which app prompts were available. Ask about
+perceived automaticity at baseline and at planned follow-ups using Gardner et al.'s (2012) Self-Report
+Behavioural Automaticity Index where suitable. With the user's agreement, pause optional reminders for a
+comparable window while keeping the natural cue and other supports available. A drop in the action at
+otherwise comparable opportunities suggests reliance on reminders. Continued action may still reflect
+deliberate planning, so interpret it alongside the automaticity report.
+
+In a hypothetical habit-tracking app for daily exercise, the target could be starting a short walk after
+clearing away breakfast. Record walks even when the app stays closed, using a diary if needed. When travel
+or a shift change removes the anchor, ask the person which routine now recurs at a feasible time, such as
+putting away their lunch, and pair the short walk with that cue. Record the switch and track behavior and
+perceived automaticity in the new context. Distinguish opportunities lost during the disruption from
+opportunities the person had and chose to skip.
+
 ## Worked example
 
 ### Onboarding in a hypothetical B2B expense-reporting tool
@@ -119,6 +134,10 @@ option.
   in a consistent setting. Participants reported increasing automaticity with repetition, with substantial
   variation between people. This supports investigating stable contexts and tracking automaticity separately
   from completion. The study did not isolate celebration or test B=MAP.
+- **Context and measurement.** Wood and Rünger (2016) review how repeating an action in a recurring
+  context builds cue–response associations and how a context change can disrupt their expression.
+  Gardner et al. (2012) studied a short measure of perceived automaticity. Self-report is subject to recall
+  and interpretation, and even an accurate action log leaves the role of the cue uncertain.
 - **Practitioner method.** *Tiny Habits* (2019) proposes immediate positive emotion as part of the habit
   recipe. Treat claims about the added effect of celebration as hypotheses to test. A pleasant
   acknowledgment may be worth offering for its immediate experience independently of any effect on
@@ -160,3 +179,5 @@ option.
 - BJ Fogg, [*Fogg Behavior Grid*](https://www.behaviorgrid.org/) (site version updated 2018) — later grid and its relation to the original.
 - BJ Fogg and Jason Hreha, [*Behavior Wizard: A Method for Matching Target Behaviors with Solutions*](https://doi.org/10.1007/978-3-642-13226-1_13) (2010, Persuasive Technology conference) — classification by change direction and duration.
 - Phillippa Lally, Cornelia H. M. van Jaarsveld, Henry W. W. Potts and Jane Wardle, [*How Are Habits Formed: Modelling Habit Formation in the Real World*](https://doi.org/10.1002/ejsp.674) (2010, *European Journal of Social Psychology*) — field evidence on automaticity and context.
+- Wendy Wood and Dennis Rünger, [*Psychology of Habit*](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-122414-033417) (2016, *Annual Review of Psychology*) — secondary review of context cues, repetition, and disruption.
+- Benjamin Gardner, Charles Abraham, Phillippa Lally and Gert-Jan de Bruijn, [*Towards Parsimony in Habit Measurement*](https://doi.org/10.1186/1479-5868-9-102) (2012, *International Journal of Behavioral Nutrition and Physical Activity*) — validation of an automaticity subscale.

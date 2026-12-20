@@ -113,12 +113,10 @@ design.
   already showed interest in drawing. Children who expected a reward for drawing later spent less
   free-choice time on it than children in the unexpected-reward and no-reward groups. The result concerns
   prior interest and the conditions of that reward.
-- **Meta-analyses and debate.** Deci, Koestner and Ryan (1999) found lower subsequent free-choice
-  participation under several expected, contingent reward conditions, alongside positive effects of
-  informational feedback in their aggregate. Cameron, Banko and Pierce (2001) reported narrower harms,
-  particularly when tangible, expected rewards were loosely tied to performance on an initially interesting
-  task. They distinguished effects by reward contingency and initial task interest. The debate concerns
-  which studies and conditions to pool and what outcomes represent intrinsic motivation.
+- **Meta-analyses and debate.** Use the
+  [Self-Determination Theory evidence review](../psychology/01-self-determination-theory.md#evidence-and-limits)
+  to interpret expected contingent rewards. Check prior interest, the reward contingency, and the outcome each
+  study measures.
 - **Implication for measurement.** Time doing a rewarded task, free choice after removal and self-reported
   interest answer different questions. Preserve the distinction when reviewing results. A reduction in
   voluntary activity deserves investigation alongside changes in quality and the person's own explanation.

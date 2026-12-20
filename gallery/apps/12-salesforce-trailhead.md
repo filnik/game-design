@@ -19,13 +19,15 @@ and certification through its learning ecosystem.
   by each badge. A hands-on exercise in a practice environment can give a learner an immediate
   action to perform after reading.
   See [gamification for learning and behavior change](../../topics/gamification/09-gamification-for-learning-and-behavior-change.md).
-- **Ranks.** Accumulated points and badges advance a learner through ranks. Rank provides an
-  aggregate milestone over many courses. Domain-specific achievement still depends on which
-  badges were earned and what their associated tasks asked the learner to do.
+- **Ranks.** Salesforce's Trailhead rules as of December 2026 require 100 badges and 50,000 points
+  for Ranger. The same guidance awards 100 points for a first-try quiz pass or a guided project step
+  and 500 for a hands-on module challenge. The thresholds combine completion and scores across
+  topics. To infer a particular skill from a rank, check which tasks generated those awards.
   See [progression and pacing](../../topics/game-design/systems/02-progression-and-pacing.md).
-- **Superbadges.** Salesforce describes these challenges as a way to apply a combination of
-  skills to business scenarios in a Salesforce environment. The design raises the standard of
-  evidence from completing an individual lesson to implementing a solution under a brief.
+- **Superbadges.** Salesforce's Flow Fundamentals superbadge gives the learner requirements for
+  a bookstore's automation in a configured Salesforce practice environment. Learners build the
+  solution without step-by-step guidance and submit it for challenge checks. The award establishes
+  that the solution passed the checks for that scenario.
   See [gamification elements](../../topics/gamification/07-gamification-elements-catalog.md).
 - **Community.** Trailblazers can ask questions, exchange practical advice, and meet peers in
   community groups. People can return for help when the prescribed learning path no longer
@@ -37,11 +39,11 @@ and certification through its learning ecosystem.
 - **Company adoption figures.** In its 2016 superbadge announcement, Salesforce reported
   more than 735,000 badges earned since the 2014 launch. The figure documents early uptake
   of the learning activities. It counts awards, and a learner can earn many.
-- **Sponsored research.** Salesforce commissioned IDC's 2023 survey on Salesforce training
-  and credentials. Salesforce's summary reports that respondents associated skilled and
-  credentialed staff with productivity and efficiency gains. The survey concerns the
-  training and credential ecosystem, including more than Trailhead badges. It provides
-  no controlled causal estimate of what adding a badge or rank does.
+- **Company-sponsored evidence.** IDC's 2023 report, sponsored by Salesforce Trailhead Academy,
+  describes a small online survey Salesforce ran in July 2023. Partners reported better work
+  performance among staff who completed superbadges or Super Sets, which bundle related challenges.
+  The report also discusses wider training and certification. Partner reports give employers'
+  impressions. A controlled comparison would be needed to estimate the effect of badges or ranks.
 
 ## What backfired or drew criticism
 
@@ -57,10 +59,13 @@ and certification through its learning ecosystem.
 
 ## Lessons to transfer
 
-- **Apps.** In a hypothetical B2B expense-reporting tool, define a realistic task such as
-  resolving a duplicate claim in a practice environment. Give feedback on the checks the
-  learner performed, and reserve higher-stakes sign-off for supervised or independently
-  assessed work.
+- **Apps.** In a hypothetical B2B expense-reporting tool, compare a rank earned from mixed
+  lessons with a scenario award for configuring a duplicate-claim review. To test transfer,
+  later give learners a new case with a policy exception and incomplete records in a sandbox.
+  Withhold the lesson's step-by-step prompts and score whether they find the duplicate, handle
+  the exception, and leave an auditable decision. Give learners comparable practice time,
+  tools, and access. Have reviewers score the work without seeing the learners' ranks or awards.
+  See [learning and behavior change](../../topics/gamification/09-gamification-for-learning-and-behavior-change.md#how-to-apply-it).
 - **Games.** A sequence of introductory missions and a later scenario can check whether
   players combine skills they previously practiced in isolation. Keep collection rank and
   the scenario outcome readable as different signals.
@@ -71,8 +76,10 @@ and certification through its learning ecosystem.
 ## Sources
 
 - Salesforce, *Trailhead: A New Approach to Learning Salesforce* (2015). Launch and original audience. [Developer blog](https://developer.salesforce.com/blogs/2015/05/trailhead-new-approach-learning-salesforce)
-- Salesforce, *Trailhead*. Free learning and commercial training ecosystem as of December 2026. [Product site](https://trailhead.salesforce.com/?lang=en)
+- Salesforce, *Trailhead*. Free learning and commercial training ecosystem as of December 2026. [Product site](https://trailhead.salesforce.com/)
 - Salesforce, *Improve Salesforce Skills with Trailblazer Learning Ranks*. Badges, points, and ranks as of December 2026. [Learning module](https://trailhead.salesforce.com/content/learn/modules/trailhead-road-to-ranger/learn-about-trailblazer-ranks)
-- Salesforce, *Salesforce Blazes a New Trail for Developer Success* (2016). Company figures and launch of superbadges. [Press release](https://www.salesforce.com/news/press-releases/2016/06/07/salesforce-blazes-a-new-trail-for-developer-success-empowers-anyone-to-develop-apps-lightning-fast/?bc=OTH)
+- Salesforce, *Plan Your Strategy for Ranking Up*. Quiz, project, and challenge points as of December 2026. [Learning module](https://trailhead.salesforce.com/content/learn/modules/trailhead-road-to-ranger/plan-your-strategy-for-ranking-up)
+- Salesforce, *Get Ready for the Superbadge: Flow Fundamentals*. Practice environment, business requirements, and assessment as of December 2026. [Superbadge brief](https://trailhead.salesforce.com/content/learn/superbadges/superbadge_flow_basics_sbu/get-ready-superbadge-flow-basics)
+- Salesforce, *Salesforce Blazes a New Trail for Developer Success* (2016). Company figures and launch of superbadges. [Press release](https://www.salesforce.com/news/press-releases/2016/06/07/salesforce-blazes-a-new-trail-for-developer-success-empowers-anyone-to-develop-apps-lightning-fast/)
 - Salesforce, *Connect with Trailblazer Community Groups*. Peer support as of December 2026. [Learning module](https://trailhead.salesforce.com/content/learn/modules/trailblazer-community-basics/meet-trailblazers-like-you)
-- Anna Le, Salesforce, *The Impact of Salesforce Training and Credentials* (2023). Company summary of the Salesforce-sponsored IDC survey. [Company blog](https://www.salesforce.com/blog/idc-study-salesforce-certified/?bc=OTH)
+- IDC, *Increase Organizational Efficiency, Agility, and Employee Influence: The Impact of Salesforce Training and Certification* (September 2023). Report sponsored by Salesforce Trailhead Academy, including the Salesforce partner survey. [IDC InfoBrief](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/services/increasing-organizational-efficiency-idc-salesforce.pdf#page=3)

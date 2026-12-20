@@ -131,6 +131,8 @@ ordinary content creation, testing, and support. Track how representative the wo
 - [Fullerton's playcentric design](../foundations/04-fullerton-playcentric-design.md) for iterative prototyping and testing.
 - [Design documents](07-design-documents.md) for recording decisions and planning a representative slice.
 - [Playtesting and metrics](06-playtesting-and-metrics.md) for matching a method to the uncertainty.
+- [Indie production and release](09-indie-production-and-release.md) — use slice evidence to decide how to
+  publish and support a commercial game.
 
 ## Sources
 

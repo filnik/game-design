@@ -37,6 +37,10 @@ workers, and others who want uninterrupted time away from selected distractions.
   the history afterward. The app can show a completed interval while most of the intended work
   happens away from its interface. A simple timer is a suitable comparison for evaluating the
   value added by the tree.
+- **Independent walkthrough.** Yukun You (2024) used test accounts to try Forest's iPhone
+  friending and Plant Together flows. The group room gave people a shared start and a common
+  outcome while allowing them to work on different tasks. The walkthrough establishes interface
+  behavior and supports design interpretation. Focus and productivity require separate measures.
 - **Partner-confirmed program.** Seekrtech describes the redemption flow. Trees for the Future
   confirms Forest's sponsorship and reports funded trees.
   Tree survival, ecological benefits, and effects on user focus require separate evidence.
@@ -46,8 +50,11 @@ workers, and others who want uninterrupted time away from selected distractions.
 - **Interruption ambiguity.** A work call, assistive app, or urgent message can break a technically
   successful focus session. Test which exceptions each platform supports and communicate them
   before the timer begins.
-- **Social penalty.** In a group, idle app time and failure can become visible to peers. A participant
-  who expects to be called away may skip the session or hesitate to quit when needed.
+- **Social penalty.** You's 2024 walkthrough documented a weekly ranking based on time in
+  Deep Focus Mode in the version studied. It also traced how inviting others and sharing progress
+  could move interaction to messaging or social apps. In a group, a participant could resist
+  leaving to handle a necessary interruption, then spend time recruiting peers or tending the
+  collection between sessions. These are trade-offs the observed rules make possible.
 - **Measurement limits.** A completed timer can coexist with distraction elsewhere. Conversely,
   returning to a device may be necessary for the work. The product description establishes
   the timer behavior. These foreseeable limitations are design analysis, with no attributed clinical effect.
@@ -58,7 +65,9 @@ workers, and others who want uninterrupted time away from selected distractions.
   the timer with a persistent collection, and the collection with reversible blocking.
   Compare meaningful work completed, interrupted sessions, and reasons for stopping.
 - **Cooperation.** Explain shared consequences before people join. Make personal and group sessions
-  easy to choose between, and give groups a recovery path when someone has to leave.
+  easy to choose between, and give groups a recovery path when someone has to leave. Compare
+  solo and shared sessions with the same timer, including what happens when someone has to leave.
+  Observe work completed and time spent arranging sessions or checking ranks as separate outcomes.
 - **Games.** Tie cosmetic growth to a discrete action the player already wants to take.
   Display accumulated history when it helps the player recall decisions or milestones.
 - **Boundary.** Loss-based focus aids fit voluntary sessions people can leave. They transfer poorly
@@ -67,6 +76,7 @@ workers, and others who want uninterrupted time away from selected distractions.
 ## Sources
 
 - Marcus Pi, Seekrtech, *Forest Team's Startup Journey, Part 1* (2018). Founder retrospective and original release. [Company blog, in Chinese](https://blog.seekrtech.com/forest-1/)
-- Seekrtech, *Forest*. Modes, platform links, Plant Together, and Trees for the Future partnership, as of December 2026. [Product site](https://www.forestapp.cc/?build=website)
+- Seekrtech, *Forest*. Modes, platform links, Plant Together, and Trees for the Future partnership, as of December 2026. [Product site](https://www.forestapp.cc/)
 - Trees for the Future, *Forest App*. Confirmation by the planting partner, consulted December 2026. [Sponsorship page](https://trees.org/support/corporate-sponsors/forest-app)
 - Seekrtech, *Forest: Focus for Productivity*. US iOS availability and purchase model, as of December 2026. [App Store listing](https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515)
+- Yukun You, *Stay Focused and Grow a Forest: The Design and Paradoxes of Gamified Digital Disconnection* (2024), Nordicom, DOI 10.48335/9789188855961-9. Independent iPhone walkthrough of group rooms, rankings, and social interaction. [Published chapter](https://norden.diva-portal.org/smash/get/diva2%3A1896962/FULLTEXT01.pdf#page=1)

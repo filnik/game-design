@@ -82,16 +82,18 @@ intended experience and have a very different pattern from a game designed aroun
 ### Run experiments when traffic and design allow
 
 Randomly assign eligible players to stable variants. Assign at a larger shared unit, such as a party, when
-one person's variant would affect another's experience. Predefine the primary outcome, guardrails, smallest
-effect worth acting on, sample size, and stopping rule. Keep the observation window long enough for the
-outcome and foreseeable novelty to matter. Use a valid sequential method if routine interim decisions are needed.
+one person's variant would affect another's experience. Define the outcome, guardrails, smallest effect worth
+acting on, sample size, observation window and stopping rule before starting. Use a valid sequential method
+if routine interim decisions are needed.
 
-Check variant assignment, event parity, and sample ratio mismatch before interpreting the result.
-A mismatch between observed and planned assignment proportions can expose bugs or selective missing data,
-as documented by Fabijan and colleagues (2019). Avoid changing several independent things at once if the
-decision requires attributing the effect. Report uncertainty and account for multiple comparisons. A statistically precise increase in a proxy can
-still miss the actual player benefit. Include guardrails such as errors, accessibility blockers, or unwanted
-session pressure when relevant.
+Check assignment, event parity, actual exposure, and sample ratio mismatch. A mismatch between observed and planned
+assignment proportions can expose bugs or selective missing data, as documented by Fabijan and colleagues (2019).
+Pair event traces with observations of what users do and understand. Vary one component when the decision requires
+attributing its effect. Report uncertainty and account for multiple comparisons.
+
+For app interventions, use [Gamification evidence](../../psychology/06-gamification-evidence.md#how-to-apply-it)
+to choose a comparable core task, interpret early and later effects, and account for attrition and
+post-incentive follow-up.
 
 ### Keep the process small
 

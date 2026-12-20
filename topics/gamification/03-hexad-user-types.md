@@ -79,6 +79,22 @@ Marczewski's GAME process (2014) can guide an iteration around the user types.
    or with a useful default. Measure retention only where return serves the user, and track access,
    perceived pressure, and quality. Remove segments that do not change a design decision.
 
+When testing personalization, specify who chooses the option and when it can change. Nahum-Shani et al.
+(2018) describe just-in-time adaptive interventions in terms of decision points, inputs, available actions,
+and rules. Use those terms to document the policy alongside its intended user outcome.
+
+| Approach | Decision policy for the language-learning example |
+| --- | --- |
+| User settings | Learners choose a scenario and whether and when to see a practice prompt. Keep choices editable and default to a private, manual retry. |
+| Behavior-based rule | With adaptation enabled, suggest a retry variant at the lesson summary when a recent attempt shows a defined error. Use the manual path when there is no relevant attempt or when the signal is missing. |
+| Model-assisted suggestion | At the same eligible moment, let a versioned model rank approved variants using recent task errors and chosen goals. Use the manual path when inputs are missing, the model is unavailable, or no suggestion meets the quality criteria. |
+
+Apply opt-in and quiet periods before showing any adaptive prompt. Explain why a variant appeared, and
+let the learner dismiss it, choose another, or switch off adaptation. Record the policy or model version,
+permitted input signals, reason, output, and override in a restricted log with a retention limit. Avoid
+storing raw conversations for this audit. Give an owner a way to suspend suggestions and restore manual
+choices. These are practical controls informed by the NIST AI RMF (Tabassi, 2023).
+
 ## Worked example
 
 A hypothetical language-learning app for adults wants learners to practice a difficult conversation again
@@ -93,6 +109,11 @@ a more relevant scenario, and some would like to help their peers.
 - **Measure.** Compare the improved retry with the previous experience. Check who uses the options and
   whether learners can transfer what they practiced. Review whether sharing introduces pressure or leaves
   useful material inaccessible to solo learners.
+- **Test adaptation.** Compare each suggestion policy with the same variants available manually. Use
+  transfer to a new conversation as the outcome. Replay missing signals, ignored suggestions, quiet
+  periods, and overrides. Check for wrong-level suggestions, repeated pressure, or loss of access across
+  proficiency levels, supported languages, and device or connectivity conditions. Set harm thresholds in
+  advance and suspend a policy when it breaches them.
 - **Enrich.** Add scenario variants when learners ask for greater relevance. If sharing is rarely useful,
   investigate barriers through interviews and simplify or remove it if the contribution path fails to help.
 
@@ -115,6 +136,10 @@ a more relevant scenario, and some would like to help their peers.
 These studies support HEXAD as a self-report instrument, with strength varying by version, subscale, and
 population. Reported preferences and observed behavior answer different questions. Matching a feature to a
 score is a product hypothesis that requires its own test.
+
+Hallifax et al. (2019) used a crowdsourced study of game-element scenarios. Responses varied with the
+implementation and reported preferences extended beyond a single dominant type. This supports testing
+options in context. The study leaves open whether automatic tailoring improves skill or long-term use.
 
 ## Common mistakes
 
@@ -149,3 +174,6 @@ score is a product hypothesis that requires its own test.
 - Jeanine Krath et al., [*Hexad-12: Developing and Validating a Short Version of the Gamification User Types Hexad Scale*](https://www.gamefulbits.com/wp-content/uploads/2023/04/2023-Hexad-12.pdf#page=3) (2023), CHI, DOI 10.1145/3544548.3580968 — short form and validation.
 - Ana Cláudia Guimarães Santos et al., [*Psychometric Investigation of the Gamification Hexad User Types Scale with Brazilian Portuguese Adolescents Speakers*](https://www.nature.com/articles/s41598-023-45544-y) (2023), *Scientific Reports*, DOI 10.1038/s41598-023-45544-y — replication and subscale limitations.
 - Ted C. T. Fong et al., [*Validation of the 12-item Gamification User Types Hexad Scale in 1,610 Hong Kong Young Gamers*](https://link.springer.com/article/10.1007/s11469-024-01367-0) (2025, published online 2024), *International Journal of Mental Health and Addiction*, DOI 10.1007/s11469-024-01367-0 — comparison of short and full forms in another population.
+- Stuart Hallifax, Audrey Serna, Jean-Charles Marty, Guillaume Lavoué and Elise Lavoué, [*Factors to Consider for Tailored Gamification*](https://doi.org/10.1145/3311350.3347167) (2019, CHI PLAY) — how element implementations and user profiles relate to stated preferences.
+- Inbal Nahum-Shani et al., [*Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health*](https://doi.org/10.1007/s12160-016-9830-8) (2018, *Annals of Behavioral Medicine*) — components and design principles for adaptive delivery.
+- Elham Tabassi, [*Artificial Intelligence Risk Management Framework (AI RMF 1.0)*](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10) (2023, NIST) — voluntary framework for governing, measuring, and managing AI risks.

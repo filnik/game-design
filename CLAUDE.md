@@ -32,8 +32,8 @@ description of the product or game.
 | Skill | What it does | Procedure |
 |---|---|---|
 | `/game-design [question]` | Answers one question from the knowledge base, with sources and evidence strength | `synthesis/decision-matrix.md` |
-| `/gamify [product] [--audit]` | Designs the gamification of a non-game product, or audits the one it has | `playbook/02-gamify-procedure.md` |
-| `/game-concept [idea] [--review]` | Turns a game idea into a concept, or reviews an existing design | `playbook/04-game-concept-procedure.md` |
+| `/gamify [product] [--audit]` | Designs or audits the gamification of a non-game product, including an app with a playable part | `playbook/02-gamify-procedure.md` |
+| `/game-concept [idea] [--review]` | Develops or reviews a playable experience, including a minigame inside an app | `playbook/04-game-concept-procedure.md` |
 
 Their output goes to `workspace/<product-slug>/` (gitignored), or to the product's own repository when the user asks.
 
@@ -60,6 +60,7 @@ topics/
     07-gamification-elements-catalog.md  # Points, badges, leaderboards, streaks, quests, levels… when each works
     08-meaningful-gamification-and-critiques.md  # Nicholson's RECIPE, Deterding, Bogost, overjustification critics
     09-gamification-for-learning-and-behavior-change.md  # Kapp, McGonigal, Landers, serious games, health
+    10-money-loyalty-and-financial-apps.md  # Retail rewards, financial incentives, digital engagement practices
   psychology/
     01-self-determination-theory.md   # Deci & Ryan, CET, PENS (Rigby)
     02-flow-and-challenge.md          # Csikszentmihalyi, flow channel, dynamic difficulty
@@ -95,12 +96,16 @@ topics/
       06-playtesting-and-metrics.md   # Playtest methods, telemetry, retention metrics
       07-design-documents.md          # GDD, one-page designs, pitch docs
       08-prototyping-and-scope.md     # Paper prototypes, vertical slice, finding the fun, finishing
+      09-indie-production-and-release.md  # Audience research, publishing, storefronts, launch, patches
     genres/
       01-strategy-and-4x.md           # 4X, grand strategy, turn-based tactics
       02-roguelikes-and-roguelites.md
       03-puzzle.md
       04-casual-mobile-idle-and-quiz.md
       05-narrative-and-choice.md
+      06-action-platforming-and-shooters.md  # Movement, framing, aim, attack windows, difficulty, assists
+      07-role-playing-games.md        # Persistent builds, encounters, skill gates, loot, respec
+      08-cozy-and-life-sim.md          # Low-pressure routines, seasons, collections, relationships
   ethics/
     01-dark-patterns.md               # Dark patterns in games and apps, regulators' definitions
     02-ethical-gamification.md        # White/black hat limits, autonomy, exits, streak anxiety
@@ -109,14 +114,15 @@ topics/
   resource-index.md                   # Every file and source with its review date
 
 gallery/
-  apps/                               # 12 app case studies
+  apps/                               # 16 app case studies
     01-duolingo.md  02-strava.md  03-habitica.md  04-forest.md  05-stack-overflow.md
     06-foursquare-and-swarm.md  07-robinhood.md  08-khan-academy.md  09-apple-fitness-activity-rings.md
     10-linkedin-profile-strength.md  11-zombies-run.md  12-salesforce-trailhead.md
-  games/                              # 12 game case studies
+    13-github.md  14-snapchat-streaks.md  15-starbucks-rewards.md  16-wikipedia-newcomer-governance.md
+  games/                              # 15 game case studies
     01-slay-the-spire.md  02-into-the-breach.md  03-civilization.md  04-crusader-kings.md  05-polytopia.md
     06-stardew-valley.md  07-hades.md  08-celeste.md  09-clash-royale.md  10-pokemon-go.md  11-balatro.md
-    12-reigns.md
+    12-reigns.md  13-factorio.md  14-dominion.md  15-among-us.md
 
 playbook/
   01-proportion-matrix.md             # Product kind → essential, recommended, overkill, avoid

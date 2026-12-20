@@ -65,9 +65,9 @@ users. Measure the change within comparable exposure windows and inspect attriti
 2. Record the hypothesis from mechanic to experience to behavior. Change the smallest component that tests it.
    Give the control the same underlying task, functional feedback, onboarding exposure, and measurement
    opportunity. If testing only the whole package, attribute the estimate to the package.
-3. Randomize when feasible. Use user-level assignment for private features. Use groups when people interact
-   across conditions, and analyze effects with the assignment unit in mind. Check instrument parity, allocation,
-   and exposure before interpreting results.
+3. Use the [playtesting experiment procedure](../game-design/craft/06-playtesting-and-metrics.md#run-experiments-when-traffic-and-design-allow)
+   for instrumentation, allocation, and exposure checks. Interpret results at the level of the assignment and
+   account for dependence when people were assigned in groups.
 4. Choose the smallest effect worth acting on and a sample size and window that can distinguish it. Specify the
    primary metric, guardrails, segmentation rules, and decision thresholds before looking at outcomes. If
    randomization is infeasible, document the baseline, a comparable untreated group where available, and
@@ -79,7 +79,7 @@ users. Measure the change within comparable exposure windows and inspect attriti
 |---|---|
 | Baseline and activation | Prior behavior or proficiency, eligibility, exposure, and the first meaningful action. |
 | Sustained use | Retention defined as repeated useful behavior among all eligible assigned users, measured by time since assignment. Also show calendar time if external events could drive both groups. |
-| Novelty | Early and later effects estimated on comparable windows. Look for an initial difference that declines, with uncertainty, differential exposure, and churn shown. |
+| Novelty | Compare early and later effects during continued availability. Report uncertainty, exposure and attrition by arm. Before attributing a decline to novelty, check prompt changes, seasonality and selective dropout. |
 | Follow-up | Repeat the main measure after a relevant task cycle or after a temporary incentive ends. Keep the comparison observable. Distinguish testing under continued availability from testing after removal. |
 | Guardrails | Monitor activity quality, perceived pressure, complaints, opt-outs, exclusion, and unnecessary time or cost. Use guardrails relevant to the activity, such as injury reports or shame around rest for exercise. |
 
@@ -102,6 +102,28 @@ both screens.
 Study differences by baseline proficiency only if the comparison has suitable coverage and the subgroup question
 was defined in advance. If opens rise early while transfer and useful return stay flat, the result supports
 interest in the presentation but gives little reason to roll it out as a learning feature.
+
+In a hypothetical B2B expense-reporting tool used by finance teams, test an optional department challenge
+that recognizes correctly routed reimbursements. Assign whole departments because colleagues see shared
+progress and can influence each other's work. If departments share a review queue or routinely swap staff,
+identify larger independent groups or treat the pilot as a feasibility check. Fix the eligible reviewers
+before assignment and use a pre-period to check volume, case mix, and accurate routing by department.
+Give both arms the same workflow, checklist, and functional feedback. Add the challenge only in the
+treatment arm. Keep individual scores and participation out of employment decisions.
+
+Plan sample size around the smallest worthwhile improvement in accurate routing, the available number and
+sizes of departments, and a plausible range of intracluster correlations estimated from pre-period data
+or comparable studies. Campbell et al. (2012) explain why correlations within departments reduce how much
+independent information extra reviewers provide. If enough independent departments are available, balance
+assignment on the pre-period routing rate and case volume. Compare the average department-level change
+from baseline under original assignment, using inference that respects the department-level allocation.
+Include eligible reviewers who decline play, and report cluster and reviewer counts, missing outcomes,
+spillover, and uncertainty.
+
+If there are too few independent departments to distinguish a worthwhile improvement from noise, use the
+pilot to document feasibility, contamination, and harms such as rushed reviews or pressure to join.
+Report the observed differences and their uncertainty. Reserve an effectiveness decision for a study
+with enough independent groups.
 
 ## Evidence and limits
 
@@ -150,8 +172,8 @@ be run, treat the results as exploratory and avoid promising a causal benefit.
 
 - Hamari, Koivisto, and Sarsa, *Does Gamification Work? A Literature Review of Empirical Studies on
   Gamification* (2014), DOI 10.1109/HICSS.2014.377,
-  [paper](https://www.lescahiersdelinnovation.com/wp-content/uploads/2019/06/2014-hamari_et_al-does_gamification_work.pdf#page=1)
-  — early findings and study limitations.
+  [Aalto University research portal](https://research.aalto.fi/en/publications/does-gamification-work-a-literature-review-of-empirical-studies-o/)
+  — early findings and study limitations. Secondary synthesis.
 - Koivisto and Hamari, *The Rise of Motivational Information Systems: A Review of Gamification Research* (2019),
   DOI 10.1016/j.ijinfomgt.2018.10.013, [university
   repository](https://www.utupub.fi/bitstream/handle/10024/165153/Koivisto_Hamari_2019_International_Journal_of_Information_Management.pdf?sequence=1#page=1)
@@ -161,20 +183,19 @@ be run, treat the results as exploratory and avoid promising a causal benefit.
   rigor, and moderators.
 - Bai, Hew, and Huang, *Does Gamification Improve Student Learning Outcome? Evidence From a Meta-Analysis and
   Synthesis of Qualitative Data in Educational Contexts* (2020), DOI 10.1016/j.edurev.2020.100322, [Educational
-  Research Review](https://www.sciencedirect.com/science/article/pii/S1747938X19302908) — academic outcomes and
+  Research Review](https://doi.org/10.1016/j.edurev.2020.100322) — academic outcomes and
   student accounts.
 - Koivisto and Hamari, *Demographic Differences in Perceived Benefits From Gamification* (2014), DOI
   10.1016/j.chb.2014.03.007, [Tampere
-  University](https://researchportal.tuni.fi/en/publications/demographic-differences-in-perceived-benefits-from-gamification/)
+  University repository](https://trepo.tuni.fi/bitstream/handle/10024/102270/978-952-03-0550-5.pdf#page=167)
   — tenure and demographic associations in Fitocracy.
 - Hanus and Fox, *Assessing the Effects of Gamification in the Classroom: A Longitudinal Study on Intrinsic
   Motivation, Social Comparison, Satisfaction, Effort, and Academic Performance* (2015), DOI
   10.1016/j.compedu.2014.08.019,
-  [paper](https://itl2tlfa16.wordpress.com/wp-content/uploads/2016/08/hanusfox_15.pdf#page=1) — classroom
+  [publisher article](https://doi.org/10.1016/j.compedu.2014.08.019) — classroom
   outcomes over a semester.
 - Hamari, *Do Badges Increase User Activity? A Field Experiment on the Effects of Gamification* (2017), DOI
-  10.1016/j.chb.2015.03.036, [Tampere
-  University](https://researchportal.tuni.fi/en/publications/do-badges-increase-user-activity-a-field-experiment-on-the-effect/)
+  10.1016/j.chb.2015.03.036, [publisher article](https://doi.org/10.1016/j.chb.2015.03.036)
   — successive cohorts in a marketplace.
 - Tsay, Kofinas, Trivedi, and Yang, *Overcoming the Novelty Effect in Online Gamified Learning Systems* (2020),
   [DOI 10.1111/jcal.12385](https://onlinelibrary.wiley.com/doi/10.1111/jcal.12385) — successive gamified course
@@ -190,3 +211,4 @@ be run, treat the results as exploratory and avoid promising a causal benefit.
   10.1001/jamainternmed.2019.3505, [STEP UP
   trial](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2749761)
   — social incentive arms and follow-up.
+- Marion K. Campbell, Gilda Piaggio, Diana R. Elbourne, and Douglas G. Altman, [*CONSORT 2010 Statement: Extension to Cluster Randomised Trials*](https://doi.org/10.1136/bmj.e5661) (2012, *BMJ*) — recruitment, sample size, allocation, and analysis for trials that assign groups.

@@ -51,7 +51,11 @@ every turn. Look for behavior around thresholds and near ties before adding more
    visible state and explicit objectives you can inspect in a replay.
 4. **Make intent legible.** Telegraph decisive actions early enough to choose a response. Give threats a
    target, timing, and consequence where the fiction and rules permit. Use different cues for a committed
-   attack and a tentative maneuver. Check whether a player can learn what a rival values without reading code.
+   attack and a tentative maneuver. If rivals act after the player, keep a recap grouped by rival at the
+   start of the next player turn. For each observable consequential action show what changed, an announced
+   reason or an inference with its evidence, and any visible commitment or possible next move. Give the
+   player a place to inspect or respond. An action with no permitted signal adds no entry. Check whether
+   the player can learn what a rival values without reading code.
 5. **Tune difficulty in layers.** Compare opponent competence, starting position, and resource bonuses
    separately. Explain material asymmetries at difficulty selection or scenario start, including extra
    knowledge when it matters. Give players stable expectations about scarce resources and fog of war.
@@ -88,8 +92,24 @@ Test whether refusal reasons, time to respond, and the next available move remai
 
 A hypothetical turn-based historical strategy game for mobile has a rival ruler focused on protecting river
 trade. In a saved test position, the AI may fortify a bridge, dispatch a convoy, or negotiate safe passage.
-The policy values near-term threats to the capital, expected trade access, and treaty commitments. The rival
-issues an observable warning when players block trade and reveals a siege target once orders are committed.
+The policy values near-term threats to the capital, expected trade access, and treaty commitments.
+After the league ends its turn, each rival acts, then queued attacks resolve. The next turn's recap might
+show these entries if the player has the supporting evidence.
+
+| Rival and what changed | Reason the player can know | Intent and response |
+|---|---|---|
+| River state added guards at the crossing. A league scout witnessed the move. | The state announced that it was protecting its convoys. Attribute the statement to the state. | The announced convoy sails next turn. Link to the crossing so the player can review passage or reroute. |
+| Upstream state moved visible units toward the harbor. | The harbor is the apparent destination based on their observed route. Mark this as an inference. | The units may press the harbor. Show the observed movement and offer an inspection or scout order. |
+| Harbor state sent a public offer of alternate passage. | The state says it wants to keep league trade moving. | The offer is open until End Turn. Link to its terms for acceptance or refusal. |
+
+Replay the turn with the scout gone and an undisclosed reinforcement order. Generate the recap, map cues,
+and resume view from the same [viewer information](../genres/01-strategy-and-4x.md#what-the-league-knows-about-a-crossing).
+The public announcement can remain while the guard move disappears from the recap. The hidden order leaves
+no trace in markers, wording, counts, or replay timing. An observed move can remain in history after sight
+is lost, with its observation turn. Keep the actual causes, orders, and utility scores in the designer
+replay. Test whether a player can name an observed change, distinguish a stated reason from a guess, and
+choose a timely response. If the resolution leaves no response window, test announcing a public commitment
+before the player's turn ends.
 
 Set up a scenario where resource forecasts oscillate around the threshold for mobilizing. Give the army a
 reason to finish fortifying, with urgent threats allowed to interrupt. Give a harder scenario a disclosed
@@ -134,4 +154,4 @@ when changing state genuinely demands competing priorities, planning, or persist
 - David “Rez” Graham, [*An Introduction to Utility Theory*](https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf), in *Game AI Pro* (first edition, 2013), CRC Press — considerations, scoring, selection, and inertia.
 - Michael Dawe, Steve Gargolinski, Luke Dicken, Troy Humphreys, and Dave Mark, [*Behavior Selection Algorithms: An Overview*](https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter04_Behavior_Selection_Algorithms.pdf), in *Game AI Pro* (first edition, 2013), CRC Press — utility-based selection among behavior architectures.
 - Subset Games, [*Into the Breach* official Steam listing](https://store.steampowered.com/app/590380/Into_the_Breach/) (released 2018, listing reviewed 2026) — telegraphed attacks.
-- Jeff Orkin, [*Three States and a Plan: The AI of F.E.A.R.*](https://www.gamedevs.org/uploads/three-states-plan-ai-of-fear.pdf#page=17) (GDC, 2006, author's paper mirrored by GameDevs.org) — planning and perceived coordination through dialogue.
+- Jeff Orkin, [*Three States and a Plan: The AI of F.E.A.R.*](https://gdcvault.com/play/1013459/Three-States-and-a-Plan) (GDC, 2006), [companion paper](https://pages.cs.wisc.edu/~dyer/cs540/handouts/gdc2006_orkin_jeff_fear.pdf#page=15) — planning and perceived coordination through dialogue.

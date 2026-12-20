@@ -63,6 +63,19 @@ to lobby strength.
 6. **Playtest awkward cases.** Ask what happens when nobody replies, someone refuses a gift, a guild leader
    leaves, a newcomer enters a veteran queue, or a rival sends abuse. Assess how the affected user regains control.
    Revisit the design if the labor of playing or moderating exceeds the benefit.
+7. **Plan the lifecycle of player-made content.** Start with a reviewed queue of scenarios if the team can
+   support that scope. Give every scenario or mod an ID and every release a version. Assign owners for review,
+   creator notices, urgent takedowns, and appeals before the first public release.
+
+| Stage | What to specify and test |
+| --- | --- |
+| Submit and stage | Let creators playtest privately before submitting a release. Record who can edit, publish, and withdraw it. Ask creators to confirm rights to included assets and dependencies, declare license and reuse terms, and credit contributors. For mods, disclose the game capabilities they request and grant only those needed. |
+| Publish and discover | Review the release and its listing. Show the creator, content labels, intended audience, supported game versions, and required dependencies. Distinguish private tests, link-only access, and public discovery. Apply the same age and visibility restrictions in search, direct links, and recommendations. |
+| Update and maintain | Record the content version, required dependencies and their versions in saves. Test game patches against old saves. Stage an update, show what changed, and offer a tested migration or keep the prior compatible version where permitted. Preserve the original save on a failed migration. |
+| Report, appeal, and retire | Accept reports from the listing or play surface with the exact ID and version. Keep review evidence under the moderation policy. Explain the decision and scope to the creator and provide an appeal reviewed by another moderator. Define what unlisting, voluntary retirement, and safety removal do to discovery, downloads, and existing saves. |
+
+See [Among Us](../../../gallery/games/15-among-us.md) for a social deduction round in which players pool partial
+sightings before voting, and for how chat tools shape a public lobby.
 
 ### Applying social patterns in apps
 
@@ -86,6 +99,12 @@ expired matches before opening ranked play. Invite-only unranked games can suppo
 tolerance for pauses. Simulate an empty queue, check how the system communicates delays, and cap repeated
 pairings that would make rating manipulation or unwanted contact easy.
 
+For community scenarios in the same game, test opening a save after a creator withdraws a map and after a
+moderator removes an unsafe version. A withdrawn map can stay available to existing saves if permissions allow.
+For a version that must be disabled, explain the reason in the save picker and offer a safe checkpoint or a
+way to export recoverable progress where supported. Test that reinstatement after an appeal restores only the
+approved version and its allowed audience.
+
 In a hypothetical habit-tracking app for daily exercise, invited partners share a weekly plan and choose when
 encouragement is welcome. Completion and rest count as choices the user can explain on their own terms.
 Private logs remain private unless the user selects an item to share. Either person can leave or mute the
@@ -100,6 +119,9 @@ provides no guarantee that a given queue policy will feel fair to another game's
 civil society harm framework supplies categories and operating practices. Track prevalence and severity with
 qualitative follow-ups alongside reports. Changes in reporting ease can change report counts without a
 corresponding change in harm.
+As of December 2026, Valve's Steam Workshop docs describe curated and ready-to-use distribution. Epic's
+Fortnite docs show private staging, release review, listed and unlisted discovery, and an appeal path. These
+are first-party workflow examples. Test compatibility and save recovery against your own content rules.
 
 ## Common mistakes
 
@@ -131,3 +153,6 @@ a poor fit. Asynchronous solo challenges and private progress can serve players 
 - Microsoft Research, [*TrueMatch Matchmaking System*](https://www.microsoft.com/en-us/research/project/truematch/) (undated, reviewed 2026) — queue-time, skill, and latency trade-offs.
 - Fair Play Alliance and ADL Center for Technology and Society, [*Disruption and Harms in Online Gaming Framework*](https://thrivingingames.org/disruption-and-harms-in-gaming-framework/) (framework published 2020, resource reviewed 2026) — harm assessment, reporting, and moderation.
 - Strava, [*What Is Kudos?*](https://support.strava.com/en-us/articles/15402054-what-is-kudos) (help center reviewed 2026) — product documentation for acknowledgment.
+- Valve, [*Steam Workshop*](https://partner.steamgames.com/doc/features/workshop) (reviewed December 2026) — curated and ready-to-use approaches to community content distribution.
+- Epic Games, [*Publishing from the Creator Portal*](https://dev.epicgames.com/documentation/fortnite/publishing-from-the-creator-portal-in-fortnite-creative) (reviewed December 2026) — private versions, release review, and visibility settings.
+- Epic Games, [*Island Moderation Tips and FAQs*](https://dev.epicgames.com/documentation/en-us/fortnite/island-moderation-tips-and-faqs-in-fortnite-creative) (reviewed December 2026) — reports, decisions, resubmission, and appeals.

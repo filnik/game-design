@@ -56,6 +56,8 @@ of the design, alongside implementing it.
 
 ## Lessons to transfer
 
+- **Games:** Use [Cozy games and life simulation](../../topics/game-design/genres/08-cozy-and-life-sim.md) to
+  prototype an ordinary day, a seasonal transition, and a return after an absence.
 - **Games:** Build a routine around a useful result the player values, and leave part of the day for their own
   agenda. Present the next opportunity for a missed task and test whether players can find it.
 - **Games:** Map each deadline to its cost and recovery path. Reserve irreversible consequences for cases where

@@ -13,10 +13,11 @@ Its freemium business includes paid subscriptions, advertising, and in-app purch
 
 ## Design moves
 
-- **Streak and Streak Freeze.** Finishing a lesson records a practice day. A Freeze equipped ahead
-  of an absence can preserve the chain through a missed day. Showing continuity makes prior effort
-  salient, while the exception creates a way back after a disruption.
-  See [behavioral economics for engagement](../../topics/psychology/04-behavioral-economics-for-engagement.md).
+- **Streak and Streak Freeze.** Finishing a lesson records a practice day. Duolingo's 2021 engineering
+  account describes a Freeze equipped before the missed day to protect continuity. When a streak has
+  already broken, offer a fresh start and preserve completed work. See the [streak options in the
+  elements catalog](../../topics/gamification/07-gamification-elements-catalog.md#progress-and-recognition)
+  and [fresh starts](../../topics/psychology/04-behavioral-economics-for-engagement.md#progress-investment-and-restarting).
 - **XP and leagues.** Activities earn experience points, and relative XP places learners on a league
   leaderboard. Learners can move up through leagues. This gives practice an immediate payoff
   and a short competitive horizon. Learners can also optimize the score through activities that
@@ -35,7 +36,8 @@ Its freemium business includes paid subscriptions, advertising, and in-app purch
 
 - **Company experiment.** Duolingo's 2017 write-up reports that offering the historical Weekend Amulet,
   which protected the streak through the weekend, made learners 4% more likely to return a week later.
-  The outcome was return behavior. The result belongs to that offer and experiment population.
+  The result measures return for that offer and experiment population. Distress and proficiency need
+  their own measures.
 - **Company growth.** Duolingo's Q3 2026 shareholder letter reports average daily active users rising
   from 50.5 million in Q3 2025 to 64.9 million in Q3 2026. These are aggregate figures for the product.
   The letter provides no estimate of the growth attributable to streaks, leagues, or notifications.
@@ -65,8 +67,8 @@ Its freemium business includes paid subscriptions, advertising, and in-app purch
 
 - **Apps.** Pick the smallest action worth repeating. In a hypothetical language-learning app for
   adults, count a short, substantive practice session and track delayed recall and speaking separately.
-  Offer a break and a straightforward way to resume. Test reminders against muted notifications,
-  return after missed days, and the mix of practice activities.
+  Offer advance protection before a break and a free restart after a lapse. Test whether learners return
+  after each path, how they describe pressure, and which practice activities they choose.
 - **Games.** Use optional leagues for repeatable challenges with a real skill component. Test whether
   players repeat trivial content for score and whether the mode still works for players who skip days.
 - **Boundary.** Daily continuity fits frequent practice. It transfers poorly to irregular tasks,

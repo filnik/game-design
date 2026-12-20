@@ -55,11 +55,11 @@ pass, and a mechanic that fails the ethics checks is dropped, not shipped with a
 
 | Area | Covers | Start at |
 |---|---|---|
-| Gamification | Octalysis, the player journey, HEXAD, Werbach's 6D, the Hook Model, Fogg's Behavior Model, an elements catalog, critiques, learning and behavior change | [synthesis/gamification.md](synthesis/gamification.md) |
+| Gamification | Octalysis, the player journey, HEXAD, Werbach's 6D, the Hook Model, Fogg's Behavior Model, an elements catalog, critiques, learning, behavior change, retail loyalty, financial apps | [synthesis/gamification.md](synthesis/gamification.md) |
 | Psychology | Self-Determination Theory, flow, reinforcement schedules, behavioral economics, player motivation models, what the evidence on gamification shows | [synthesis/gamification.md](synthesis/gamification.md) |
-| Game design | Foundations (MDA, Schell, Koster, Fullerton, interesting choices, pillars), systems (loops, progression, economy, balance, randomness, opponent AI, multiplayer, monetization), craft (levels, onboarding, game feel, narrative, accessibility, playtesting, documents, scope), genres | [synthesis/game-design.md](synthesis/game-design.md) |
+| Game design | Foundations (MDA, Schell, Koster, Fullerton, interesting choices, pillars), systems (loops, progression, economy, balance, randomness, opponent AI, multiplayer, monetization), craft (levels, onboarding, game feel, narrative, accessibility, playtesting, documents, scope, indie release), eight genre guides (strategy and 4X, roguelikes, puzzle, casual mobile, narrative and choice, action and shooters, RPGs, cozy and life sim) | [synthesis/game-design.md](synthesis/game-design.md) |
 | Ethics | Dark patterns, ethical gamification, loot-box and monetization law by jurisdiction, minors and wellbeing | [topics/ethics/](topics/ethics/) |
-| Case studies | 12 apps (Duolingo, Strava, Habitica, Forest, Stack Overflow…) and 12 games (Slay the Spire, Into the Breach, Civilization, Stardew Valley, Hades…) | [gallery/](gallery/) |
+| Case studies | 16 apps (including Duolingo, Strava, GitHub, Snapchat Streaks, Starbucks Rewards, and Wikipedia newcomer governance) and 15 games (including Slay the Spire, Stardew Valley, Factorio, Dominion, and Among Us) | [gallery/](gallery/) |
 | Playbook | Proportion matrix by kind of product, the two procedures, the GAM and GD checklists, templates | [playbook/](playbook/) |
 
 Not sure where to look? The [decision matrix](synthesis/decision-matrix.md) maps a symptom ("users drop at day 3",

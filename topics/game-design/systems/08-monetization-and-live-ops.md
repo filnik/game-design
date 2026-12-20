@@ -70,17 +70,12 @@ Use ranges, compare to acquisition and servicing costs, and update the forecast 
 
 ### Random virtual items and platform rules
 
-As of December 2026, under Apple's App Review Guideline **3.1.1**, players must be able to see the odds for
-each type of item in a paid random draw before they buy it (Apple, reviewed December 2026). Google Play's
-**Payments** policy calls for a clear odds disclosure near the purchase step, before the player pays
-(Google, reviewed December 2026). Treat these as store requirements. Regional laws and obligations concerning
-minors need their own review.
-
-If a paid offer includes conditional odds, duplicates, or a guarantee, document the current state the user
-is buying into and keep the purchase-screen disclosure tied to the same configuration as the resolver. Verify
-how paid currency affects the flow. Consider direct item choice where it gives equivalent expressive value,
-especially for young audiences. See [loot boxes and monetization law](../../ethics/03-loot-boxes-and-monetization-law.md)
-and [minors and wellbeing](../../ethics/04-minors-and-wellbeing.md).
+Use the [paid-offer review in Loot boxes and monetization law](../../ethics/03-loot-boxes-and-monetization-law.md#how-to-apply-it)
+for current market and store rules, price and odds disclosures, and guarantee checks. Use
+[Randomness and uncertainty](05-randomness-and-uncertainty.md#how-to-apply-it) to test whether the preview describes
+the resolver in the player's current state. At the business-model decision, compare repeat paid draws with direct
+item choice and assess whether each offer can support the promised access, fair play and team capacity. Review
+[age-appropriate access](../../ethics/04-minors-and-wellbeing.md) wherever minors can reach the offer.
 
 ## Worked example
 
@@ -97,6 +92,32 @@ Scope a small scenario rotation with a content budget and a way to finish later.
 cohorts alongside fair-play support and purchase reports. If the team cannot staff economy tuning and player
 support, the live model lacks a critical dependency regardless of projected acquisition.
 
+The team wants an optional river-flood scenario to give players a different supply problem and a reason to
+return to ordinary play afterward. Eligible accounts have unlocked supply scenarios on a supported build.
+Enroll accounts on their first eligible session during the event window, including late arrivals. Randomly
+assign access with a skippable home tile or holdout with the ordinary rotation. Log eligibility and assignment
+for both groups. Record actual tile views, scenario starts and finishes, and the time left at first exposure.
+Include assigned accounts who never saw the tile when estimating the effect of offering the event. Use
+exposure and participation to diagnose where the offer lost players.
+
+Compare event, ordinary, and total scenario turns during the same calendar dates. Inspect weekday and weekend
+mix, holidays, concurrent updates, and how much event time each entry cohort had. For each entry cohort,
+compare the share of assigned accounts that play an ordinary scenario turn in the week starting on the first
+calendar day after closing, using the same time zone and dates for the holdout. Wait for the full window and run the
+[experiment integrity checks](../craft/06-playtesting-and-metrics.md#run-experiments-when-traffic-and-design-allow).
+With little traffic, compare earlier rotations matched on weekdays, progression, and time since entry. Add
+short diaries or interviews about what the event displaced and why players returned. Treat the comparison
+as observational because calendar events or player mix can still explain differences.
+
+Set guardrails before opening. Give players a way to finish later and keep earned rewards. Exclude daily
+attendance requirements, expiring purchases, and competitive advantages. Review late-entry completion,
+reports of rushing or lost progress, and whether players can stop at an ordinary save point. Suppose event
+participation grows while ordinary turns fall, return shows no clear improvement, and diaries describe rushing
+to finish while the tile is up. **Revise** the rotation by explicitly offering an archive and moving the tile
+away from the continue button, then retest. **Keep** it if players value the scenario, post-event return meets
+the agreed target, and guardrails hold. **Stop** it if players lose earned progress or feel pushed to pay, or if
+the revised rotation offers no lasting value and still displaces ordinary play. Preserve valid progress when pausing.
+
 ## Evidence and limits
 
 Close and colleagues (2021) pooled self-reports from 7,771 loot-box purchasers in a peer-reviewed study. In that
@@ -106,6 +127,9 @@ Higher spending was associated with higher problem gambling scores. The study de
 Use this evidence to inspect spend concentration and player harm in your own model, with the revenue source
 and population explicit. Valve's retrospective is a company account of production and delivery trade-offs.
 The KPI definitions describe business observations whose changes need a credible comparison to interpret.
+Long and colleagues' GDC session gives practitioner examples of diaries, analytics, and other retention
+research. Diaries can explain a decision to return or skip an event, while a valid experiment is needed to
+estimate the effect of the offer with the design above.
 
 ## Common mistakes
 
@@ -138,5 +162,4 @@ the cadence. A complete paid game can deliver its value through campaigns and oc
 - James Close et al., [*Secondary Analysis of Loot Box Data: Are High-Spending “Whales” Wealthy Gamers or Problem Gamblers?*](https://wlv.openrepository.com/bitstream/2436/623924/3/Close_et_al_Secondary_analysis_of_loot_box_data_2021.pdf#page=4), *Addictive Behaviors* (2021), DOI 10.1016/j.addbeh.2021.106851 — self-reported spending concentration and gambling association.
 - ironSource content team, [*Mobile Game KPIs, Analytics & Metrics Every Developer Should Be Paying Attention To*](https://unity.com/blog/mobile-game-kpis-analytics-and-metrics) (2020) — retention, active users, ARPDAU, and LTV.
 - Unity, [*Analytics Dashboards*](https://docs.unity.com/en-us/analytics/dashboards/dashboards) (documentation reviewed 2026) — operational metric definitions.
-- Apple, [*App Review Guidelines*](https://developer.apple.com/app-store/review/guidelines/) (reviewed December 2026) — odds disclosures under guideline 3.1.1.
-- Google, [*Google Play Payments Policy*](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en-GB) (reviewed December 2026) — advance odds disclosure near the purchase.
+- Sebastian Long, Sarah Romoslawski, Alexander Kohorst, Molly Sirota, and Jennifer Torson, [*Research Methods to Improve Live Game Retention, D1 to D100*](https://gdcvault.com/play/1026091/Research-Methods-to-Improve-Live) (GDC, 2019, session overview) — practitioner use of diaries, analytics, surveys, and playtests for retention research.

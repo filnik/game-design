@@ -19,8 +19,9 @@ It writes nothing.
 
 ## `/gamify [product] [--audit] [--out PATH]`
 
-For a non-game product or one feature of it. The input can be a description, a repository path, a store or web URL, or
-screenshots.
+For a non-game product or one feature of it, including an app with a playable component when the requested work is
+about app behavior. The input can be a description, a repository path, a store or web URL, or screenshots. See the
+[handoff for apps with a playable game](../../playbook/01-proportion-matrix.md#apps-with-a-playable-game).
 
 **Design mode** (default) follows [the gamify procedure](../../playbook/02-gamify-procedure.md):
 
@@ -43,7 +44,8 @@ evidence and its GAM item. Output: `gamification-audit-YYYY-MM-DD.md`.
 
 ## `/game-concept [idea] [--review] [--out PATH]`
 
-For a video game. The input can be an idea in a few lines, a design document or a game repository.
+For a video game or a playable component inside an app. The input can be an idea in a few lines, a design document
+or a game repository.
 
 **Concept mode** (default) follows [the game concept procedure](../../playbook/04-game-concept-procedure.md):
 constraints, player fantasy and target aesthetics, pillars, the core loop at three time scales and its decisions, the

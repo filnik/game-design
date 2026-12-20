@@ -63,7 +63,10 @@ For a network request, confirmation belongs to the confirmed result. A pending s
 while a retry or undo gives the user a meaningful recovery path.
 
 **Produce** a feedback specification for the most important actions. Record the triggering state, cues and
-their timing, priority, interruption behavior, and equivalent cues under accessibility settings.
+their timing, priority, interruption behavior, and equivalent cues under accessibility settings. Across a whole
+encounter, assign priority from the next decision and its deadline. Specify which visual layers stay legible,
+which sounds can attenuate or drop, and when normal presentation resumes. Review every cosmetic against the same
+specification.
 
 ## Worked example
 
@@ -73,9 +76,20 @@ plays. An ordinary hit gives the target a brief flinch and visible health change
 more emphatic impact beat followed by removal from the board. In fast mode, the animation can resolve
 immediately while the damage, block, and defeated unit remain readable in the board state and combat log.
 
-Testing starts with a long chain of effects. If camera movement obscures which target was hit, keep the target
-marker stationary and move the reaction to the unit. If a sequence stalls play, shorten its presentation and
-test that input and outcomes stay correct when animation skip and reduced motion are both enabled.
+Use a turn where a finishing hit triggers a reward flourish just as surviving enemies reveal their next actions.
+Repeat the brief across the preview, resolution, and next player choice.
+
+| Priority | On the board | In the mix |
+| --- | --- | --- |
+| Threats the next choice can avert | Keep each enemy's identifying silhouette and wind-up across skins. Draw persistent source, target, and action-order markers above particles. Use shape and text so order survives reduced motion and muted audio. | Play a distinct warning at reveal. When warnings overlap, cue the one that resolves first and retain both on the board. Lower music and reward sounds until the warning clears. |
+| Action and outcome | Keep the selected target, health change, and block result visible through hit effects and animation skips. Record the sequence in the combat log. | Keep an impact cue short and lower it under the warning. Restore the normal mix for the next quiet selection. |
+| Atmosphere and cosmetics | Keep the reward flourish behind the board markers and cut it when it would obscure a unit. | Let music change with encounter state. Fade in a victory accent once further threats have cleared. |
+
+Replay that turn with simultaneous threats, the largest effect chain, and the smallest supported view. Compare
+the base and an alternate skin at normal speed and with fast mode, reduced motion, and muted sound. Before the
+next card is committed, ask players which enemy acts first, who each enemy threatens, and what the last card
+changed. Replay with music and effects loud to check the warning remains identifiable. If a cue fails, adjust
+the occluding layer or competing sound and replay the same turn.
 
 **Hypothetical B2B expense-reporting tool used by finance teams.** Submitting an expense puts the form into a
 visible pending state and guards against duplicate submissions. Confirmation updates the row to submitted
@@ -89,6 +103,8 @@ Swink and Saffer offer design frameworks for different types of interaction. The
 specific prototypes. Hicks and colleagues (2018) derive a framework from a survey of 17 game developers and
 refine it by applying it to two commercial games. Their work helps identify candidate qualities to test.
 Evaluating an individual embellishment calls for a comparison in the intended game.
+Riot's clarity article and the *Overwatch* sound team's GDC session are practitioner accounts of prioritizing
+gameplay cues. Use them to draft a hierarchy, then test that hierarchy in the target encounter.
 
 Look for trade-offs between emphasis and clarity, especially with high repetition or overlapping effects.
 A polished response can make an action easier to understand while leaving issues with the underlying decision
@@ -114,6 +130,8 @@ or control scheme untouched. Test the specific effect on the target device and w
 - [Core loops](../systems/01-core-loops.md) for deciding which repeated actions deserve feedback.
 - [Playtesting and metrics](06-playtesting-and-metrics.md) for verifying cause and effect in actual play.
 - [Gamification elements catalog](../../gamification/07-gamification-elements-catalog.md) for separating task feedback from added reward mechanics.
+- [Action, platforming, and shooters](../genres/06-action-platforming-and-shooters.md) — test control, camera,
+  attack windows, and layout in the same encounter.
 
 ## Sources
 
@@ -122,3 +140,5 @@ or control scheme untouched. Test the specific effect on the target device and w
 - Jan Willem Nijman, [*The Art of Screenshake*](https://www.youtube.com/watch?v=AJdEqssNZ-U) (INDIGO Classes, 2013) — demonstration of timing, recoil, and audiovisual impact.
 - Dan Saffer, [*Microinteractions: Designing with Details*](https://www.oreilly.com/library/view/microinteractions/9781449342760/) (1st ed., O'Reilly Media, 2013) — trigger, rules, feedback, and loops and modes.
 - Kieran Hicks, Patrick Dickinson, Jussi Holopainen, and Kathrin Gerling, [*Good Game Feel: An Empirically Grounded Framework for Juicy Design*](https://dl.digra.org/index.php/dl/article/view/936/) (DiGRA, 2018, DOI 10.26503/dl.v2018i1.936) — empirical characterization of juicy design.
+- Riot Games, [*Clarity in League*](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/) (2021) — cue hierarchy, character silhouettes, and readability across skins.
+- Scott Lawlor and Tomas Neumann, [*Overwatch – The Elusive Goal: Play by Sound*](https://www.gdcvault.com/play/1023010) (GDC, 2016, session overview) — practitioner account of coordinating music, sound effects, and dialogue around gameplay cues.

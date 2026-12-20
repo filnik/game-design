@@ -35,13 +35,21 @@ Status as of December 2026. Match the authority to the service, data, transactio
 | European Data Protection Board | The final Guidelines 03/2022, adopted in 2023, interpret GDPR obligations for social-media interfaces. Use their examples to review how a person finds privacy information, changes a setting, exercises a right or deletes an account. [EDPB final guidelines (2023)](https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf) |
 | US Federal Trade Commission | The published 2022 staff report describes practices around purchases, fees, subscriptions and privacy. The FTC announced a proposed administrative settlement with Epic Games in 2022 over alleged unwanted and unauthorized charges, including confusing purchase controls. The Commission finalized the billing order in 2023. It requires express informed consent before charging and bars blocking account access for disputing unauthorized charges. A separate action addressed children's privacy. [FTC report (2022)](https://www.ftc.gov/reports/bringing-dark-patterns-light) · [FTC announcement (2022)](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations?os=fno_journeys%3Dtrue) · [Final billing order announcement (2023)](https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making) |
 
+For mobile-game storefront disclosures, see the [UK release check for paid loot boxes](03-loot-boxes-and-monetization-law.md#united-kingdom).
+For multistep currency conversions and purchase disclosures, see the [Cognosphere order](03-loot-boxes-and-monetization-law.md#united-states).
+
 ## How to apply it
 
 1. **Write down the user's goal.** Name the choice they came to make and the product's incentive at that moment. Look for conflicts when conversion, minutes played, notifications or invitations count toward a team target.
-2. **Trace both paths.** Walk through accepting and declining, including first run, re-entry after refusal, checkout, retries and refunds. Capture labels, defaults, prompts, intermediate currencies and consequences. For games, also trace the unpaid path and play through a missed event.
+2. **Trace both paths on screen.** Use the [participant-control review](02-ethical-gamification.md#how-to-apply-it)
+   for acceptance, refusal, and returning. Annotate labels, defaults, prompts, intermediate currencies and
+   consequences. Exercise checkout, retries, refunds, unpaid play and missed events where applicable.
 3. **Record the burden.** Identify extra time, cost, data or social exposure. Identify who bears it and who benefits. Include people using a shared device, playing intermittently, with accessibility settings enabled or with limited spending authority.
 4. **Test comprehension and control.** Give participants a task with a clear intention, such as previewing an item without buying it. Ask them to predict the consequence before committing, find the decline option, and recover from a plausible error. Observe accidental purchases, resets, mistaken expectations and repeated prompts after refusal.
-5. **Keep a decision log.** Record the screen and game state, the affected group, the source of the concern, the fix, and how to verify it. Resolve the underlying rule where the interface accurately describes an unfair burden.
+5. **Keep a screen audit record.** Capture the screen and state, the affected group, the rule or design that
+   caused the problem, the fix, and a reproducible retest. Use the
+   [participant-control review](02-ethical-gamification.md#how-to-apply-it) to assign the risk owner and make
+   the launch decision. Resolve the underlying rule where the interface accurately describes an unfair burden.
 
 ### Walk through decisions in context
 

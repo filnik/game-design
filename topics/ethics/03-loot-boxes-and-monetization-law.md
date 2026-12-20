@@ -12,20 +12,181 @@ Trace an offer through any purchased currency, premium pass, paid key or bundle 
 
 ### Jurisdictions as of December 2026
 
-| Market | Status and implications |
-| --- | --- |
-| Belgium | The Gambling Act of 1999 is in force. In its 2018 investigation the Belgian Gaming Commission concluded that paid boxes in several games it examined met the existing legal definition of games of chance. This is a regulator's application of gambling law to specific implementations. A bill filed in November 2026 to clarify the law on loot boxes and strengthen enforcement remains pending in the Chamber. [Gambling Act](https://economie.fgov.be/fr/legislation/loi-du-7-mai-1999-sur-les-jeux) · [Commission report (2018, copy hosted outside government)](https://www.azarplus.com/fotos/file/11_05_18/onderzoeksrapport-loot-boxen-Engels-publicatie.pdf#page=1) · [Chamber bill (2026)](https://www.dekamer.be/flwb/pdf/56/1922/56K1922001.pdf#page=1) · [Chamber status](https://www.dekamer.be/kvvcr/showpage.cfm?cfm=flwbn.cfm%3Flang%3DN&dossierID=1922&language=nl&legislat=56&section=%7Cflwb) |
-| Netherlands | In 2022 the Council of State overturned the gambling regulator's penalty order against EA. It held that the FIFA Ultimate Team packs at issue were part of the wider game and did not constitute a separate game of chance under the law. Check new mechanics against their own facts, including how the draw is played and how items are used or traded. [Council of State, ECLI:NL:RVS:2022:690 (2022)](https://www.raadvanstate.nl/uitspraken/@130150/202005769-1-a3/) |
-| United Kingdom | The government's 2022 response said most loot boxes fall outside the Gambling Act 2005, which generally applies in Great Britain. It pointed to rewards that typically have value only inside the game. Ukie coordinated voluntary safeguards in 2023, including parental controls and disclosure. The December 2026 government review found gaps and announced further industry commitments, with details expected in January 2027. The objective remains parental permission for children's purchases. [Gambling Act 2005, section 6](https://www.legislation.gov.uk/ukpga/2005/19/section/6) · [Government response (2022)](https://www.gov.uk/government/calls-for-evidence/loot-boxes-in-video-games-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-loot-boxes-in-video-games) · [Written statement (December 2026)](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2026-12-04.pdf#page=105) |
-| Spain | The 2025 bill on minors in digital environments proposed restricting minors' access to covered random-reward mechanisms in Article 5. The bill lapsed without enactment when the legislature was dissolved in October 2026, under the Congress rule for pending bills. Assess applicable consumer law and any gambling classification for the design in question. [Congress bill text (2025, hosted by Valencia Noticias)](https://valencianoticias.com/wp-content/uploads/2026/02/BOCG-15-A-52-1.pdf#page=20) · [Congress Standing Orders, Article 207](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207) · [Dissolution decree (2026)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742) |
-| Germany | The USK has included usage risks such as purchase incentives, loot boxes and pressure to keep playing in its assessment of newly submitted games since January 2023 under the revised youth-protection framework. Such features may influence the age rating and generate supplementary information. Submit representative purchase and play flows. [USK criteria announcement](https://usk.de/usk-pressemitteilung-umsetzung-neues-jugendschutzgesetz/) |
-| Australia | Mandatory classification minimums have applied since 22 September 2024. Paid chance-based in-game purchases receive at least M, an advisory rating. Simulated gambling receives at least R18+, which is restricted to adults. The categories address different features, so evaluate both before submitting. [Australian Classification (2024 rules)](https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games) |
-| Brazil | Digital ECA, Law 15.211/2025, has been in force since 17 March 2026. Article 20 prohibits loot boxes in games directed at or likely to be accessed by children and adolescents, taking account of the relevant age classification. The Ministry identifies three ways to comply under the implementing decree. Verify age and block access for minors, offer a version without loot boxes, or block the feature by default. It asked ANPD to monitor titles without age verification in October 2026. ANPD's December update gives providers until 17 March 2027 to adapt to its age-assurance guidance, with compliance inspections under that timetable beginning on 18 March 2027. [Law](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm?pubDate=20250926) · [Ministry technical note (2026)](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/%40%40download/file#page=6) · [ANPD timetable (December 2026)](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes/anpd-publishs-guidelines-age-assurance-mechanisms-extends-deadline) · [Ministry statement (2026)](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/) |
-| Mainland China | The Ministry of Culture's 2016 notice required publication of draw probabilities when applied from 2017, and was repealed in 2019. General consumer-protection duties to provide accurate information remain in force. Include odds in the mainland release and verify the current licensing and disclosure requirements for the specific game locally. [Original notice (2016)](https://zwgk.mct.gov.cn/zfxxgkml/scgl/202012/t20201206_918193.html) · [Repeal notice (2019)](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/t20201204_906343.html) · [Consumer protection law, SAMR publication](https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html) |
-| Japan | The Consumer Affairs Agency explained in 2012 that *kompu gacha*, awarding an extra prize for completing a prescribed set of distinct randomly obtained items through paid draws, can fall within the prohibited card-matching method under the existing premium rules. Review collection bonuses and combination mechanics as well as individual draws. [CAA interpretation (2012)](https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/120518premiums_1.pdf) |
-| South Korea | Statutory odds disclosure under the Game Industry Promotion Act has applied since 22 March 2024. Article 33 and implementing rules specify disclosure by type of item in the game and on websites and advertising or promotional material as applicable. Check the decree for presentation, exemptions and mechanics that alter the odds. [Act, official English translation](https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=69946&key=17&type=part) · [Current implementing decree (2026)](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=56614) · [Disclosure schedule (2024)](https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=154666293&gubun=#page=1) · [Ministry monitoring (2024)](https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407) |
-| United States | The FTC announced a proposed Epic Games settlement in 2022 over alleged unwanted and unauthorized in-game purchases, and finalized the administrative billing order in 2023. In January 2025 a federal court entered a stipulated order against Cognosphere, doing business as HoYoverse, over *Genshin Impact*. The complaint alleged deception about real costs and odds and violations of children's privacy law. The order requires parental permission for covered purchases by players under 16, an option to buy chances directly with real money, and price and odds disclosures. These are case-specific enforcement actions. [Epic announcement (2022)](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations?os=fno_journeys%3Dtrue) · [Epic billing order (2023)](https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfinalconsent.pdf#page=24) · [Cognosphere case file (2025)](https://www.ftc.gov/legal-library/browse/cases-proceedings/222-3152-cognosphere-llc-us-v) · [Entered Cognosphere order (2025, court document hosted by Justia)](https://cases.justia.com/federal/district-courts/california/cacdce/2%3A2025cv00447/954513/8/0.pdf?ts=1737532342) |
-| European Union | The CPC Network published principles in March 2025 explaining how existing consumer rules apply to purchased virtual currencies, including showing prices in real money, avoiding cost obfuscation and forced currency purchases, respecting withdrawal rights and protecting vulnerable consumers. The Commission proposed the Digital Fairness Act on 11 November 2026. The proposal is in Parliament's preparatory phase. The proposed rules address real-money prices, disabling paid currencies by default in specified circumstances involving minors, disclosing and allowing users to disable paid random rewards, and withholding those rewards from minors where specified. [CPC principles (2025)](https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key%2520principles%2520on%2520in-game%2520virtual%2520currencies.pdf#page=1) · [Commission proposal (2026)](https://ec.europa.eu/info/law/better-regulation/api/download/090166e536be656f#page=1) · [Parliament summary](https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1923119) · [Legislative status](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29) |
+This checklist is not legal advice. Verify current requirements for the actual feature, market and build before release.
+
+#### Belgium
+
+For paid random draws, check whether the mechanic meets the definition of a game of chance under the Gambling
+Act of 7 May 1999. The Gaming Commission concluded in 2018 that several games it reviewed met that definition.
+The Chamber's November 2026 bill to clarify the rules for paid random rewards is pending.
+[1999 Gambling Act](https://www.ejustice.just.fgov.be/eli/loi/1999/05/07/1999010222/justel) ·
+[Chamber record of the 2018 findings](https://www.dekamer.be/doc/CCRI/html/56/ic107x.html) ·
+[Bill 56K1922 (2026)](https://www.dekamer.be/flwb/pdf/56/1922/56K1922001.pdf) ·
+[Bill status (December 2026)](https://www.dekamer.be/kvvcr/showpage.cfm?cfm=flwbn.cfm?lang%3DN&dossierID=1922&language=nl&legislat=56&section=%7Cflwb)
+
+#### Netherlands
+
+For paid packs, check how the draw fits into play and how items can be traded. In 2022 the Council of
+State overturned the gambling regulator's penalty order against EA. It held that the FIFA Ultimate Team
+packs at issue were part of the wider game and did not constitute a separate game of chance under the
+law. Check new mechanics against their own facts, including how the draw is played and how items are
+used or traded.
+[Council of State, ECLI:NL:RVS:2022:690 (2022)](https://www.raadvanstate.nl/uitspraken/@130150/202005769-1-a3/)
+
+#### United Kingdom
+
+- **Gambling law.** Trace sale, trade and cash-out of prizes. In Great Britain the Gambling Act 2005 applies.
+  The UK government's July 2022 assessment said most loot boxes fall outside it because their rewards usually
+  have value only inside the game. Northern Ireland has its own 1985 Order, amended in 2022. Whether a particular
+  paid loot box constitutes gaming under that Order is unverified as of 20 December 2026. Get a local assessment
+  for a Northern Ireland release with paid draws.
+  [Gambling Act 2005, section 6](https://www.legislation.gov.uk/ukpga/2005/19/section/6) ·
+  [Government response (July 2022)](https://www.gov.uk/government/calls-for-evidence/loot-boxes-in-video-games-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-loot-boxes-in-video-games) ·
+  [Betting, Gaming, Lotteries and Amusements (Northern Ireland) Order 1985](https://www.legislation.gov.uk/nisi/1985/1204/contents) ·
+  [Betting, Gaming, Lotteries and Amusements (Amendment) Act (Northern Ireland) 2022](https://www.legislation.gov.uk/nia/2022/14/contents)
+- **Store listing.** For App Store and Google Play listings within CAP's remit and accessible to UK audiences,
+  including Northern Ireland, the ASA and CAP notice of 26 February 2026 calls for prominent disclosure of paid
+  loot boxes, including when bought with virtual currency available only by purchase. Put it next to the general
+  in-app purchase disclosure or prominently at the top of the description. Generic purchase labels and itemized
+  price lists alone are insufficient. The notice set 26 May 2026 for active monitoring. Check the listing as
+  users see it and verify pre-purchase odds separately against the store policies below.
+  [ASA and CAP enforcement notice (February 2026)](https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html) ·
+  [Gambling Commission, ASA remit in Northern Ireland (2026)](https://www.gamblingcommission.gov.uk/about-us/guide/page/our-role-and-remit-in-northern-ireland)
+- **Voluntary safeguards.** Use the UK-wide July 2023 industry guidance for parental permission and transparent
+  disclosures, including for the Northern Ireland release. The 4 December 2026 government review found gaps and
+  recorded further voluntary commitments, with more detail expected in January 2027.
+  [DCMS industry guidance update (July 2023)](https://www.gov.uk/guidance/loot-boxes-in-video-games-update-on-improvements-to-industry-led-protections) ·
+  [DCMS review (December 2026)](https://www.gov.uk/guidance/loot-boxes-independent-research-into-industry-led-principles) ·
+  [Written statement HCWS537 (December 2026)](https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS537)
+
+#### Spain
+
+Article 5 of the 2025 bill on minors in digital environments proposed restricting minors' access to covered
+random-reward mechanisms. The bill lapsed under Article 207 of the Congress Standing Orders when Royal Decree
+806/2026 dissolved the Cortes Generales in October 2026. Check the actual mechanic for applicable consumer and
+gambling requirements.
+[Congress bill amendments, BOCG 52-4 (December 2025)](https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-4.PDF#page=140) ·
+[Congress Standing Orders, Article 207](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207) ·
+[Dissolution decree (October 2026)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742)
+
+#### Germany
+
+For a new rating submission, include representative purchase and play flows. The USK has included usage
+risks such as purchase incentives, loot boxes and pressure to keep playing in its assessment of newly
+submitted games since January 2023 under the revised youth-protection framework. Such features may
+influence the age rating and generate supplementary information.
+[USK criteria announcement](https://usk.de/usk-pressemitteilung-umsetzung-neues-jugendschutzgesetz/)
+
+#### Australia
+
+Since 22 September 2024, in-game purchases linked to chance have an advisory minimum rating of M, including draws
+bought with paid currency or unlocked with paid keys. Simulated gambling, such as playable casino games, has an
+adult-only minimum rating of R18+. Chance rewards earned entirely through play and passive casino imagery alone
+fall outside these specific criteria. Check the resulting rating and consumer advice. Look for *Chance-based
+in-game purchases* for paid chance, *High-impact simulated gambling* for simulated gambling, or *Gambling themes*
+for gambling-like content below the simulated-gambling threshold.
+[Australian Classification guidance (September 2024)](https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games) ·
+[Industry fact sheet (2024)](https://www.classification.gov.au/sites/default/files/documents/game-guidelines-for-gambling-like-content-fact-sheet.pdf)
+
+For a live update, section 21 of the Classification Act makes a modified game unclassified unless an exception
+applies. For the exception in section 6 of the Modifications Instrument, verify that the change meets the
+instrument's definition of a minor or technical modification, leaves gameplay materially unchanged, keeps the
+original title and is unlikely to change the rating. Obtain a new classification before releasing a modification
+outside the exceptions.
+[Classification Act 1995, section 21 (February 2025 compilation)](https://www.legislation.gov.au/C2004A04863/2025-02-21/2025-02-21/text/original/pdf#page=59) ·
+[Modifications of Computer Games Instrument 2015, section 6 (March 2024 compilation)](https://www.legislation.gov.au/F2015L01078/latest) ·
+[Australian Classification, Modifications (accessed December 2026)](https://www.classification.gov.au/for-industry/exemptions-and-modifications/modifications)
+
+#### Brazil
+
+Article 20 of Digital ECA, in force since 17 March 2026, prohibits loot boxes in games directed at or likely
+to be accessed by minors, taking the age classification into account. Under Article 23 of the 18 March 2026
+decree, verify age and prevent minors from accessing the feature, offer a version without boxes, or block the
+feature entirely by default. For the default block, test that the player cannot buy or use a box via an existing
+balance, paid key, direct link or linked environment. Hiding the store button leaves those paths open.
+[Digital ECA, Article 20 (2025)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm) ·
+[Decree 12.880, Article 23 (March 2026)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm) ·
+[Ministry technical note 55 (October 2026)](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/%40%40download/file#page=6)
+
+See [Brazil's child-safety and age-assurance requirements](04-minors-and-wellbeing.md#brazil) for the ANPD timetable.
+
+#### Mainland China
+
+For paid random draws, check truthful disclosure and the conditions of the game's mainland approval. The Ministry
+of Culture's 2016 notice required publication of draw probabilities from May 2017 and was repealed in 2019. The
+NPPA's December 2023 consultation draft proposed new draw rules. An enacted nationwide successor to the draft's
+game-specific random-draw provisions is unverified as of 20 December 2026. General consumer information obligations
+apply. Verify current licensing and disclosure requirements locally and prepare to disclose the actual draw odds.
+[Ministry of Culture notice (2016)](https://zwgk.mct.gov.cn/zfxxgkml/scgl/202012/t20201206_918193.html) ·
+[Repeal notice (2019)](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/t20201204_906343.html) ·
+[Repealed documents, entry 49 (2019)](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/W020190927664226135766.doc) ·
+[NPPA consultation statement (December 2023)](https://www.nppa.gov.cn/xxfb/ywxx/202312/t20231223_823532.html) ·
+[Consumer Rights Protection Law (2013 revision)](https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html)
+
+#### Japan
+
+The Consumer Affairs Agency explained in 2012 that *kompu gacha*, awarding an extra prize for
+completing a prescribed set of distinct randomly obtained items through paid draws, can fall within the
+prohibited card-matching method under the existing premium rules. Review collection bonuses and
+combination mechanics as well as individual draws.
+[CAA interpretation (2012)](https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/120518premiums_1.pdf)
+
+#### South Korea
+
+- **Odds.** For covered chance items, disclose item types and odds in-game, on the website and in advertising or
+  promotions as applicable. Article 33 has applied since 22 March 2024. Review the decree for exceptions and
+  changing odds. Article 33-2, effective 1 August 2025, makes operators liable for loss caused by missing or false
+  disclosures unless they prove they acted without intent or negligence. For intentional violations, courts can
+  award up to triple the recognized loss. Keep live draw configurations and the corresponding published odds.
+  [MCST disclosure guidance (March 2024)](https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407) ·
+  [Decree, Article 19-2 (2026)](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=56614) ·
+  [Act 20738, Article 33-2 (January 2025)](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268737&viewCls=lsRvsDocInfoR)
+- **Domestic agent.** Since 23 October 2025, covered overseas operators without a Korean address or place of
+  business must designate a domestic agent to handle obligations including labeling. Check the decree's revenue,
+  installation or Ministry reporting criteria. Act 22085, promulgated on 20 October 2026 and effective on
+  21 April 2027, strengthens agent selection, supervision and continuity and adds duties to handle complaints
+  and respond to user harm. Some existing designations have a six-month transition. Record the responsible
+  operator and agent and verify whether the appointment needs to change.
+  [MCST designation guide (October 2025)](https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22052) ·
+  [Decree, Article 18-3 (March 2026)](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=196539) ·
+  [Act 22085 (October 2026)](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207&viewCls=lsRvsDocInfoR)
+
+#### United States
+
+For real-money purchases or paid-currency conversions, test informed consent, total cost, displayed odds and
+parental authorization. The FTC's final Epic Games billing order of March 2023 addressed unauthorized charges.
+In January 2025 the US District Court for the Central District of California entered a stipulated order in
+*United States v. Cognosphere*, No. 2:25-cv-00447-MCS-PVC, docket entry 8. The order requires Cognosphere to
+obtain parental permission for covered purchases by players under 16 and disclose costs and odds. Whenever it
+offers a covered draw, Cognosphere must give consumers a way to buy the chance directly in fiat currency,
+without buying or exchanging virtual currency, and clearly state the cost of that direct purchase.
+The complaint alleged misleading prices and odds and violations of children's privacy law.
+[FTC Epic billing order (March 2023)](https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfinalconsent.pdf#page=24) ·
+[FTC Cognosphere case file (January 2025)](https://www.ftc.gov/legal-library/browse/cases-proceedings/222-3152-cognosphere-llc-us-v) ·
+[Entered order, docket entry 8, section II (January 2025, Justia reading copy)](https://docs.justia.com/cases/federal/district-courts/california/cacdce/2:2025cv00447/954513/8)
+
+#### European Union
+
+- **Current consumer law.** For purchased virtual currency, check real-money price display, forced currency
+  purchases, withdrawal rights and pressure on vulnerable players against the CPC Network's March 2025 principles.
+  The March 2025 *Star Stable Online* action raised concerns about direct appeals to children, time pressure
+  and currency prices. The CPC Network also opened a dialogue with Microsoft and Activision Blizzard over
+  *Call of Duty Mobile* and *Diablo Immortal* in early 2026. Its tracker lists nine further coordinated actions
+  concerning in-game currencies alongside the September 2026 joint statement. The tracker describes suspected
+  infringements and dialogues with providers.
+  [CPC principles (March 2025)](https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key%2520principles%2520on%2520in-game%2520virtual%2520currencies.pdf) ·
+  [Star Stable announcement (March 2025)](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_831/IP_25_831_EN.pdf) ·
+  [CPC joint statement (September 2026)](https://commission.europa.eu/document/download/75ff33d4-77a6-4f14-916a-766a8c6c281c_en) ·
+  [Commission action tracker (December 2026)](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en)
+- **Proposals.** The 11 November 2026 Digital Fairness Act proposal is in Parliament's preparatory phase.
+  It addresses real-money prices, default restrictions on paid currencies in specified circumstances involving
+  minors, disclosure and opt-out for paid random rewards, and access to those rewards by minors. The separate
+  17 September 2026 EU KIDS Act proposal also addresses spending safeguards for covered games and app stores.
+  See [EU child-safety checks](04-minors-and-wellbeing.md#european-union) for current DSA obligations and the
+  KIDS Act's proposed safety-by-design measures.
+  [DFA proposal (November 2026)](https://ec.europa.eu/info/law/better-regulation/api/download/090166e536be656f) ·
+  [DFA procedure file (December 2026)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29) ·
+  [Commission, KIDS Act explanation (September 2026)](https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained)
 
 ### Store policies and ratings as of December 2026
 
@@ -40,7 +201,7 @@ Trace an offer through any purchased currency, premium pass, paid key or bundle 
 
 1. **Inventory offers.** Record direct payment, each conversion to virtual currency, free routes, paid passes, keys, time limits, trade or transfer, cash-out and effects on play. Identify who can see and buy each offer and under which profile or family settings.
 2. **Create a release matrix.** For every market and store, record age groups, rating and descriptor, applicable legal text or policy, status, disclosure point, and the decision to ship, alter, disable or seek local review. Include regional builds, cross-platform entitlements and post-launch updates.
-3. **Draft the purchase flow.** Put the price in real money and the actual odds on or next to the confirmation screen. Show the possible outcomes, duplicates, changing odds, limits and conditions. Make any separate currency step visible in the total cost, including required bundles.
+3. **Draft the purchase flow.** Put the price in real money and the actual odds on or next to the confirmation screen. Show the possible outcomes, duplicates, changing odds, limits and conditions. Make any separate currency step visible in the total cost, including required bundles. Verify any market-specific disclosure on the store listing before users download.
 4. **Audit the draw.** Derive display values from the same configuration as the live draw. Check probabilities for the exact offer and player state, including shared currency, guarantee counters and a rotating reward pool. Check whether each advertised guarantee is for a particular item or a broader group.
 5. **Exercise exceptional cases.** Test an account with an unknown age, a child on a parent's device, regional travel, offers after an update, reverting a transaction and interrupted checkout. Keep a versioned record of disclosures, approvals and live configuration changes.
 
@@ -52,9 +213,15 @@ A hypothetical **roguelite deckbuilder for PC and mobile** considers selling car
 
 The team chooses a fixed-price expansion whose card list is visible before checkout. It keeps surprise cards earned inside each run. Players can enjoy uncertainty through play, and a buyer can decide on the expansion using its known contents and price. The test build verifies that child accounts cannot reach a paid draw through menus, featured offers or a shared balance.
 
+For an Australian live update, the same deckbuilder team checks whether adding paid gems as a route to the
+existing random packs or adding a playable casino minigame falls within a modification exception. It considers
+how each change affects gameplay and the rating. It obtains a new classification for any nonexempt change
+before release and verifies the consumer advice on the updated listing.
+[Australian Classification, Modifications (accessed December 2026)](https://www.classification.gov.au/for-industry/exemptions-and-modifications/modifications)
+
 ## Evidence and limits
 
-Xiao (2023) found paid loot boxes in 82 of 100 iPhone games audited in Belgium in 2022 using a May 2021 top-grossing chart. Xiao, Henderson and Newall (2023) found odds disclosures in 48 of the 75 UK top-grossing iPhone games with first-party loot boxes in their 2021 sample (64.0%). Disclosure quality and prominence varied. These audits describe specific stores and dates. They support testing actual offers and visibility and give limited grounds for estimating today's compliance in a different market. [Belgium audit](https://scholars.cityu.edu.hk/ws/portalfiles/portal/279245379/278883886.pdf#page=1) · [UK audit](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286681)
+Xiao (2023) found paid loot boxes in 82 of 100 iPhone games audited in Belgium in 2022 using a May 2021 top-grossing chart. Xiao, Henderson and Newall (2023) found odds disclosures in 48 of the 75 UK top-grossing iPhone games with first-party loot boxes in their 2021 sample (64.0%). Disclosure quality and prominence varied. These audits describe specific stores and dates. They support testing actual offers and visibility and give limited grounds for estimating today's compliance in a different market. [Belgium audit](https://online.ucpress.edu/collabra/article/9/1/57641/195100/Breaking-Ban-Belgium-s-Ineffective-Gambling-Law) · [UK audit](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286681)
 
 The independent work published by the UK government in December 2026 found that the industry guidance had been only partly effective and identified variation in the findability and completeness of disclosures. The government's 2022 evidence review documented an association between loot-box spending and gambling-related harms without establishing causality. Put the receipt, controls and probabilities in the path the player actually takes and verify them after launch. [UK independent research (2026)](https://www.gov.uk/guidance/loot-boxes-independent-research-into-industry-led-principles) · [UK evidence review (2022)](https://www.gov.uk/government/calls-for-evidence/loot-boxes-in-video-games-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-loot-boxes-in-video-games)
 
@@ -81,44 +248,23 @@ For an adult paid draw that passes market and store review, disclose the current
 
 ## Sources
 
-- Belgian Federal Public Service Economy, [Gambling Act](https://economie.fgov.be/fr/legislation/loi-du-7-mai-1999-sur-les-jeux) (1999) — existing gambling framework.
-- Belgian Gaming Commission, [*Research Report on Loot Boxes*](https://www.azarplus.com/fotos/file/11_05_18/onderzoeksrapport-loot-boxen-Engels-publicatie.pdf#page=1) (2018, original report in translation, hosted outside government) — regulator's assessment of specific games.
-- Belgian Chamber of Representatives, [Bill 56–1922/001](https://www.dekamer.be/flwb/pdf/56/1922/56K1922001.pdf#page=1) (2026) — proposed amendments on loot boxes.
-- Belgian Chamber of Representatives, [Dossier 56K1922](https://www.dekamer.be/kvvcr/showpage.cfm?cfm=flwbn.cfm%3Flang%3DN&dossierID=1922&language=nl&legislat=56&section=%7Cflwb) (2026) — pending status.
-- Dutch Council of State, [Decision 202005769/1/A3](https://www.raadvanstate.nl/uitspraken/@130150/202005769-1-a3/) (2022) — dismissal of the FIFA penalty order.
-- UK Parliament, [Gambling Act 2005, section 6](https://www.legislation.gov.uk/ukpga/2005/19/section/6) (2005, current text) — definition of gaming and prizes in Great Britain.
-- UK Department for Digital, Culture, Media and Sport, [Response to the call for evidence on loot boxes](https://www.gov.uk/government/calls-for-evidence/loot-boxes-in-video-games-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-loot-boxes-in-video-games) (2022) — gambling classification and evidence.
-- UK Department for Culture, Media and Sport, [Independent research into industry-led principles](https://www.gov.uk/guidance/loot-boxes-independent-research-into-industry-led-principles) (2026) — implementation and disclosure results.
-- UK House of Commons, [Written statement HCWS537](https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2026-12-04.pdf#page=105) (2026) — government follow-up and industry commitments.
-- Spanish Congress, [Bill on minors in digital environments](https://valencianoticias.com/wp-content/uploads/2026/02/BOCG-15-A-52-1.pdf#page=20) (2025, official text hosted by Valencia Noticias) — proposed access restriction.
-- Spanish Congress, [Standing Orders, Article 207](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207) (consolidated text) — lapse of pending business after dissolution.
-- Spanish Official Gazette, [Royal Decree 806/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742) (2026) — dissolution of Parliament.
-- USK, [Revised review criteria](https://usk.de/usk-pressemitteilung-umsetzung-neues-jugendschutzgesetz/) (criteria applied from 2023) — Germany's usage-risk and rating assessment.
-- Australian Classification, [New classifications for gambling-like content in video games](https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games) (2024) — minimum ratings for paid chance and simulated gambling.
-- Presidency of Brazil, [Digital ECA, Law 15.211](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm?pubDate=20250926) (2025, consolidated) — ban for games directed at or likely to be accessed by minors.
-- Brazil Ministry of Justice and Public Security, [Technical note 55/2026](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/%40%40download/file#page=6) (2026) — implementation options and ministry assessment.
-- Brazil ANPD, [Age assurance guidance and timetable](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes/anpd-publishs-guidelines-age-assurance-mechanisms-extends-deadline) (December 2026) — adaptation and enforcement dates.
-- Brazil Ministry of Justice and Public Security, [Request for ANPD monitoring](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/) (2026) — regulatory follow-up.
-- China's Ministry of Culture, [Online game operations notice](https://zwgk.mct.gov.cn/zfxxgkml/scgl/202012/t20201206_918193.html) (2016) — historical probability disclosure rule.
-- China's Ministry of Culture and Tourism, [Administrative documents review](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/t20201204_906343.html) (2019) — repeal notice and [list of repealed documents](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/W020190927664226135766.doc).
-- China's State Administration for Market Regulation, [Consumer Rights and Interests Protection Law](https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html) (2013 revision) — general consumer information duties.
-- Japan Consumer Affairs Agency, [*Kompu gacha* and restrictions on premiums](https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/120518premiums_1.pdf) (2012) — application of the card-matching prohibition.
-- Republic of Korea, [Game Industry Promotion Act](https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=69946&key=17&type=part) (2023 disclosure amendment) — statutory duties.
-- Republic of Korea, [Enforcement Decree, Article 19-2](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=56614) (2026 version) — scope, exceptions and changes to odds.
-- Republic of Korea, [Enforcement Decree, disclosure schedule](https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=154666293&gubun=#page=1) (2024) — presentation and scope of disclosures.
-- Korea Ministry of Culture, Sports and Tourism, [Disclosure monitoring group](https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407) (2024) — effective date and implementation.
-- US Federal Trade Commission, [Epic Games proposed settlements](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations?os=fno_journeys%3Dtrue) (2022) — allegations and separate privacy and billing actions.
-- US Federal Trade Commission, [Final Epic Games billing order](https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfinalconsent.pdf#page=24) (2023) — purchase consent and disputes.
-- US Federal Trade Commission, [*United States v. Cognosphere* case file](https://www.ftc.gov/legal-library/browse/cases-proceedings/222-3152-cognosphere-llc-us-v) (2025) — complaint and proposed order.
-- US District Court for the Central District of California, [*United States v. Cognosphere*, entered stipulated order](https://cases.justia.com/federal/district-courts/california/cacdce/2%3A2025cv00447/954513/8/0.pdf?ts=1737532342) (2025, court document hosted by Justia) — enforceable price, probability and parental-consent terms.
-- Consumer Protection Cooperation Network, [Key principles on in-game virtual currencies](https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key%2520principles%2520on%2520in-game%2520virtual%2520currencies.pdf#page=1) (2025) — application of consumer-protection law.
-- European Commission, [Proposal for a Digital Fairness Act](https://ec.europa.eu/info/law/better-regulation/api/download/090166e536be656f#page=1) (2026) — proposed regulation.
-- European Parliament, [Legislative Observatory summary](https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1923119) (2026) — measures proposed for in-game spending and minors.
-- European Parliament, [Legislative Observatory procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29) (2026) — legislative status.
+- Belgian Federal Public Service Justice and Chamber of Representatives — gambling framework, the regulator's 2018 assessment and the 2026 bill and its status. [1999 Gambling Act](https://www.ejustice.just.fgov.be/eli/loi/1999/05/07/1999010222/justel) · [Chamber record of the 2018 findings](https://www.dekamer.be/doc/CCRI/html/56/ic107x.html) · [Bill 56K1922 (2026)](https://www.dekamer.be/flwb/pdf/56/1922/56K1922001.pdf) · [Bill status (December 2026)](https://www.dekamer.be/kvvcr/showpage.cfm?cfm=flwbn.cfm?lang%3DN&dossierID=1922&language=nl&legislat=56&section=%7Cflwb)
+- Dutch Council of State (9 March 2022) — judgment on the FIFA penalty order. [Council of State, ECLI:NL:RVS:2022:690 (2022)](https://www.raadvanstate.nl/uitspraken/@130150/202005769-1-a3/)
+- UK Parliament, Northern Ireland Assembly, DCMS, ASA and CAP, and the Gambling Commission (1985–2026) — gambling scope, advertising and industry safeguards. [Gambling Act 2005, section 6](https://www.legislation.gov.uk/ukpga/2005/19/section/6) · [Government response (July 2022)](https://www.gov.uk/government/calls-for-evidence/loot-boxes-in-video-games-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-loot-boxes-in-video-games) · [Betting, Gaming, Lotteries and Amusements (Northern Ireland) Order 1985](https://www.legislation.gov.uk/nisi/1985/1204/contents) · [Betting, Gaming, Lotteries and Amusements (Amendment) Act (Northern Ireland) 2022](https://www.legislation.gov.uk/nia/2022/14/contents) · [ASA and CAP enforcement notice (February 2026)](https://www.asa.org.uk/resource/enforcement-notice-disclosure-of-loot-boxes-in-app-stores.html) · [Gambling Commission, ASA remit in Northern Ireland (2026)](https://www.gamblingcommission.gov.uk/about-us/guide/page/our-role-and-remit-in-northern-ireland) · [DCMS industry guidance update (July 2023)](https://www.gov.uk/guidance/loot-boxes-in-video-games-update-on-improvements-to-industry-led-protections) · [DCMS review (December 2026)](https://www.gov.uk/guidance/loot-boxes-independent-research-into-industry-led-principles) · [Written statement HCWS537 (December 2026)](https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS537)
+- Spanish Congress and Official Gazette (1982–2026) — proposed restrictions, rules on pending business and dissolution. [Congress bill amendments, BOCG 52-4 (December 2025)](https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-52-4.PDF#page=140) · [Congress Standing Orders, Article 207](https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196#a207) · [Dissolution decree (October 2026)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742)
+- USK (criteria applied from January 2023) — usage risks in classification. [USK criteria announcement](https://usk.de/usk-pressemitteilung-umsetzung-neues-jugendschutzgesetz/)
+- Australian Government and Australian Classification (1995–2026) — ratings, declassification and exceptions. [Australian Classification guidance (September 2024)](https://www.classification.gov.au/classification-ratings/new-classifications-for-gambling-content-video-games) · [Industry fact sheet (2024)](https://www.classification.gov.au/sites/default/files/documents/game-guidelines-for-gambling-like-content-fact-sheet.pdf) · [Classification Act 1995, section 21 (February 2025 compilation)](https://www.legislation.gov.au/C2004A04863/2025-02-21/2025-02-21/text/original/pdf#page=59) · [Modifications of Computer Games Instrument 2015, section 6 (March 2024 compilation)](https://www.legislation.gov.au/F2015L01078/latest) · [Australian Classification, Modifications (accessed December 2026)](https://www.classification.gov.au/for-industry/exemptions-and-modifications/modifications)
+- Presidency of Brazil and Ministry of Justice and Public Security (2025–2026) — scope of the ban and compliance routes. [Digital ECA, Article 20 (2025)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm) · [Decree 12.880, Article 23 (March 2026)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm) · [Ministry technical note 55 (October 2026)](https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/%40%40download/file#page=6)
+- Ministry of Culture, Ministry of Culture and Tourism, NPPA and SAMR (2013–2023) — historical rules, repeal, draft and general consumer duties. [Ministry of Culture notice (2016)](https://zwgk.mct.gov.cn/zfxxgkml/scgl/202012/t20201206_918193.html) · [Repeal notice (2019)](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/t20201204_906343.html) ·
+[Repealed documents, entry 49 (2019)](https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/W020190927664226135766.doc) · [NPPA consultation statement (December 2023)](https://www.nppa.gov.cn/xxfb/ywxx/202312/t20231223_823532.html) · [Consumer Rights Protection Law (2013 revision)](https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html)
+- Consumer Affairs Agency (May 2012) — application of the card-matching prohibition. [CAA interpretation (2012)](https://www.caa.go.jp/policies/policy/representation/fair_labeling/pdf/120518premiums_1.pdf)
+- Republic of Korea and MCST (2024–2026) — disclosure, civil liability and domestic agents. [MCST disclosure guidance (March 2024)](https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407) · [Decree, Article 19-2 (2026)](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=56614) · [Act 20738, Article 33-2 (January 2025)](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268737&viewCls=lsRvsDocInfoR) · [MCST designation guide (October 2025)](https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pMenuCD=0302000000&pSeq=22052) · [Decree, Article 18-3 (March 2026)](https://www.law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=196539) · [Act 22085 (October 2026)](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291207&viewCls=lsRvsDocInfoR)
+- US Federal Trade Commission and US District Court for the Central District of California (2023–2025) — case-specific purchase and disclosure orders. [FTC Epic billing order (March 2023)](https://www.ftc.gov/system/files/ftc_gov/pdf/1923203epicgamesfinalconsent.pdf#page=24) · [FTC Cognosphere case file (January 2025)](https://www.ftc.gov/legal-library/browse/cases-proceedings/222-3152-cognosphere-llc-us-v) · [Entered order, C.D. Cal. No. 2:25-cv-00447-MCS-PVC, docket entry 8 (January 2025, Justia reading copy)](https://docs.justia.com/cases/federal/district-courts/california/cacdce/2:2025cv00447/954513/8)
+- CPC Network, European Commission and European Parliament (2025–2026) — principles, enforcement actions and separate legislative proposals. [CPC principles (March 2025)](https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key%2520principles%2520on%2520in-game%2520virtual%2520currencies.pdf) · [Star Stable announcement (March 2025)](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_831/IP_25_831_EN.pdf) · [CPC joint statement (September 2026)](https://commission.europa.eu/document/download/75ff33d4-77a6-4f14-916a-766a8c6c281c_en) · [Commission action tracker (December 2026)](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en) · [DFA proposal (November 2026)](https://ec.europa.eu/info/law/better-regulation/api/download/090166e536be656f) · [DFA procedure file (December 2026)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0356%28COD%29) · [Commission, KIDS Act explanation (September 2026)](https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained)
 - Apple, [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (accessed December 2026) — pre-purchase odds disclosure.
 - Google, [Play Developer Program Policy](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en&rd=1) (accessed December 2026) — odds disclosure timing and placement.
 - PEGI, [Label guide](https://pegi.info/what-do-the-labels-mean) (accessed December 2026) — paid random items and current ratings.
 - PEGI, [Update to ratings of existing games](https://pegi.info/uk/node/103) (2026) — October rollout.
 - ESRB, [Ratings Guide](https://www.esrb.org/ratings-guide/) (accessed December 2026) — interactive element label.
-- Leon Y. Xiao, [*Breaking Ban*](https://scholars.cityu.edu.hk/ws/portalfiles/portal/279245379/278883886.pdf#page=1) (2023, DOI 10.1525/collabra.57641) — empirical audit of iPhone games in Belgium.
+- Leon Y. Xiao, [*Breaking Ban*](https://online.ucpress.edu/collabra/article/9/1/57641/195100/Breaking-Ban-Belgium-s-Ineffective-Gambling-Law) (2023, DOI 10.1525/collabra.57641) — empirical audit of iPhone games in Belgium.
 - Leon Y. Xiao, Laura L. Henderson and Philip W. S. Newall, [*What are the odds?*](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286681) (2023, DOI 10.1371/journal.pone.0286681) — audit of UK odds disclosure before the later industry principles.

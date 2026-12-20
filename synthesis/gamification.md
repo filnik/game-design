@@ -4,6 +4,8 @@ Gamification uses game design elements in a non-game activity. Start with the ou
 
 Use the [decision matrix](decision-matrix.md) for a specific symptom and the [proportion matrix](../playbook/01-proportion-matrix.md) to judge fit for the product. Use [gamification evidence](../topics/psychology/06-gamification-evidence.md) to distinguish a design hypothesis, a case observation, and a measured effect.
 
+Use the [app ethics gate](../playbook/02-gamify-procedure.md#6-run-the-ethics-gate) for participant control and checks for minors, financial incentives, or gambling-like features. For the playable component of a hybrid product, see the [game design map](game-design.md).
+
 ## Which framework answers which question?
 
 | Question | Framework and file | What to produce |
@@ -26,13 +28,14 @@ Use the [decision matrix](decision-matrix.md) for a specific symptom and the [pr
 | --- | --- | --- |
 | Motivation audit | [Octalysis](../topics/gamification/01-octalysis.md) | Map drives and the white-hat and black-hat balance by journey phase. |
 | First value and mastery | [Player journey and Game Thinking](../topics/gamification/02-player-journey-and-game-thinking.md) | Find the weakest transition from discovery to first win, independent practice, or optional depth. |
-| Motive variation | [HEXAD user types](../topics/gamification/03-hexad-user-types.md) | Use HEXAD and RAMP to generate hypotheses about participants and their preferred paths. |
+| Motive variation | [HEXAD user types](../topics/gamification/03-hexad-user-types.md) | Generate motive hypotheses and test user-selected options against auditable adaptive suggestions. |
 | Design process | [6D and Player Centered Design](../topics/gamification/04-werbach-6d-and-player-centered-design.md) | Tie the mechanics and the operating plan to a user benefit and measurable behavior. |
 | Habit loop | [Hook Model](../topics/gamification/05-hook-model.md) | Build around an existing recurring need and inspect the cost of stopping. |
-| Behavior diagnosis | [Fogg Behavior Model](../topics/gamification/06-fogg-behavior-model.md) | Check the ability to act and the cue alongside the reason to act. |
-| Mechanic selection | [Gamification elements catalog](../topics/gamification/07-gamification-elements-catalog.md) | Match points, progress, competition, and other elements to purpose, context, and failure modes. |
+| Behavior diagnosis | [Fogg Behavior Model](../topics/gamification/06-fogg-behavior-model.md) | Diagnose the action moment and test whether a routine persists at a natural cue when optional reminders pause. |
+| Mechanic selection | [Gamification elements catalog](../topics/gamification/07-gamification-elements-catalog.md) | Match elements to the task. Choose a learning or performance goal and give feedback with a next action. |
 | Meaning and critique | [Meaningful gamification and critiques](../topics/gamification/08-meaningful-gamification-and-critiques.md) | Connect the activity to participant goals and watch for reward proxies that crowd out useful work. |
-| Learning and behavior change | [Gamification for learning and behavior change](../topics/gamification/09-gamification-for-learning-and-behavior-change.md) | Measure practice, demonstrated skill, and behavior outside the intervention as distinct outcomes. |
+| Learning and behavior change | [Gamification for learning and behavior change](../topics/gamification/09-gamification-for-learning-and-behavior-change.md) | Use COM-B to diagnose barriers and specify the active techniques in each arm. Measure transfer and behavior outside the intervention. |
+| Retail loyalty and financial decisions | [Money, loyalty, and financial apps](../topics/gamification/10-money-loyalty-and-financial-apps.md) | Model rewards and incremental margin. Test whether financial cues support informed decisions and a usable exit. |
 
 ### Psychology
 
@@ -41,9 +44,9 @@ Use the [decision matrix](decision-matrix.md) for a specific symptom and the [pr
 | Motivation quality | [Self-determination theory](../topics/psychology/01-self-determination-theory.md) | Make choice, genuine improvement, and supportive connection possible. |
 | Challenge and attention | [Flow and challenge](../topics/psychology/02-flow-and-challenge.md) | Match challenge and feedback to current skill and observe where attention breaks. |
 | Reward schedules | [Reinforcement and variable rewards](../topics/psychology/03-reinforcement-and-variable-rewards.md) | Trace which response gets reinforced and whether repeated attempts are easy to stop. |
-| Decision environment | [Behavioral economics for engagement](../topics/psychology/04-behavioral-economics-for-engagement.md) | Check how progress, defaults, framing, or prior effort affect an actual choice. |
+| Decision environment | [Behavioral economics for engagement](../topics/psychology/04-behavioral-economics-for-engagement.md) | Audit defaults, ordering, and friction. Test whether people understand and endorse their choices. |
 | Motivation models | [Player motivation models](../topics/psychology/05-player-motivation-models.md) | Match the model to its context and verify preferences through choices or research. |
-| Evidence and evaluation | [Gamification evidence](../topics/psychology/06-gamification-evidence.md) | Compare equivalent task access and feedback across conditions and test beyond launch novelty. |
+| Evidence and evaluation | [Gamification evidence](../topics/psychology/06-gamification-evidence.md) | Compare equivalent task access and feedback, account for spillover within groups, and test beyond launch novelty. |
 
 ### Ethics
 
@@ -51,8 +54,8 @@ Use the [decision matrix](decision-matrix.md) for a specific symptom and the [pr
 | --- | --- | --- |
 | Manipulative interfaces and rules | [Dark patterns in games and apps](../topics/ethics/01-dark-patterns.md) | Trace the complete decision, including defaults, costs, refusal, and recovery. |
 | Autonomy and pressure | [Ethical gamification](../topics/ethics/02-ethical-gamification.md) | Check streaks, competition, consent, workplace visibility, and the ability to disengage. |
-| Paid chance and pricing | [Loot boxes and monetization law](../topics/ethics/03-loot-boxes-and-monetization-law.md) | Inventory payment, prize value, age access, market, store, disclosures, and dated rules. |
-| Access by minors | [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) | Test protective defaults, shared devices, communication, spending, and stopping. |
+| Paid chance, simulated gambling, and pricing | [Loot boxes and monetization law](../topics/ethics/03-loot-boxes-and-monetization-law.md) | Check offers and classification by market and storefront, including simulations without payment. |
+| Access by minors | [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) | Check applicable child-safety duties for the release market, then test protective defaults, shared devices, communication, spending, and stopping. |
 
 ### App case studies
 
@@ -70,6 +73,10 @@ Use the [decision matrix](decision-matrix.md) for a specific symptom and the [pr
 | Profile completion | [LinkedIn Profile Strength](../gallery/apps/10-linkedin-profile-strength.md) | A private meter makes the next useful step legible in an open-ended task. |
 | Narrative fitness | [Zombies, Run!](../gallery/apps/11-zombies-run.md) | Audio missions can change the exercise experience. Measure fitness separately. |
 | Professional training | [Salesforce Trailhead](../gallery/apps/12-salesforce-trailhead.md) | Link credentials to tasks that demonstrate skill and verify transfer where it matters. |
+| Developer contribution signals | [GitHub](../gallery/apps/13-github.md) | Inspect reviews, maintenance, and the quality of merged work when evaluating a public activity signal. |
+| Shared messaging streaks | [Snapchat Streaks](../gallery/apps/14-snapchat-streaks.md) | A shared deadline can make replying feel obligatory. Test refusal, pausing, and the cost of repair. |
+| Retail loyalty | [Starbucks Rewards](../gallery/apps/15-starbucks-rewards.md) | Compare usable rewards, expiry, and cash costs across visit patterns when changing status and earn rules. |
+| Newcomer governance | [Wikipedia newcomer governance](../gallery/apps/16-wikipedia-newcomer-governance.md) | Pair quality control with reasons, a route to revise, and human help. |
 
 ## Learning paths
 
@@ -81,7 +88,10 @@ Read each path from left to right.
 | Gamify my app | [Proportion matrix](../playbook/01-proportion-matrix.md) → [Design procedure](../playbook/02-gamify-procedure.md#design-mode) → [Gamification brief](../playbook/templates/gamification-brief.md) → [Octalysis scorecard](../playbook/templates/octalysis-scorecard.md) | A behavior diagnosis, a scoped design and ethics review, a measurement plan, and a scorecard. |
 | Fix a feature nobody uses | [Fogg B=MAP](../topics/gamification/06-fogg-behavior-model.md) → [Player journey](../topics/gamification/02-player-journey-and-game-thinking.md) → [Procedure step 3](../playbook/02-gamify-procedure.md#3-diagnose-each-behavior-with-foggs-bmap) → [Measurement plan](../playbook/02-gamify-procedure.md#7-specify-measurement-before-rollout) | A test of a simpler action, an eligible cue, or clearer user value, as supported by observation. |
 | Audit an existing gamified product | [Audit procedure](../playbook/02-gamify-procedure.md#audit-mode) → [Proportion matrix](../playbook/01-proportion-matrix.md) → [Gamification checklist](../playbook/03-gamification-checklist.md) → [Octalysis scorecard](../playbook/templates/octalysis-scorecard.md) | Findings with observed paths, coverage, impact, fix or verification, and current scores by phase. |
-| Is this ethical and legal? | [Ethics gate](../playbook/02-gamify-procedure.md#6-run-the-ethics-gate) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) → [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) if minors can reach it → [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) for paid chance or currency | A decision for each mechanic with affected users, evidence from refusal and recovery, and market-specific verification where needed. |
+| Is this ethical and legal? | [Ethics gate](../playbook/02-gamify-procedure.md#6-run-the-ethics-gate) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) → [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) if minors can reach it → [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) for paid chance, simulated gambling, or virtual currency offers | A decision for each mechanic with affected users, evidence from refusal and recovery, and market-specific verification where needed. |
+| Design or revise a retail loyalty program | [Money, loyalty, and financial apps](../topics/gamification/10-money-loyalty-and-financial-apps.md#design-an-earn-and-burn-loyalty-program) → [Starbucks Rewards](../gallery/apps/15-starbucks-rewards.md) | An offer and ledger with reward costs, expiry, and a test of incremental margin. |
+| Improve contribution and newcomer support | [GitHub](../gallery/apps/13-github.md) → [Wikipedia newcomer governance](../gallery/apps/16-wikipedia-newcomer-governance.md) → [Meaningful gamification and critiques](../topics/gamification/08-meaningful-gamification-and-critiques.md) | Tests of contribution quality, useful recognition, and recovery after rejection. |
+| Review pressure from a shared streak | [Snapchat Streaks](../gallery/apps/14-snapchat-streaks.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) | A test of how users decline, pause, or return and what repair costs. |
 
 ## Five common mistakes
 

@@ -79,23 +79,41 @@ supported equivalent path, the relevant setting, and a way to verify that progre
 ## Worked example
 
 **Hypothetical turn-based historical strategy game for mobile.** At the smallest layout, keep the current
-turn, the selected unit, and a clear end-turn action visible. Tapping a unit reveals route cost and supply
-status in an inspectable panel, with more detailed terrain rules available on demand. Route overlays use a
-pattern as well as color, and a list lets players inspect and select destinations through named controls.
+turn, objective, and End Turn action visible. A tap selects a unit or inspects a destination. Once a drag
+qualifies as a pan or a second finger begins a pinch, cancel the pending tap for that gesture. Keep
+selection through pan and zoom. Offer zoom buttons and a named unit and destination list with the same
+actions. When a convoy and patrol overlap, show a grouped marker at overview zoom and a named chooser
+for any targets that still overlap at close zoom. Selecting an item centers it and opens its details.
 
-An open move preview should return focus to the selected unit when closed. A lost supply line shows a lasting
-status and an optional cue, so users can inspect what happened after the effect. The game prevents a stray
-tap from ending a turn with pending orders by showing the consequence and offering an explicit confirmation.
+Keep the order preview, urgent map alerts, and selected unit readable over supply and ownership overlays.
+Let players choose a secondary layer and inspect its legend. Use patterns and labels alongside color.
+The Move preview shows route cost and supply status with an explicit Queue Move action. Closing it returns
+focus to the selected unit. End Turn shows which orders will lock and which decisions will expire, with
+a way to return to the turn before confirming.
 
-Test a player path from launch through finishing a turn with large text, reduced motion, and the intended
-assistive input. Tap around the edges of enlarged targets and verify that each activates its intended action.
-With animation reduced, check that changes in unit position, route, and supply remain visible.
+On resume, restore the viewport and selection if still available. Keep a reopenable advisor recap with
+the current objective, unresolved offers, and changes since the last turn. For the river league it might
+show “Keep the convoy supplied” above “Harbor offer expires at End Turn.” The offer opens its terms and
+explains what expiry costs. Link the objective to the convoy, and keep contextual order help available
+from the preview. Recap content uses the same [information contract](../genres/01-strategy-and-4x.md#what-the-league-knows-about-a-crossing)
+as the map.
+
+Test a path from launch to finishing a turn with large text, reduced motion, and the intended assistive
+input. Try an overlapping patrol and convoy at overview and close zoom. Begin a pan or pinch on the
+marker and release over another target. Verify that only a deliberate selection opens details and only
+explicit confirmation queues an order. Repeat after interruption with a preview open. Check that the
+player can recover the objective, find the expiring offer, and use the same order through the map or
+list. Use the [tutorial scenario](02-onboarding-and-tutorials.md#worked-example) to test unaided use.
 
 ## Evidence and limits
 
 Hodent's book is a practitioner synthesis of cognitive science and game UX. The guidelines are access
 references. They help teams form requirements and test cases. The ability to complete a task depends on
 the actual interactions, combinations of settings, and players' circumstances.
+
+Mapbox documents pan, pinch, and layered tap handling for its iOS SDK. Lab42's *Crusader Kings III*
+console diary (2022) describes changing map modes and switching focus between the map and open panels.
+These are interaction references. Test gesture conflicts, overlapping targets, and recovery on phones.
 
 Naughty Dog documented launch accessibility in *The Last of Us Part II* in 2020, including vision, hearing,
 and motor presets, text-to-speech, navigation assistance, and changing repeated presses to holds. Xbox
@@ -130,7 +148,9 @@ whether an adaptation improves access by testing the tasks and settings that mat
 - Apple, [*Accessibility*](https://developer.apple.com/design/human-interface-guidelines/accessibility) (Human Interface Guidelines, reviewed December 2026) — default iOS and iPadOS control sizes.
 - Google, [*Accessibility Defaults in Compose*](https://developer.android.com/develop/ui/compose/accessibility/api-defaults) (Android Developers, reviewed December 2026) — Material components and minimum touch target behavior.
 - Game Accessibility Guidelines, [*Game Accessibility Guidelines*](https://gameaccessibilityguidelines.com/) (reviewed December 2026) — design guidance grouped by implementation level.
-- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) (reviewed December 2026) — game accessibility criteria and examples.
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) (reviewed December 2026) — game accessibility criteria and examples.
 - AbleGamers, [*Accessible Player Experiences*](https://accessible.games/accessible-player-experiences/) (reviewed December 2026) — design patterns for access to games and their challenges.
 - Naughty Dog, [*The Last of Us Part II: Accessibility Features Detailed*](https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed/) (PlayStation Blog, 2020) — publisher documentation for presets and individual settings.
 - Xbox, [*Xbox Continues to Champion the Gaming & Disability Community with New Accessibility Updates*](https://news.xbox.com/en-us/2023/10/17/xbox-new-accessibility-updates/) (Xbox Wire, 2023) — released *Forza Motorsport* accessibility features.
+- Mapbox, [*Gestures*](https://docs.mapbox.com/ios/maps/guides/user-interaction/gestures/) (iOS Maps SDK documentation, reviewed December 2026) — map navigation and tap handling across layers.
+- Lab42, [*Crusader Kings III Console Dev Diary #3: UI/UX and Controls*](https://www.paradoxinteractive.com/games/crusader-kings-iii/news/ck3-console-dev-diary-3-uiux-and-controls) (Paradox Interactive, 2022) — map modes and switching focus between open elements.

@@ -70,6 +70,22 @@ interface made people feel pressured to exercise when they intended to rest.
 If a later test targets initiation, consider offering a favorite podcast as an optional walking companion. Keep
 that test separate from the restart view so a positive result can be attributed to the appropriate change.
 
+Use the same app to audit the choice about exercise reminders. Tell users the objective in plain language.
+The setting helps them remember activity at a time they choose and protects time they set aside for rest.
+List financial incentives or commitments separately if the design includes them. Thaler and Sunstein
+(2021, final edition) describe defaults, ordering, and ease of action as parts of the choice environment.
+
+| Design decision | What to compare or inspect |
+| --- | --- |
+| Active choice or default | Compare an on/off choice with neither option preselected against the same choice with Off preselected. Use the same labels and offer a way to continue without setup in both versions. Ask for a schedule before sending reminders. |
+| Ordering | Give both options equal prominence. Check separately whether reversing the order changes the choices people make or what they believe the app recommends. |
+| Friction and exits | Walk turning reminders on and off from the same settings screen with a schedule already saved. Check that either change takes comparable effort. Provide a direct mute control from a reminder, honor quiet hours immediately, and keep the plan and history available either way. |
+
+Measure decision quality by asking whether people can explain what they chose and when a reminder will
+arrive, then compare the setting with their stated preference. On follow-up, assess regret, unwanted
+messages, deliberate reversals, and completed chosen activity. A higher opt-in rate alone gives little
+reason to prefer one flow.
+
 ## Evidence and limits
 
 Milkman et al. (2021) ran a *Nature* megastudy that randomized gym members across 53 interventions and a placebo
@@ -80,6 +96,11 @@ small incentives for returning after a missed workout. This is comparatively str
 comparing interventions in that setting. The top result is an estimate selected from many arms and should
 be tested again. Gym check-ins measure attendance. Health outcomes and applicability to people without gym
 access need separate evidence.
+
+DellaVigna and Linos (2022) found smaller average effects in the trials run by two government nudge units
+than in the published academic studies they compared. Treat the results as evidence about scale and
+selection in those samples. Estimate the benefit and burden again with the people and setting of the
+actual release.
 
 Use field experiments to estimate what changed in a real setting and follow-up to see whether it persisted. Use
 lab work to refine a mechanism and test the boundary conditions directly. Meta-analyses can summarize variation
@@ -172,5 +193,7 @@ the terms visible and evaluate user understanding as well as uptake.
   abstract](https://www.researchgate.net/publication/360024293_All%27s_well_that_ends_and_peaks_well_A_meta-analysis_of_the_peak-end_rule_and_duration_neglect)
   — pooled evidence on retrospective evaluation.
 - Milkman et al., *Megastudies Improve the Impact of Applied Behavioural Science* (2021), DOI
-  10.1038/s41586-021-04128-4, [open-access paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8822539/) —
+  10.1038/s41586-021-04128-4, [Nature](https://www.nature.com/articles/s41586-021-04128-4) —
   randomized comparison of gym attendance interventions.
+- Richard H. Thaler and Cass R. Sunstein, [*Nudge*](https://yalebooks.yale.edu/book/9780300262285/nudge/) (final edition, 2021, Yale University Press) — choice architecture and freedom to choose.
+- Stefano DellaVigna and Elizabeth Linos, [*RCTs to Scale: Comprehensive Evidence From Two Nudge Units*](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA18709) (2022, *Econometrica*) — comparison of published nudge studies and trials run at scale.

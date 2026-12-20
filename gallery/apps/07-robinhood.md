@@ -62,7 +62,9 @@ below refer to the period covered by the Massachusetts proceedings.
 - **Apps.** Inventory every prompt, reward, default, and recommendation on the path to a
   consequential action. Record the user goal, the action the cue encourages, and any revenue
   incentive that can diverge from the user's interest. Review suitability and customer
-  outcomes with the relevant legal and compliance team for the jurisdiction.
+  outcomes with the relevant legal and compliance team for the jurisdiction. Use the
+  [financial decision checks](../../topics/gamification/10-money-loyalty-and-financial-apps.md#apply-the-money-checks-to-financial-decisions)
+  for design and audit.
 - **Feedback.** Give a neutral, intelligible receipt for submitted orders. For a simulation or
   training product, attach feedback to comparing information or spotting risk, then test
   comprehension and decision quality separately from use frequency.

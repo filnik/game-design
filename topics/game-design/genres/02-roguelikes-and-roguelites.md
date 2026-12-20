@@ -21,7 +21,7 @@ A practical distinction is between changes within the run and changes to future 
 | Power or assistance | Extra capacity, stronger starting options, or an optional way to lower difficulty. | Early success can feel gated by repetition if the economy assumes mandatory upgrades. |
 | Narrative state | Recognition of events, new relationships, and advances in a plot. | Repeat lines, missed prerequisites, and contradictions undermine the sense of continuity. |
 
-Donald X. Vaccarino's *Dominion* (Rio Grande Games, 2008) offers a tabletop reference for acquiring cards into a deck you play during the same match. *Slay the Spire* integrates that decision with combat, route choice, shifting offers, and relics in a single-player run (Mega Crit, 2019). A reward changes future draws and may be worth declining if it weakens access to an existing answer.
+Donald X. Vaccarino's [Dominion](../../../gallery/games/14-dominion.md) (Rio Grande Games, 2008) offers a tabletop reference for acquiring cards into a deck you play during the same match. *Slay the Spire* integrates that decision with combat, route choice, shifting offers, and relics in a single-player run (Mega Crit, 2019). A reward changes future draws and may be worth declining if it weakens access to an existing answer.
 
 ## How to apply it
 
@@ -36,6 +36,9 @@ Decide what the next attempt should teach. Build an enemy or encounter with a re
 Design room, enemy group, or encounter templates that each serve a purpose. Tag each with entry and exit needs, intensity, economy role, relevant counters, and prerequisites. Generate a route structure first, place mandatory resources and milestones, then select compatible encounters. Reserve handcrafted moments for where precise timing, story, or rule teaching matters. Derek Yu describes the room and path generation approach in *Spelunky* (first edition, 2016).
 
 Write generator checks for reachability, locked access, resource floors, encounter order, repeated hazards, and legal rewards. Keep a reproducible record of build version, seed, content set, and choices on failures. Run large batches to screen for impossible layouts or extreme reward patterns. Play representative and worst-case outputs to see whether a legal route still allows meaningful decisions.
+
+Use the [generator comparison in Level design](../craft/01-level-design.md#worked-example) to check which differences
+between legal seeds change a player’s plan.
 
 ### Make early and late rewards do different work
 

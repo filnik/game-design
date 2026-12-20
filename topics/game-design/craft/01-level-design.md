@@ -94,6 +94,23 @@ viable opening. For generated variants, check that each start can reach its own 
 on that ford. Review playtests for when players identify the trade-off. The forecast should give them time
 to act before their supply fails.
 
+The generator brief is to vary whether players defend a nearby crossing or open a longer supply route.
+Use the same objectives, units, and forecast in each version.
+
+| Approach | What it reveals or costs |
+| --- | --- |
+| Hand-built reference maps | Make a short exposed ford worth holding in one layout and a sheltered detour worth opening early in another. Use both as reference decisions. |
+| Composed templates | Combine authored banks and crossings under reachability rules. If every legal combination still favors the ford, vary the relative travel and defense costs before adding more scenery. |
+| Search-based generation | Keep reachability as a hard constraint and search for different trade-offs between travel time and exposure. Include the cost of guarding the route so a short crossing cannot score well on speed alone. |
+
+Use the [seed validation procedure above](#lay-out-a-strategy-map) for both generators. Plot the difference in
+travel time between ford and detour against the difference in turns exposed to rivals. Inspect dense clusters,
+empty regions, and extreme seeds. Replay representative and extreme layouts from each start with the same unit
+roster. Ask which opening players chose, whether the forecast changed their plan, and why. If valid templates
+already produce both plans for the intended reasons, choose templates. Try search if template tuning still leaves
+a needed opening absent, then keep it only if playtests confirm the additional decisions and the team can maintain
+the scoring rules.
+
 ## Evidence and limits
 
 Hayashida's interview and Totten's book provide practitioner methods grounded in platformer design and
@@ -103,6 +120,8 @@ payoff across several places or turns.
 Dormans's workshop paper and the study by Togelius and colleagues show ways to model requirements and
 evaluate generated layouts. Their objectives depend on the rules they model. Reachability verifies that a
 route exists. Player tests reveal whether the route is discoverable, useful, or varied enough to sustain play.
+Shaker, Smith, and Yannakakis (2016) describe mapping a generator's range of output and checking its effects
+with players. The axes in the example are proxies for decisions and need that human check.
 
 ## Common mistakes
 
@@ -131,3 +150,4 @@ route exists. Player tests reveal whether the route is discoverable, useful, or 
 - Christopher W. Totten, *An Architectural Approach to Level Design* (2nd ed., 2019), CRC Press — applying architectural principles to navigation, composition, and play.
 - Joris Dormans, [*Adventures in Level Design: Generating Missions and Spaces for Action Adventure Games*](https://pcgworkshop.com/archive/dormans2010adventures.pdf) (PCGames workshop, 2010, DOI 10.1145/1814256.1814257) — mission and space as distinct structures.
 - Julian Togelius, Mike Preuss, and Georgios N. Yannakakis, [*Towards Multiobjective Procedural Map Generation*](https://www.pcgworkshop.com/archive/togelius2010multiobjective.pdf#page=1) (PCGames workshop, 2010, DOI 10.1145/1814256.1814259) — criteria and trade-offs for generating strategy maps.
+- Noor Shaker, Gillian Smith, and Georgios N. Yannakakis, [*Evaluating Content Generators*](https://link.springer.com/chapter/10.1007/978-3-319-42716-4_12), in *Procedural Content Generation in Games* (Springer, 2016) — secondary methodological overview of output range and player evaluation.

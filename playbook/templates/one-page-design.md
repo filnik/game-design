@@ -26,7 +26,9 @@ Replace the labels with the game's actions and effects. Use a labeled sketch if 
 | --- | --- | --- |
 | <repeat for each pillar> | <player effect> | <concrete trade-off> |
 
-**Distinctive play:** <one thing players can do or experience that defines this concept>.  
-**First win:** <first useful action, feedback, and independently demonstrated skill>.  
+**Distinctive play:** <one thing players can do or experience that defines this concept>.
+
+**First win:** <first useful action and payoff, followed by a safe chance to practice and a changed-context check of independent skill>. [Onboarding and tutorials](../../topics/game-design/craft/02-onboarding-and-tutorials.md) · [First-session procedure](../../playbook/04-game-concept-procedure.md#6-design-onboarding-and-the-first-session)
+
 **Proof to build next:** <riskiest fun assumption, smallest prototype, and what would make the team proceed or revise>.  
 **Concept and decisions:** <links to maintained detail and unresolved decisions>. [Design pillars](../../topics/game-design/foundations/08-pillars-and-player-fantasy.md) · [Prototyping and scope](../../topics/game-design/craft/08-prototyping-and-scope.md)

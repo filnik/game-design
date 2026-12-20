@@ -48,8 +48,9 @@ successful execution.
   and [Self-Determination Theory](../psychology/01-self-determination-theory.md) offers a finer account
   of how users can internalize goals.
 
-Balance the experience over time by asking why users would continue after urgency, novelty, or external
-rewards fade. Chou (2015) suggests that external incentives can help people try something and that the
+Ask whether people still have a reason to continue if urgency subsides or external rewards end. Check
+[whether an early effect declines with continued exposure](../psychology/06-gamification-evidence.md#measure-time-value-and-harm).
+Chou (2015) suggests that external incentives can help people try something and that the
 activity needs its own value to sustain engagement. In Discovery, present the value honestly. In
 Onboarding, let users experience it directly. In Scaffolding and Endgame, invest in meaningful challenge,
 choice, relationships, and contribution. Keep any pressure proportional, transparent, and easy to leave.
@@ -109,8 +110,9 @@ Chou's Strategy Dashboard (2015, 2021) gives a design team the inputs for a prop
    [proportion matrix](../../playbook/01-proportion-matrix.md) and review any pressure against
    [ethical gamification](../ethics/02-ethical-gamification.md).
 4. **Test and revisit.** Compare behavior and experience with the baseline across meaningful opportunities
-   to return. Monitor side effects and test what happens when the initial reward or novelty passes. Revise
-   the profile when evidence changes and keep or retire the mechanic based on the user outcome.
+   to return. Monitor side effects and test for novelty decay during continued exposure. Where feasible,
+   measure again after the reward ends. Revise the profile when evidence changes and keep or retire the
+   mechanic based on the user outcome. [Gamification evidence](../psychology/06-gamification-evidence.md#measure-time-value-and-harm)
 
 ## Worked example
 

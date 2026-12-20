@@ -69,6 +69,9 @@ market-maker activity as distinct flows when a shop supplies items on demand.
 A useful spreadsheet summary shows net flow plus each major component. If two versions have identical ending
 balances but one makes the player wait through a long early deficit, the decision experience will differ.
 
+See [Factorio](../../../gallery/games/13-factorio.md) for a production chain in which shortages suggest redesigns
+and production graphs help players check the results.
+
 ### Redeemable points in apps
 
 Distinguish a learning score from redeemable points. Redemption needs a ledger of grants, spends, reversals, and
@@ -84,6 +87,10 @@ liability in the example. The applicable treatment depends on
 the actual terms and reporting framework. Take the ledger, expiry and refund terms, and redemption assumptions to
 the finance owner before making a promise to users.
 
+For offer design, status tiers, expiry changes, and incremental margin in retail, follow
+[the earn-and-burn procedure](../../gamification/10-money-loyalty-and-financial-apps.md#design-an-earn-and-burn-loyalty-program).
+Use [Starbucks Rewards](../../../gallery/apps/15-starbucks-rewards.md#what-worked) to compare usable rewards across visit patterns.
+
 ## Worked example
 
 A hypothetical turn-based historical strategy game for mobile uses gold to choose between mobilization and
@@ -95,8 +102,26 @@ Lay out a turn as recurring tax collection, upkeep, trade clearing, then discret
 border state at war with a trading state in peace. A rich state may be able to buy grain and retain its army
 after a poor harvest while a new state cannot enter the market. Test a relief route with its own opportunity
 cost, such as diverting civilian transport from construction. If an automated trader supplies grain, show
-that grant in the food stock and the payment outflow separately. Verify whether the decision between long-term
-capacity and immediate relief survives before tuning prices in the game.
+that grant in the food stock and the payment outflow separately.
+
+Trace a poor harvest with the same starting stocks and harvest outcome under two player policies. After routine
+taxes and upkeep, the border state has no grain and holds exactly `P` gold, the trader's price for the grain
+ration `R` needed next turn. The trader has `G` gold and `R` grain. Mobilizing now commits an extra upkeep cost
+`U` due next turn, where `U` is positive and less than `P`. Routine taxes and upkeep offset each other next turn
+under both policies. Each row gives the stocks before and after the transaction.
+
+| Policy and settlement | Border state gold / grain | Trader gold / grain | Outstanding extra upkeep |
+| --- | --- | --- | --- |
+| Mobilize now | `P / 0 → P / 0` | `G / R → G / R` | Book `U` due next turn |
+| Mobilize, then settle upkeep before trade | `P / 0 → (P − U) / 0` | `G / R → G / R` | Clear `U` as a gold sink |
+| Mobilize, then attempt the grain purchase | `(P − U) / 0 → (P − U) / 0` | `G / R → G / R` | None. The unaffordable trade makes no transfers. |
+| Conserve gold now and buy grain next turn | `P / 0 → 0 / R` | `G / R → (G + P) / 0` | None. `P` gold and `R` grain move in opposite directions. |
+
+At trade settlement, total grain stays `R` in both traces. The successful trade preserves combined gold, and
+extra upkeep reduces it by `U` in the mobilization trace. The missed ration follows from the mobilize-first
+policy, the settlement order, and the assumed asking price. Repeat with matched seeds and different seller
+policies as in [Balance](04-balance.md#how-to-apply-it). Test whether players see the upcoming obligation when
+they commit and whether the emergency supply route gives them a viable choice when the market fails.
 
 ## Evidence and limits
 

@@ -35,13 +35,13 @@ Link the proposed [scorecard](octalysis-scorecard.md) and label motivational inf
 
 | Mechanic | Behavior, phase, drive | Matrix rating and reason | Trigger, eligibility, and quality | State change, feedback, and visibility | Limits, reset, opt-out, and recovery |
 | --- | --- | --- | --- | --- | --- |
-| <name or plain workflow fix> | <IDs and phase> | <rating and evidence> | <rules> | <result> | <edge rules> |
+| <mechanic name> | <IDs and phase> | <rating and evidence> | <rules> | <result> | <edge rules> |
 
 - **Engagement loop** — <motive or cue → action → useful outcome and feedback → next action or exit>.
 - **Progression loop** — <practice → improved skill or options → milestone → new choice or finish>.
 - **Failure and return** — <what the user keeps and what they can do after a failed attempt or a break>.
 
-Show how the rules work with a plain workflow and how feedback helps users learn. [Elements catalog](../../topics/gamification/07-gamification-elements-catalog.md) · [6D](../../topics/gamification/04-werbach-6d-and-player-centered-design.md)
+Show how the rules work with a plain workflow and how feedback helps users learn. Rate proposed mechanics using the [proportion matrix](../../playbook/01-proportion-matrix.md) and [selection step](../../playbook/02-gamify-procedure.md#5-select-mechanics-and-devise-activity-loops). For a [plain workflow fix](../../playbook/02-gamify-procedure.md#3-diagnose-each-behavior-with-foggs-bmap), record the predicted benefit and test in the target behavior table. A mechanic rating is inapplicable to this fix.
 
 ## Ethics gate
 
@@ -49,7 +49,7 @@ Show how the rules work with a plain workflow and how feedback helps users learn
 | --- | --- | --- | --- | --- |
 | <name> | <dark pattern, black-hat pressure, minors, finance, or gambling-like mechanic> | <flow, scope and dated official basis where applicable> | <status> | <cut or change, verify, owner> |
 
-Record the approved scope and any blocked mechanics. [Dark patterns](../../topics/ethics/01-dark-patterns.md) · [Ethical gamification](../../topics/ethics/02-ethical-gamification.md) · [Minors and wellbeing](../../topics/ethics/04-minors-and-wellbeing.md) · [Loot-box law](../../topics/ethics/03-loot-boxes-and-monetization-law.md)
+Record the approved scope and any blocked mechanics. If all mechanics were cut, record the plain workflow test that can proceed. [App ethics gate](../../playbook/02-gamify-procedure.md#6-run-the-ethics-gate)
 
 ## Measurement plan
 
@@ -58,11 +58,11 @@ Record the approved scope and any blocked mechanics. [Dark patterns](../../topic
 | <primary outcome> | <event or assessment and eligibility> | <observed or unknown> | <keep, revise, or stop> |
 | <guardrail> | <quality, autonomy, wellbeing, opt-outs, or other relevant harm> | <period> | <threshold, response and owner> |
 
-- **Comparison** — <control or baseline, assignment unit, comparable task access and feedback, exposure and instrumentation checks>.
-- **Novelty and follow-up** — <early and later windows, natural return opportunities, post-incentive follow-up where feasible, attrition and uncertainty>.
+- **Comparison** — <control or baseline and assignment unit, plus instrumentation and observation plan>. [Playtesting and metrics](../../topics/game-design/craft/06-playtesting-and-metrics.md#how-to-apply-it)
+- **Novelty and follow-up** — <early and later estimates, exposure windows, attrition, and any post-incentive follow-up>. [Gamification evidence](../../topics/psychology/06-gamification-evidence.md#measure-time-value-and-harm)
 - **Rollout decision** — <minimum worthwhile effect, guardrail override, decision date and owner>.
 
-[Gamification evidence](../../topics/psychology/06-gamification-evidence.md) · [Playtesting and metrics](../../topics/game-design/craft/06-playtesting-and-metrics.md)
+[Measurement procedure](../../playbook/02-gamify-procedure.md#7-specify-measurement-before-rollout)
 
 ## Open questions
 

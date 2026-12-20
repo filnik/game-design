@@ -1,8 +1,8 @@
 ---
 name: gamify
-description: Designs or audits the gamification of a non-game product (a habit, learning, fitness, productivity, community or B2B app, or one feature of it) with this knowledge base. Covers target behaviors, a Fogg B=MAP diagnosis, users (HEXAD, Self-Determination Theory), Octalysis drives for each journey phase, mechanics rated for the kind of product, an ethics gate and a measurement plan. Writes a gamification brief, or an audit report with --audit. Use for "/gamify", "/gamify --audit", "gamify my app", "add gamification to…", "how do I get users to come back", "nobody uses this feature", "should we add streaks or badges", "audit the gamification of…", and Italian requests such as "gamifica la mia app" or "come faccio a far tornare gli utenti". Not for designing a video game (game-concept) or a single theory question (game-design).
+description: Designs or audits the gamification of a non-game product (a habit, learning, fitness, productivity, community or B2B app, or one feature of it) with this knowledge base. Covers target behaviors, a Fogg B=MAP diagnosis, users (HEXAD, Self-Determination Theory), Octalysis drives for each journey phase, mechanics rated for the kind of product, an ethics gate and a measurement plan. Writes a gamification brief, or an audit report with --audit. Use for "/gamify", "/gamify --audit", "gamify my app", "add gamification to…", "how do I get users to come back", "nobody uses this feature", "should we add streaks or badges", "audit the gamification of…", and Italian requests such as "gamifica la mia app" or "come faccio a far tornare gli utenti". Also for an app with a minigame or other playable part when the deliverable is the app's behavior design or audit. Not for designing a video game or the playable part itself (game-concept) or a single theory question (game-design).
 user-invocable: true
-argument-hint: [product, feature, repo path or URL] [--audit] [--out PATH]
+argument-hint: "[product, feature, repo path or URL] [--audit] [--out PATH]"
 allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch
 ---
 
@@ -16,6 +16,11 @@ Paths are relative to the repository root, the folder that holds `CLAUDE.md`.
   before asking anything.
 - **Design mode** (default): propose the gamification of the product or of one feature.
 - **Audit mode** (`--audit`): score the gamification the product already has.
+- **App with a playable part.** If a minigame or other playable component affects the target behavior or depends on
+  its rewards, keep the app-behavior deliverable as the lead. Use
+  `playbook/01-proportion-matrix.md#apps-with-a-playable-game` to apply the relevant parts of
+  `playbook/04-game-concept-procedure.md` to the playable component, and record the shared decision in the brief or
+  audit.
 - `--out PATH`: where to write the result. Default: `workspace/<product-slug>/` in this repository, which is
   gitignored. Write into the product's own repository only when the user asks for it.
 

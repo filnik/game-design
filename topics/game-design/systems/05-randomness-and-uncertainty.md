@@ -71,16 +71,36 @@ on a streak, or a long-run frequency. Document which one the label means.
 ## Worked example
 
 A hypothetical turn-based historical strategy game for mobile gives a player a choice between attacking a
-bridgehead now or taking a detour to establish a supply line. The advance forecast shows the hit probability,
-defender damage if the attack connects, risk of losing the attacking unit, and potential counterattack.
-Counterattack depends on the defender surviving, so the two risks share a branch. The detour shows the likely
-delay and a better retreat path with reduced exposure.
+bridgehead or taking a detour to establish a supply line. The player can queue the attack during their turn.
+Rivals then finish recruiting and moving units before queued attacks resolve. The preview defines a win as
+securing the crossing at resolution. It shows the chance of winning against the garrison as last observed,
+with the observation turn and phase. A projected baseline uses that snapshot plus confirmed arrivals the
+player is allowed to know about.
 
-The prototype includes a basic view and an expandable breakdown of terrain, fatigue, and relevant unit
-effects. When scouting is incomplete, the forecast identifies what assumption can change, such as the enemy
-holding reserves beyond the hill. Reveal the possible reinforcements through scouting early enough to affect
-the decision. Track whether players choose the risky advance to make a deadline and whether a failed push
-still leaves them a defensible choice next turn. Add a visible fallback and verify that the forecast reflects any odds adjustment.
+The main forecast shows a range from the combat evaluator when the available information bounds the garrison
+at resolution. Evaluate every reachable garrison within those bounds. A transfer out can improve the odds.
+Recruits trained locally, transfers in, and field reinforcements that can reach the crossing before combat
+can worsen them. Label the endpoints with the scenarios that produce them, such as “reinforcements arrive”
+and “some defenders transfer out.” The endpoints are conditional win probabilities across those states.
+An overall win probability would also require defensible probabilities for the garrison states. If sight is
+stale and the available information cannot bound the force usefully, show “Resolution odds uncertain” with
+the dated baseline in the breakdown. Use the same [information contract](../genres/01-strategy-and-4x.md#what-the-league-knows-about-a-crossing)
+for the range and its explanations. A hidden reinforcement order must leave both displays unchanged.
+
+For example, a scout sees the bridge garrison and a public dispatch confirms an incoming transfer before
+combat. Give the panel a “Win chance at resolution” range and the breakdown a “Win chance against observed
+garrison” value from the resolver. Include the confirmed transfer in both ends of the range. If the known
+rules prevent further departures from the crossing, the upper endpoint assumes no other arrivals and the
+lower includes all recruits and reinforcements that can still arrive. The warning names those factors and
+states that recruits and movement resolve before the attack.
+
+Refresh when the player edits the attack, sees a new garrison, receives a report, or loses sight. Before
+End Turn locks the order, flag a worsened range, a baseline that has gone stale, or known changes still
+possible in the rival phase. Show the last opportunity to spend an order on scouting, cancel, or choose the
+detour. Changes after locking affect the resolver. In the outcome recap, show what changed only as far as
+the battle or other legal sources revealed it. Replay each garrison scenario, including two saves with
+identical visible information and different hidden transfers. Verify the conditional odds against the combat
+rules and ask players to explain which forecast they used and what they could still change.
 
 ## Evidence and limits
 

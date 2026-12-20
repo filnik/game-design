@@ -15,8 +15,7 @@ needed, and the first meaningful result. Start by naming what someone came to do
 In Nintendo's *Iwata Asks* interview (2009), Shigeru Miyamoto describes how the opening of *Super Mario Bros.*
 makes jumping useful right away. Landing on the Goomba reveals how to defeat it. The game teaches the
 power-up by letting the mushroom rebound toward Mario, so a player who tries to avoid it can still see
-Mario grow on contact. Miyamoto revisits the design of World 1-1 in
-Eurogamer's 2015 video interview. The placement of objects and their reactions carry the lesson.
+Mario grow on contact. The placement of objects and their reactions carry the lesson.
 
 In the 2007 *Portal* developer commentary, Kim Swift recalls that seeing the player character through a
 portal helped playtesters grasp what a portal does. Kerry Davis describes a room where the player has to enter
@@ -74,12 +73,23 @@ specification with the cohort, step meanings, and transfer check.
 
 ## Worked example
 
-**Hypothetical roguelite deckbuilder for PC and mobile.** The first fight teaches the player to read enemy
-intent and spend energy on defense or attack. A starting hand gives them a useful response and the threat
-displays its consequence before the turn ends. The opponent then changes intent on a later turn. The test is
-whether a new player adjusts their choice without a card highlight. If they keep attacking, a hint points to
-the intent preview and can then show what playing a defense card would change. Returning players can skip
-instruction and reopen it in the encounter help.
+**Hypothetical turn-based historical strategy game for mobile.** The river league needs to keep a convoy
+supplied. In a short practice turn, ask the player to move a patrol to a route marker. Let them select
+the patrol, compare a supplied road with an exposed route, preview the order cost and supply effect, and
+queue the move. Resolve the turn and show the effect on the convoy. Let the player undo a queued move
+before End Turn. Use the same controls and feedback in practice and in the campaign.
+
+On the next map section, put the patrol at a different crossing and have a rival offer alternate passage
+until End Turn. Save and interrupt at the start of this turn. On return, use the normal objective and
+[advisor recap](05-ux-and-accessibility.md#worked-example) in place of tutorial highlights. Ask the
+participant to continue the turn. Observe whether they can restate the convoy objective, find the offer
+and say when it expires, and preview and queue a valid move without instruction. Ask them to explain
+what their order does for supply before resolution. Record these outcomes individually and mark any
+hint, accidental selection, or moderator prompt.
+
+Keep the recap available throughout the turn and offer optional help from the order preview. The first
+hint explains the consequence of an exposed route. A follow-up hint can point out a supplied destination.
+Let players skip or replay practice. Keep the same recap and help available on the skipped path.
 
 **Hypothetical language-learning app for adults.** An empty practice screen offers a short everyday phrase
 task before preferences and optional reminders. The app plays the phrase with a readable transcript, lets the
@@ -92,7 +102,9 @@ and enabling notifications are separate events.
 
 Nintendo's interview and Valve's commentary document decisions that those teams made. The stories help
 generate hypotheses about how to teach through space and feedback. Test each hypothesis with the intended
-game, input method, and audience.
+game, input method, and audience. Paradox's *Crusader Kings III* March Update (2020) presents tutorials
+alongside an in-game encyclopedia. It documents the planned help surfaces. The resumed transfer task
+tests whether players can use the order at the point of decision.
 
 The Nielsen Norman Group articles are practitioner guidance on presenting complex choices and making
 an empty interface actionable. Usability observations can identify what a person misunderstood. Funnel
@@ -124,7 +136,7 @@ change with substantial factors outside the tutorial, including acquisition mix 
 ## Sources
 
 - Satoru Iwata and Shigeru Miyamoto, [*Letting Everyone Know It Was a Good Mushroom*](https://iwataasks.nintendo.com/interviews/wii/nsmb/0/3/) (*Iwata Asks*, Nintendo, 2009) — Miyamoto on how the opening encounter and mushroom teach through play.
-- Shigeru Miyamoto, [*Miyamoto on World 1-1: How Nintendo Made Mario's Most Iconic Level*](https://www.youtube.com/watch?v=zRGRJRUWafY) (Eurogamer interview, 2015) — a look back at the opening level's design.
 - Valve, [*Portal* developer commentary](https://theportalwiki.com/wiki/Portal_developer_commentary) (2007, community-hosted transcript of the primary commentary) — Swift, Davis, and Chin on tutorial revisions based on playtest observations.
+- Paradox Development Studio, [*Crusader Kings III: March Update*](https://store.steampowered.com/news/posts/?appids=1158310&enddate=1585840232&feed=steam_community_announcements) (March 27, 2020) — studio announcement covering tutorials and the in-game encyclopedia.
 - Jakob Nielsen, [*Progressive Disclosure*](https://www.nngroup.com/articles/progressive-disclosure/) (Nielsen Norman Group, 2006) — staging advanced controls and information.
 - Kate Kaplan, [*Designing Empty States in Complex Applications: 3 Guidelines*](https://www.nngroup.com/articles/empty-state-interface-design/) (Nielsen Norman Group, 2021) — explaining empty states and providing a way forward.

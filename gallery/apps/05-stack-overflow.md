@@ -60,6 +60,8 @@ the public site is free to use and the company markets advertising, data licensi
   with worse edits or less help elsewhere.
 - **Games.** Link limited guild roles to relevant cooperative actions. Make a trial role and revoke
   access on clear grounds when the role affects other players.
+- **Community comparison.** See [Wikipedia newcomer governance](16-wikipedia-newcomer-governance.md)
+  for reversible edits, a contextual explanation after rejection, and human support for newcomers.
 - **Boundary.** Reputation transfers poorly as a proxy for employee performance or as a sole
   access control for sensitive actions. A private substitute for asking may require a new reason
   to share public answers.

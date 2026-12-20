@@ -120,6 +120,8 @@ challenge or the task itself. Leave room for repetition when the player's goal i
 - [Economy design](03-economy-design.md) — model rewards and costs together.
 - [Flow and challenge](../../psychology/02-flow-and-challenge.md) — reason about demand relative to skill.
 - [Roguelikes and roguelites](../genres/02-roguelikes-and-roguelites.md) — design persistence across attempts.
+- [Role-playing games](../genres/07-role-playing-games.md) — trace persistent builds through quests, loot
+  replacement, and respec.
 
 ## Sources
 

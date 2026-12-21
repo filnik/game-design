@@ -105,6 +105,7 @@ The amount of unique content is an incomplete measure of agency. Measure whether
 - [Interesting choices](../foundations/06-interesting-choices.md) — test the trade-off and the information available.
 - [UX and accessibility](../craft/05-ux-and-accessibility.md) — present dialogue choices reliably across inputs.
 - [Reigns](../../../gallery/games/12-reigns.md) — study how binary input interacts with state across decisions.
+- [Puzzle design](03-puzzle.md#set-how-many-puzzles-are-open) — see which facts are guaranteed when puzzles can be solved in any order.
 
 ## Sources
 

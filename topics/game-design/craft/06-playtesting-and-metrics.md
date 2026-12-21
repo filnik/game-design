@@ -151,6 +151,7 @@ requires suitable data and a study design fit for that inference.
 - [Balance](../systems/04-balance.md) for reading choices and outcomes by matchup.
 - [UX and accessibility](05-ux-and-accessibility.md) for testing barriers across full player journeys.
 - [Prototyping and scope](08-prototyping-and-scope.md) for deciding what a test needs to contain.
+- [Level design](01-level-design.md#check-that-players-can-find-the-way) for wayfinding checks and blockout gates.
 
 ## Sources
 

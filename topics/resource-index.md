@@ -19,7 +19,7 @@ Sources section.
 | [topics/ethics/02-ethical-gamification.md](ethics/02-ethical-gamification.md) | Ethical gamification | both | practice | 2026-12-20 | 8 | 6 |
 | [topics/ethics/03-loot-boxes-and-monetization-law.md](ethics/03-loot-boxes-and-monetization-law.md) | Loot boxes and monetization law | both | advanced | 2026-12-20 | 19 | 19 |
 | [topics/ethics/04-minors-and-wellbeing.md](ethics/04-minors-and-wellbeing.md) | Minors and wellbeing | both | practice | 2026-12-20 | 20 | 19 |
-| [topics/game-design/craft/01-level-design.md](game-design/craft/01-level-design.md) | Level design | games | practice | 2026-12-20 | 5 | 4 |
+| [topics/game-design/craft/01-level-design.md](game-design/craft/01-level-design.md) | Level design | games | practice | 2026-12-20 | 10 | 8 |
 | [topics/game-design/craft/02-onboarding-and-tutorials.md](game-design/craft/02-onboarding-and-tutorials.md) | Onboarding and tutorials | both | practice | 2026-12-20 | 5 | 5 |
 | [topics/game-design/craft/03-game-feel-and-juice.md](game-design/craft/03-game-feel-and-juice.md) | Game feel and juice | both | practice | 2026-12-20 | 7 | 7 |
 | [topics/game-design/craft/04-narrative-design.md](game-design/craft/04-narrative-design.md) | Narrative design | games | practice | 2026-12-20 | 9 | 9 |
@@ -38,7 +38,7 @@ Sources section.
 | [topics/game-design/foundations/08-pillars-and-player-fantasy.md](game-design/foundations/08-pillars-and-player-fantasy.md) | Design pillars and player fantasy | both | practice | 2026-12-20 | 4 | — |
 | [topics/game-design/genres/01-strategy-and-4x.md](game-design/genres/01-strategy-and-4x.md) | Strategy and 4X | games | advanced | 2026-12-20 | 13 | 13 |
 | [topics/game-design/genres/02-roguelikes-and-roguelites.md](game-design/genres/02-roguelikes-and-roguelites.md) | Roguelikes and roguelites | games | practice | 2026-12-20 | 10 | — |
-| [topics/game-design/genres/03-puzzle.md](game-design/genres/03-puzzle.md) | Puzzle design | games | practice | 2026-12-20 | 4 | — |
+| [topics/game-design/genres/03-puzzle.md](game-design/genres/03-puzzle.md) | Puzzle design | games | practice | 2026-12-20 | 9 | 7 |
 | [topics/game-design/genres/04-casual-mobile-idle-and-quiz.md](game-design/genres/04-casual-mobile-idle-and-quiz.md) | Casual mobile, idle, and quiz games | games | practice | 2026-12-20 | 10 | — |
 | [topics/game-design/genres/05-narrative-and-choice.md](game-design/genres/05-narrative-and-choice.md) | Narrative and choice | games | practice | 2026-12-20 | 7 | — |
 | [topics/game-design/genres/06-action-platforming-and-shooters.md](game-design/genres/06-action-platforming-and-shooters.md) | Action, platforming, and shooters | games | practice | 2026-12-20 | 6 | 6 |
@@ -47,11 +47,12 @@ Sources section.
 | [topics/game-design/systems/01-core-loops.md](game-design/systems/01-core-loops.md) | Core loops | both | foundation | 2026-12-20 | 5 | — |
 | [topics/game-design/systems/02-progression-and-pacing.md](game-design/systems/02-progression-and-pacing.md) | Progression and pacing | both | practice | 2026-12-20 | 4 | — |
 | [topics/game-design/systems/03-economy-design.md](game-design/systems/03-economy-design.md) | Economy design | both | practice | 2026-12-20 | 3 | 3 |
-| [topics/game-design/systems/04-balance.md](game-design/systems/04-balance.md) | Balance | games | advanced | 2026-12-20 | 3 | — |
+| [topics/game-design/systems/04-balance.md](game-design/systems/04-balance.md) | Balance | games | advanced | 2026-12-20 | 6 | 6 |
 | [topics/game-design/systems/05-randomness-and-uncertainty.md](game-design/systems/05-randomness-and-uncertainty.md) | Randomness and uncertainty | games | advanced | 2026-12-20 | 8 | 6 |
 | [topics/game-design/systems/06-opponent-ai-design.md](game-design/systems/06-opponent-ai-design.md) | Opponent AI design | games | advanced | 2026-12-20 | 7 | 7 |
 | [topics/game-design/systems/07-social-and-multiplayer.md](game-design/systems/07-social-and-multiplayer.md) | Social systems and multiplayer | both | practice | 2026-12-20 | 11 | 11 |
 | [topics/game-design/systems/08-monetization-and-live-ops.md](game-design/systems/08-monetization-and-live-ops.md) | Monetization and live operations | games | practice | 2026-12-20 | 8 | 8 |
+| [topics/game-design/systems/09-complexity-and-content-sets.md](game-design/systems/09-complexity-and-content-sets.md) | Complexity and content sets | games | practice | 2026-12-21 | 16 | 15 |
 | [topics/gamification/01-octalysis.md](gamification/01-octalysis.md) | Octalysis | both | practice | 2026-12-20 | 14 | 13 |
 | [topics/gamification/02-player-journey-and-game-thinking.md](gamification/02-player-journey-and-game-thinking.md) | Player journey and Game Thinking | both | practice | 2026-12-20 | 7 | — |
 | [topics/gamification/03-hexad-user-types.md](gamification/03-hexad-user-types.md) | HEXAD gamification user types | both | practice | 2026-12-20 | 13 | 13 |

@@ -132,6 +132,7 @@ change with substantial factors outside the tutorial, including acquisition mix 
 - [UX and accessibility](05-ux-and-accessibility.md) for sensory, input, and cognitive access before play starts.
 - [Playtesting and metrics](06-playtesting-and-metrics.md) for observation, event definitions, and funnels.
 - [Player journey and game thinking](../../gamification/02-player-journey-and-game-thinking.md) for deciding what belongs in the first session.
+- [Complexity and content sets](../systems/09-complexity-and-content-sets.md) for choosing the starter pool that onboarding has to teach.
 
 ## Sources
 

@@ -129,7 +129,7 @@ effects of missed rewards, common upgrades, or repeated check failures.
 ## Related
 
 - [Progression and pacing](../systems/02-progression-and-pacing.md) — plan when investments become usable.
-- [Balance](../systems/04-balance.md) — compare costs, power, and counterplay.
+- [Balance](../systems/04-balance.md#compute-a-first-price) — price stats, conditional abilities, and counterplay.
 - [Economy design](../systems/03-economy-design.md) — trace rewards and equipment availability across routes.
 - [Narrative design](../craft/04-narrative-design.md) — design how commitments affect later scenes.
 - [UX and accessibility](../craft/05-ux-and-accessibility.md) — make prerequisites and equipment effects readable.

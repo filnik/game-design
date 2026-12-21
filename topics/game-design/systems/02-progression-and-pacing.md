@@ -122,6 +122,7 @@ challenge or the task itself. Leave room for repetition when the player's goal i
 - [Roguelikes and roguelites](../genres/02-roguelikes-and-roguelites.md) — design persistence across attempts.
 - [Role-playing games](../genres/07-role-playing-games.md) — trace persistent builds through quests, loot
   replacement, and respec.
+- [Complexity and content sets](09-complexity-and-content-sets.md) — decide which items unlock late because they are harder to read.
 
 ## Sources
 

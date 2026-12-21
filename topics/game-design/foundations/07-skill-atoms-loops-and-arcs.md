@@ -118,6 +118,7 @@ authored arc can carry emotional or informational value even when there is littl
 - [Core loops](../systems/01-core-loops.md) examines repeatable play at different timescales.
 - [Onboarding and tutorials](../craft/02-onboarding-and-tutorials.md) helps teach prerequisites in context.
 - [Gamification for learning and behavior change](../../gamification/09-gamification-for-learning-and-behavior-change.md) examines evidence and application goals.
+- [Puzzle design](../genres/03-puzzle.md) charts what must be solved, beside what must be learned.
 
 ## Sources
 

@@ -49,17 +49,18 @@ Check player control and pressure in the [ethics gate](../playbook/04-game-conce
 | Repeated activity | [Core loops](../topics/game-design/systems/01-core-loops.md) | Connect the decision, resolution, feedback, and next choice at each time scale. |
 | Growth and rhythm | [Progression and pacing](../topics/game-design/systems/02-progression-and-pacing.md) | Plan the time and decisions between changes in skill, options, power, or content. |
 | Resources and spending | [Economy design](../topics/game-design/systems/03-economy-design.md) | Reconcile stocks, sources, sinks, and transfers. Trace delayed costs and access to essentials under competing policies. |
-| Trade-offs and counters | [Balance](../topics/game-design/systems/04-balance.md) | Test viable alternatives, cost curves, and feedback in representative states. |
+| Trade-offs and counters | [Balance](../topics/game-design/systems/04-balance.md) | Compute a first price from expected value, spread, and a cost curve, then test viable alternatives and feedback in representative states. |
 | Chance and information | [Randomness and uncertainty](../topics/game-design/systems/05-randomness-and-uncertainty.md) | Decide when the draw occurs and what players can anticipate or mitigate. |
 | Computer opponents | [Opponent AI design](../topics/game-design/systems/06-opponent-ai-design.md) | Specify the opponent's role, knowledge, policy, readable intent, and difficulty levers. |
 | Relationships and competition | [Social systems and multiplayer](../topics/game-design/systems/07-social-and-multiplayer.md) | Design dependence, matchmaking, moderation, and withdrawal. Plan how user-made content reaches players and what happens to existing saves at removal. |
 | Revenue and operations | [Monetization and live operations](../topics/game-design/systems/08-monetization-and-live-ops.md) | Match price and cadence to the play promise. Review event exposure, ordinary play, return, and player pressure before repeating an event. |
+| Complexity across a content set | [Complexity and content sets](../topics/game-design/systems/09-complexity-and-content-sets.md) | Budget complexity by what newcomers meet first, plan slots before items, and write items that read simply and play deeply. |
 
 ### Craft
 
 | Topic | File | Key concept |
 | --- | --- | --- |
-| Spaces and encounters | [Level design](../topics/game-design/craft/01-level-design.md) | Arrange routes, cues, and obstacles. Check whether generated maps give players different viable decisions. |
+| Spaces and encounters | [Level design](../topics/game-design/craft/01-level-design.md) | Arrange routes, cues, and obstacles. Lock 3D metrics in a test map, block out before art, and draw players into combat spaces. Check whether generated maps give players different viable decisions. |
 | First session | [Onboarding and tutorials](../topics/game-design/craft/02-onboarding-and-tutorials.md) | Teach through safe action, useful feedback, and independent use. |
 | Controls and feedback | [Game feel and juice](../topics/game-design/craft/03-game-feel-and-juice.md) | Tune core response and verify cue priority when threats, cosmetics, and sound compete. |
 | Story in play | [Narrative design](../topics/game-design/craft/04-narrative-design.md) | Choose delivery, state, and consequences. Write distinct voices and verify contextual lines in localized builds. |
@@ -75,7 +76,7 @@ Check player control and pressure in the [ethics gate](../playbook/04-game-conce
 | --- | --- | --- |
 | Strategy and tactics | [Strategy and 4X](../topics/game-design/genres/01-strategy-and-4x.md) | Test a contested opening, decision load across turns, and a playable ending. Specify [who knows what](../topics/game-design/genres/01-strategy-and-4x.md#what-the-league-knows-about-a-crossing) and [what a treaty commits each side to](../topics/game-design/genres/01-strategy-and-4x.md#a-safe-passage-treaty). |
 | Run-based play | [Roguelikes and roguelites](../topics/game-design/genres/02-roguelikes-and-roguelites.md) | Design the run, generator, reset, and persistence together. |
-| Puzzles and match-3 | [Puzzle design](../topics/game-design/genres/03-puzzle.md) | Specify the intended insight and use a prerequisite ramp, state-aware hints, or a board distribution. |
+| Puzzles and match-3 | [Puzzle design](../topics/game-design/genres/03-puzzle.md) | Specify the intended insight, use a prerequisite ramp and state-aware hints, chart how puzzles depend on each other, or test a board distribution. |
 | Short and interrupted sessions | [Casual mobile, idle, and quiz games](../topics/game-design/genres/04-casual-mobile-idle-and-quiz.md) | Plan safe stopping, idle production and prestige, or a sustainable question pipeline. |
 | Consequential story choices | [Narrative and choice](../topics/game-design/genres/05-narrative-and-choice.md) | Use state and callbacks to sustain consequences within a branch budget. |
 | Movement, aiming, and action encounters | [Action, platforming, and shooters](../topics/game-design/genres/06-action-platforming-and-shooters.md) | Test controls, framing, and attack windows together, then tune difficulty and assists. |

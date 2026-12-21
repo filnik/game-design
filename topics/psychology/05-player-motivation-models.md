@@ -154,6 +154,8 @@ preference.
   experiences the game promises.
 - [Self-determination theory](01-self-determination-theory.md) — distinguish context-dependent preferences from
   psychological needs.
+- [Complexity and content sets](../game-design/systems/09-complexity-and-content-sets.md) — Rosewater's psychographics, a
+  practitioner's prompt for item design.
 
 ## Sources
 

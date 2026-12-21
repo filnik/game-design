@@ -114,6 +114,7 @@ even without equally efficient outcomes.
 - [Meaningful play](05-rules-of-play-meaningful-play.md) tests whether an outcome is discernable and integrated.
 - [Balance](../systems/04-balance.md) examines costs, incentives, and strategies across states.
 - [Randomness and uncertainty](../systems/05-randomness-and-uncertainty.md) helps situate chance and hidden information around the decision.
+- [Complexity and content sets](../systems/09-complexity-and-content-sets.md) adds depth without raising the reading load.
 
 ## Sources
 

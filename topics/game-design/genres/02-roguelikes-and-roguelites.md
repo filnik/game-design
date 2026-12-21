@@ -107,6 +107,7 @@ Random generation trades precise control over what a player sees for reuse and v
 - [Progression and pacing](../systems/02-progression-and-pacing.md) — separate skill, content, and power progression.
 - [Slay the Spire](../../../gallery/games/01-slay-the-spire.md) — study offers, route choice, and build adaptation.
 - [Hades](../../../gallery/games/07-hades.md) — study narrative continuity across resets.
+- [Complexity and content sets](../systems/09-complexity-and-content-sets.md) — measure how many complex offers a new player meets per run.
 
 ## Sources
 

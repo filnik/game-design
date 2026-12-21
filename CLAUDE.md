@@ -82,13 +82,14 @@ topics/
       01-core-loops.md                # Loops at every time scale, compulsion-loop critique
       02-progression-and-pacing.md    # Power, skill, content progression; difficulty curves; meta-progression
       03-economy-design.md            # Sources and sinks, currencies, Machinations
-      04-balance.md                   # Schreiber & Romero, cost curves, feedback loops, snowballing
+      04-balance.md                   # Expected value and spread, cost curves, conditional pricing, simulation, feedback loops
       05-randomness-and-uncertainty.md  # Input vs output randomness, Costikyan, displayed probabilities
       06-opponent-ai-design.md        # Designing AI opponents and personalities for players, not for winning
       07-social-and-multiplayer.md    # Cooperation, competition, guilds, asynchronous play
       08-monetization-and-live-ops.md # Premium, F2P, battle passes, ads, live events
+      09-complexity-and-content-sets.md  # Complexity budget, exposure tiers, set skeletons, lenticular items
     craft/
-      01-level-design.md              # Kishōtenketsu, teach-test-twist, spatial design, map design
+      01-level-design.md              # Kishōtenketsu, teach-test-twist, 3D metrics, blockout, combat spaces, maps
       02-onboarding-and-tutorials.md  # Teaching through play, first session, app parallels
       03-game-feel-and-juice.md       # Swink, juice, feedback
       04-narrative-design.md          # Embedded and emergent narrative, ludonarrative dissonance
@@ -100,7 +101,7 @@ topics/
     genres/
       01-strategy-and-4x.md           # 4X, grand strategy, turn-based tactics
       02-roguelikes-and-roguelites.md
-      03-puzzle.md
+      03-puzzle.md                    # Single insight, puzzle dependency charts, dead ends, match-3 boards
       04-casual-mobile-idle-and-quiz.md
       05-narrative-and-choice.md
       06-action-platforming-and-shooters.md  # Movement, framing, aim, attack windows, difficulty, assists

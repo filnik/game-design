@@ -135,7 +135,7 @@ A clear rate alone cannot distinguish readable difficulty from repetition or an 
 ## Related
 
 - [Game feel and juice](../craft/03-game-feel-and-juice.md) — tune the response and make key cues legible.
-- [Level design](../craft/01-level-design.md) — sequence spatial teaching, tests, and changes in intensity.
+- [Level design](../craft/01-level-design.md) — lock metrics, block out rooms, and [draw players out of the doorway](../craft/01-level-design.md#draw-players-out-of-the-doorway).
 - [Opponent AI design](../systems/06-opponent-ai-design.md) — define what enemies observe and how they signal intent.
 - [Progression and pacing](../systems/02-progression-and-pacing.md) — schedule recovery and skill demands across encounters.
 - [Celeste](../../../gallery/games/08-celeste.md) — examine retries, optional precision, and specific assists.

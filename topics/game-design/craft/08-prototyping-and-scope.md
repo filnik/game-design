@@ -133,6 +133,7 @@ ordinary content creation, testing, and support. Track how representative the wo
 - [Playtesting and metrics](06-playtesting-and-metrics.md) for matching a method to the uncertainty.
 - [Indie production and release](09-indie-production-and-release.md) — use slice evidence to decide how to
   publish and support a commercial game.
+- [Level design](01-level-design.md#author-a-level) for the gates between sketch, blockout, and art.
 
 ## Sources
 

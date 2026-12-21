@@ -126,7 +126,7 @@ uncertainty in the puzzle's initial state or the opponent's behavior if that ser
 ## Related
 
 - [Interesting choices](../foundations/06-interesting-choices.md) — check what a player can decide before and after the roll.
-- [Balance](04-balance.md) — simulate outcomes and test whether a lead remains reversible.
+- [Balance](04-balance.md#compute-a-first-price) — compute mean, spread, and overkill, then simulate outcomes.
 - [Opponent AI design](06-opponent-ai-design.md) — use telegraphing to move information before a decision.
 - [Reinforcement and variable rewards](../../psychology/03-reinforcement-and-variable-rewards.md) — assess pressure from repeated random rewards.
 

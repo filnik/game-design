@@ -152,6 +152,8 @@ the cadence. A complete paid game can deliver its value through campaigns and oc
 - [Ethical gamification](../../ethics/02-ethical-gamification.md) — review exit, control, and informed choice.
 - [Loot boxes and monetization law](../../ethics/03-loot-boxes-and-monetization-law.md) — verify jurisdiction-specific rules.
 - [Minors and wellbeing](../../ethics/04-minors-and-wellbeing.md) — account for age and purchase vulnerability.
+- [How games earn](../../../game-monetization/01-how-games-earn.md) — 12 dated cases with their figures.
+- [Monetization playbook](../../../game-monetization/02-playbook.md) — choose a payer, price and test in a small game.
 
 ## Sources
 

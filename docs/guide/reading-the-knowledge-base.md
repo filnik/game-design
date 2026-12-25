@@ -10,9 +10,10 @@ The files are plain Markdown. You can read them on GitHub, in an editor, or thro
 | Topics | [topics/](../../topics/) | You need a procedure for a framework, genre, design system, or release decision, with evidence and common mistakes |
 | Gallery | [gallery/](../../gallery/) | You want a real example from 16 app cases or 15 game cases, with evidence, criticism, and lessons to transfer |
 | Viral games | [viral-games/](../../viral-games/README.md) | You want to know how games spread, whom to trust on it, and what a small team can plan |
+| Game monetization | [game-monetization/](../../game-monetization/README.md) | You want to know how games earn, what a channel keeps, and what charging does to invitations |
 | Playbook | [playbook/](../../playbook/) | You design or audit: the proportion matrix, procedures, checklists, templates |
 
-The [resource index](../../topics/resource-index.md) lists topics, case studies and the viral games files with
+The [resource index](../../topics/resource-index.md) lists topics, case studies, viral games and game monetization files with
 their review dates and source counts. It also lists books and papers cited across files.
 
 ## Finding the right file

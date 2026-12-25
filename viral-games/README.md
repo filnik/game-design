@@ -52,6 +52,9 @@
 | [Duncan Watts](experts/12-duncan-watts.md) | Why hits cannot be predicted | Researcher |
 | [Sinan Aral](experts/13-sinan-aral.md) | Measuring influence between friends | Researcher |
 
+What the games then earn is in [game monetization](../game-monetization/README.md); what a way of earning does to
+invitations is in [spread and earn](../game-monetization/04-spread-and-earn.md).
+
 ## How to read it
 
 - **These are winners.** The cases were chosen because they spread. Each one has a part on luck and on what does not

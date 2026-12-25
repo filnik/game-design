@@ -113,6 +113,19 @@ Use the dated market and platform references in the linked ethics files to verif
 | My game suddenly got popular and I am alone. | [Prepare for the week it works](../viral-games/02-playbook.md#6-prepare-for-the-week-it-works) → [Strained servers and people](../viral-games/01-how-games-spread.md#8-the-rise-strained-servers-and-people) → [Flappy Bird](../viral-games/games/01-flappy-bird.md) and [Wordle](../viral-games/games/03-wordle.md) → [Patches and support](../topics/game-design/craft/09-indie-production-and-release.md#support-players-and-ship-patches) |
 | Can I plan for my game to go viral? | [Read this before the patterns](../viral-games/01-how-games-spread.md#read-this-before-the-patterns) → [Duncan Watts](../viral-games/experts/12-duncan-watts.md) → [Eric Seufert](../viral-games/experts/09-eric-seufert.md) |
 
+## Games · earning
+
+| Symptom or task | Files to read in order |
+| --- | --- |
+| How can my small multiplayer game earn without blocking invitations? | [Spread and earn](../game-monetization/04-spread-and-earn.md) → [Jackbox](../game-monetization/games/01-jackbox-party-packs.md) and [Among Us](../game-monetization/games/07-among-us.md) → [Choose who pays](../game-monetization/02-playbook.md#2-choose-who-pays) → [Ethics gate](../game-monetization/02-playbook.md#ethics-gate) |
+| Should the host pay? | [Who pays so that others can join](../game-monetization/04-spread-and-earn.md#who-pays-so-that-others-can-join) → [Jackbox](../game-monetization/games/01-jackbox-party-packs.md) → [Board Game Arena](../game-monetization/games/02-board-game-arena.md) → [Worked calculation](../game-monetization/04-spread-and-earn.md#worked-calculation-an-example-not-a-benchmark) |
+| Ads on a web game: what is left? | [Money per player](../game-monetization/01-how-games-earn.md#money-per-player-where-it-can-be-said) → [Ads on your own site](../game-monetization/03-channels-fees-and-rules.md#5-ads-on-your-own-site) and [portals](../game-monetization/03-channels-fees-and-rules.md#4-web-game-portals) → [Crossy Road](../game-monetization/games/10-crossy-road.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) |
+| Should I charge from day one or later? | [When to switch payment on](../game-monetization/04-spread-and-earn.md#when-to-switch-payment-on) → [GeoGuessr](../game-monetization/games/03-geoguessr.md) and [Among Us](../game-monetization/games/07-among-us.md) → [Change a model](../game-monetization/02-playbook.md#7-change-a-model-without-breaking-trust) |
+| What price should I set, and what do I keep? | [What is left of a small price](../game-monetization/03-channels-fees-and-rules.md#what-is-left-of-a-small-price) → [Set the price](../game-monetization/02-playbook.md#4-set-the-price-and-see-what-is-left) → [Jake Birkett](../game-monetization/experts/06-jake-birkett.md) |
+| Can this game pay me a wage? | [Work out the income you need](../game-monetization/02-playbook.md#0-work-out-the-income-you-need) → [Jake Birkett](../game-monetization/experts/06-jake-birkett.md) → [Daniel Cook](../game-monetization/experts/08-daniel-cook.md) → [Read this before the figures](../game-monetization/01-how-games-earn.md#read-this-before-the-figures) |
+| Can I live on donations? | [chess.com and Lichess](../game-monetization/games/04-chess-com-and-lichess.md) → [Dwarf Fortress](../game-monetization/games/12-dwarf-fortress.md) → [Support without selling](../game-monetization/03-channels-fees-and-rules.md#6-support-without-selling) |
+| A crowd arrived and nobody pays. | [What a wave of free visitors costs](../game-monetization/04-spread-and-earn.md#what-a-wave-of-free-visitors-costs) → [Prepare for the week it works](../viral-games/02-playbook.md#6-prepare-for-the-week-it-works) → [Stop rule](../game-monetization/02-playbook.md#8-stop-rule) |
+
 ## Games · loops, balance, and systems
 
 | Symptom or task | Files to read in order |

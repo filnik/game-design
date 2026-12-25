@@ -32,7 +32,7 @@
 | 30 January 2022 | Galante reports 45,000 concurrent players (Steam post) |
 | 20 October 2022 | Version 1.0 |
 | 8 December 2022 | Mobile release, free with optional ads (Game Developer, 2023) |
-| December 2026 | poncle announces a last large update, due February 2027 (Steam post) |
+| December 2026 | poncle announces a Final Update for February 2027, then two patches and one more expansion, ideally by the end of 2027 (Steam post) |
 
 The Barclays article puts the Android version before itch.io; Galante's Steam post dates the Android test to May
 2021, after the itch.io page date. The order of those two is unclear.
@@ -115,5 +115,5 @@ See [Balatro](13-balatro.md) for a slower climb and [how games spread](../01-how
 - GamesRadar, [Galante on luck and mobile copies](https://gamesradar.com/games/roguelike/vampire-survivors-creator-admits-his-success-was-lucky-amid-a-wave-of-cheap-mobile-knock-offs-for-everyone-else-they-have-to-stand-out-among-the-hundreds) (secondary).
 - SteamCharts, [Vampire Survivors](https://steamcharts.com/app/1794680) — concurrent players, read December 2026.
 - Steam, [store listing](https://store.steampowered.com/app/1794680/) — price, read December 2026.
-- poncle, Steam announcement of the last large update (15 December 2026), in the
+- poncle, Steam announcement of the Final Update and roadmap (15 December 2026), in the
   [announcement feed](https://store.steampowered.com/news/app/1794680).

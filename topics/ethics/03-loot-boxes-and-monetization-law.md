@@ -245,6 +245,7 @@ For an adult paid draw that passes market and store review, disclose the current
 - [Monetization and live ops](../game-design/systems/08-monetization-and-live-ops.md) — compare paid content, virtual currency and other revenue models.
 - [Dark patterns](01-dark-patterns.md) — review promotion, consent and accidental charges.
 - [Minors and wellbeing](04-minors-and-wellbeing.md) — design safeguards for child and teen accounts.
+- [Channels, fees and rules](../../game-monetization/03-channels-fees-and-rules.md) — what stores and payment channels ask and keep.
 
 ## Sources
 

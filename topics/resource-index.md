@@ -3,7 +3,7 @@
 **Reviewed:** 2026-12-20 · **Applies to:** both · **Level:** reference
 
 Use the [decision matrix](../synthesis/decision-matrix.md) to find a reading path for a specific question. This index
-lists the topic, gallery and viral games files. Review dates come from file headers, including this index's own
+lists the topic, gallery, viral games and game monetization files. Review dates come from file headers, including this index's own
 header. Count one entry per top-level bullet in each file's Sources section. An entry can cite several materials, and
 separate entries can draw on the same research, product, or account. Use the count as a bibliography inventory. Assess
 independence and evidence strength in the cited files. Primary entries include original research, firsthand accounts,
@@ -132,6 +132,33 @@ Sources section.
 | [viral-games/experts/11-jonah-berger.md](../viral-games/experts/11-jonah-berger.md) | Jonah Berger | games | expert · researcher | 2026-12-25 | 4 | — |
 | [viral-games/experts/12-duncan-watts.md](../viral-games/experts/12-duncan-watts.md) | Duncan Watts | games | expert · researcher | 2026-12-25 | 6 | — |
 | [viral-games/experts/13-sinan-aral.md](../viral-games/experts/13-sinan-aral.md) | Sinan Aral | games | expert · researcher | 2026-12-25 | 5 | — |
+| [game-monetization/README.md](../game-monetization/README.md) | Game monetization | games | index | 2026-12-25 | 0 | 0 |
+| [game-monetization/01-how-games-earn.md](../game-monetization/01-how-games-earn.md) | How games earn | games | foundation | 2026-12-25 | 0 | 0 |
+| [game-monetization/02-playbook.md](../game-monetization/02-playbook.md) | Playbook: earn from a small game without losing its players | games | practice | 2026-12-25 | 0 | 0 |
+| [game-monetization/03-channels-fees-and-rules.md](../game-monetization/03-channels-fees-and-rules.md) | Channels, fees and rules | games | reference | 2026-12-25 | 57 | — |
+| [game-monetization/04-spread-and-earn.md](../game-monetization/04-spread-and-earn.md) | Spread and earn | games | practice | 2026-12-25 | 0 | 0 |
+| [game-monetization/games/01-jackbox-party-packs.md](../game-monetization/games/01-jackbox-party-packs.md) | Jackbox Party Packs | games | game · how it earned | 2026-12-25 | 5 | — |
+| [game-monetization/games/02-board-game-arena.md](../game-monetization/games/02-board-game-arena.md) | Board Game Arena | games | game · how it earned | 2026-12-25 | 7 | — |
+| [game-monetization/games/03-geoguessr.md](../game-monetization/games/03-geoguessr.md) | GeoGuessr | games | game · how it earned | 2026-12-25 | 4 | — |
+| [game-monetization/games/04-chess-com-and-lichess.md](../game-monetization/games/04-chess-com-and-lichess.md) | chess.com and Lichess | games | game · how it earned | 2026-12-25 | 4 | — |
+| [game-monetization/games/05-ludo-king.md](../game-monetization/games/05-ludo-king.md) | Ludo King | games | game · how it earned | 2026-12-25 | 6 | — |
+| [game-monetization/games/06-monopoly-go.md](../game-monetization/games/06-monopoly-go.md) | Monopoly Go | games | game · how it earned | 2026-12-25 | 3 | — |
+| [game-monetization/games/07-among-us.md](../game-monetization/games/07-among-us.md) | Among Us | games | game · how it earned | 2026-12-25 | 11 | — |
+| [game-monetization/games/08-vampire-survivors.md](../game-monetization/games/08-vampire-survivors.md) | Vampire Survivors | games | game · how it earned | 2026-12-25 | 6 | — |
+| [game-monetization/games/09-threes-and-2048.md](../game-monetization/games/09-threes-and-2048.md) | Threes and 2048 | games | game · how it earned | 2026-12-25 | 10 | — |
+| [game-monetization/games/10-crossy-road.md](../game-monetization/games/10-crossy-road.md) | Crossy Road | games | game · how it earned | 2026-12-25 | 7 | — |
+| [game-monetization/games/11-wordle.md](../game-monetization/games/11-wordle.md) | Wordle | games | game · how it earned | 2026-12-25 | 7 | — |
+| [game-monetization/games/12-dwarf-fortress.md](../game-monetization/games/12-dwarf-fortress.md) | Dwarf Fortress | games | game · how it earned | 2026-12-25 | 7 | — |
+| [game-monetization/experts/01-nicholas-lovell.md](../game-monetization/experts/01-nicholas-lovell.md) | Nicholas Lovell | games | expert · practitioner | 2026-12-25 | 8 | — |
+| [game-monetization/experts/02-will-luton.md](../game-monetization/experts/02-will-luton.md) | Will Luton | games | expert · practitioner | 2026-12-25 | 9 | — |
+| [game-monetization/experts/03-ramin-shokrizade.md](../game-monetization/experts/03-ramin-shokrizade.md) | Ramin Shokrizade | games | expert · practitioner | 2026-12-25 | 7 | — |
+| [game-monetization/experts/04-michail-katkoff.md](../game-monetization/experts/04-michail-katkoff.md) | Michail Katkoff | games | expert · practitioner and data analyst | 2026-12-25 | 6 | — |
+| [game-monetization/experts/05-joost-van-dreunen.md](../game-monetization/experts/05-joost-van-dreunen.md) | Joost van Dreunen | games | expert · data analyst | 2026-12-25 | 8 | — |
+| [game-monetization/experts/06-jake-birkett.md](../game-monetization/experts/06-jake-birkett.md) | Jake Birkett | games | expert · practitioner | 2026-12-25 | 12 | — |
+| [game-monetization/experts/07-torulf-jernstrom.md](../game-monetization/experts/07-torulf-jernstrom.md) | Torulf Jernström | games | expert · practitioner | 2026-12-25 | 4 | — |
+| [game-monetization/experts/08-daniel-cook.md](../game-monetization/experts/08-daniel-cook.md) | Daniel Cook | games | expert · practitioner | 2026-12-25 | 7 | — |
+| [game-monetization/experts/09-david-zendle.md](../game-monetization/experts/09-david-zendle.md) | David Zendle | games | expert · researcher | 2026-12-25 | 7 | — |
+| [game-monetization/experts/10-vineet-kumar.md](../game-monetization/experts/10-vineet-kumar.md) | Vineet Kumar | games | expert · researcher | 2026-12-25 | 5 | — |
 
 ## Consolidated bibliography
 

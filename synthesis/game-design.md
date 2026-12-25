@@ -78,6 +78,15 @@ Check player control and pressure in the [ethics gate](../playbook/04-game-conce
 | Plan for a small team | [Viral games playbook](../viral-games/02-playbook.md) | Check retention, shorten the receiver's path, bring the first players by hand, and prepare for a sudden rise. |
 | Cases and experts | [Viral games index](../viral-games/README.md) | Compare 15 dated cases and 13 advisers, with luck, counter-evidence, and the market each one speaks from. |
 
+### How games earn
+
+| Topic | File | Key concept |
+| --- | --- | --- |
+| Models and figures | [How games earn](../game-monetization/01-how-games-earn.md) | Who pays changes what must be designed; keep filings, company claims and estimates apart. |
+| Plan for a small team | [Monetization playbook](../game-monetization/02-playbook.md) | Start from the income needed, choose one payer, keep a stated part free, test one real sale, set a stop rule. |
+| Earning and invitations | [Spread and earn](../game-monetization/04-spread-and-earn.md) | Keep the price away from the invited player's first play; no case measured the effect on invitations. |
+| Cases and experts | [Game monetization index](../game-monetization/README.md) | Compare 12 dated cases and 10 advisers, plus fees and rules by channel. |
+
 ### Genres
 
 | Topic | File | Key concept |
@@ -129,6 +138,7 @@ Read each path from left to right.
 | Make a production bottleneck readable | [Factorio](../gallery/games/13-factorio.md) → [Economy design](../topics/game-design/systems/03-economy-design.md) | A production-chain test that checks whether players can identify a constraint and verify a change. |
 | Prepare a playtest | [Playcentric design](../topics/game-design/foundations/04-fullerton-playcentric-design.md) → [Playtesting and metrics](../topics/game-design/craft/06-playtesting-and-metrics.md) → [Playtest procedure](../playbook/04-game-concept-procedure.md#9-plan-playtests) → [Playtest plan](../playbook/templates/playtest-plan.md) | Questions, participant criteria, neutral tasks, observation rules, and decisions tied to evidence. |
 | Monetize without exploiting players | [Monetization and live ops](../topics/game-design/systems/08-monetization-and-live-ops.md) → [Proportion matrix](../playbook/01-proportion-matrix.md) → [Monetization and ethics gate](../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) and [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) and [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) where applicable | A revenue model and capacity budget with a trace of spending, refusal, and fair access. |
+| Earn from a small game without losing its players | [Spread and earn](../game-monetization/04-spread-and-earn.md) → one close case in the [game monetization index](../game-monetization/README.md) → [Monetization playbook](../game-monetization/02-playbook.md) → [Channels, fees and rules](../game-monetization/03-channels-fees-and-rules.md) | A payer, a price with the amount left, a public list of what stays free, one test sale, and a stop rule. |
 | Prepare a commercial release | [Indie production and release](../topics/game-design/craft/09-indie-production-and-release.md) → [Release check](../playbook/04-game-concept-procedure.md#release-check) | An audience hypothesis, publishing decision, storefront milestones, and a plan for support and patches. |
 | Give a finished game its best chance to spread | [How games spread](../viral-games/01-how-games-spread.md) → one close case in the [viral games index](../viral-games/README.md) → [Viral games playbook](../viral-games/02-playbook.md) → [Dark patterns](../topics/ethics/01-dark-patterns.md) | One object to send, a counted path to the first action, a list of first players, and a plan for the week it works. |
 

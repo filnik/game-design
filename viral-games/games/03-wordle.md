@@ -1,6 +1,6 @@
 # Wordle
 
-**Reviewed:** 2026-12-25 · **Spread through:** a spoiler-free emoji result grid posted on Twitter · **Team and budget:** one developer with a partner's help on the word list; hosting about $100 a month (TIME, 2022)
+**Reviewed:** 2026-12-25 · **Spread through:** a spoiler-free emoji result grid posted on Twitter · **Team and budget:** one developer with a partner's help on the word list; hosting about $100 a month (TIME, 2022; unverified)
 
 > A free daily word puzzle went from 90 players to millions in about ten weeks at the turn of 2022. A player invented
 > the way of sharing results, and the creator built it in without a link. Copy the shared daily puzzle and the result

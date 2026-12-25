@@ -61,6 +61,7 @@ pass, and a mechanic that fails the ethics checks is dropped, not shipped with a
 | Ethics | Dark patterns, ethical gamification, loot-box and monetization law by jurisdiction, minors and wellbeing | [topics/ethics/](topics/ethics/) |
 | Case studies | 16 apps (including Duolingo, Strava, GitHub, Snapchat Streaks, Starbucks Rewards, and Wikipedia newcomer governance) and 15 games (including Slay the Spire, Stardew Valley, Factorio, Dominion, and Among Us) | [gallery/](gallery/) |
 | Viral games | How 15 games spread (including Wordle, Among Us, Vampire Survivors, and FarmVille as a warning), what 13 practitioners and researchers advise, and a playbook for a small team with the VG checklist | [viral-games/](viral-games/README.md) |
+| Game monetization | How 12 games earned (including Jackbox, Board Game Arena, Among Us, Wordle, and Monopoly Go as a warning), what 10 practitioners and researchers advise, fees and rules by channel, what earning does to invitations, and a playbook with the MO checklist | [game-monetization/](game-monetization/README.md) |
 | Playbook | Proportion matrix by kind of product, the two procedures, the GAM and GD checklists, templates | [playbook/](playbook/) |
 
 Not sure where to look? The [decision matrix](synthesis/decision-matrix.md) maps a symptom ("users drop at day 3",

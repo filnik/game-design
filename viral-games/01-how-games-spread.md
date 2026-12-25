@@ -174,7 +174,8 @@ It* is an open homage to *Sexy Hiking*. The cases differ in credit given and in 
 ### 8. The rise strained servers and people
 
 *Fall Guys* switched matchmaking off on launch day, *Among Us* had struggling servers, and one video kept crashing the
-server of QWOP. Static pages coped: *2048* had no hosting cost and *Wordle* paid about US$100 a month (TIME, 2022).
+server of QWOP. Static pages coped: *2048* had no hosting cost and *Wordle* paid about US$100 a month
+(TIME, 2022; unverified).
 
 Developers of *Among Us*, *Balatro*, *2048*, *Flappy Bird*, *Vampire Survivors*, *Wordle* and *Untitled Goose Game*
 all described stress, exhaustion or pressure during or after the rise.

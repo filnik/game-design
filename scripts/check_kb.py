@@ -17,10 +17,17 @@ VIRAL_GAME_SECTIONS = ["Snapshot", "Timeline", "How it spread", "Design moves", 
                        "What backfired or drew criticism", "Lessons to transfer", "Sources"]
 VIRAL_EXPERT_SECTIONS = ["Who they are", "What they advise", "How to apply it", "Evidence and limits",
                          "Where others disagree", "Related", "Sources"]
-# Path prefix → required sections. A file that matches no prefix needs only the review date.
+MONEY_GAME_SECTIONS = ["Snapshot", "Timeline", "How it earns|How they earn|How they earned", "Design moves",
+                       "What worked", "What backfired or drew criticism", "Effect on spread",
+                       "Lessons to transfer", "Sources"]
+MONEY_EXPERT_SECTIONS = ["Who they are", "What they advise|What the research says", "How to apply it",
+                         "Evidence and limits", "Where others disagree", "Related", "Sources"]
+# Path prefix → required sections, with "|" between accepted headings. A file that matches no prefix needs only the review date.
 TEMPLATES = [("topics/", TOPIC_SECTIONS), ("gallery/", CASE_SECTIONS),
-             ("viral-games/games/", VIRAL_GAME_SECTIONS), ("viral-games/experts/", VIRAL_EXPERT_SECTIONS)]
-CONTENT_FOLDERS = ["topics", "gallery", "viral-games"]
+             ("viral-games/games/", VIRAL_GAME_SECTIONS), ("viral-games/experts/", VIRAL_EXPERT_SECTIONS),
+             ("game-monetization/games/", MONEY_GAME_SECTIONS),
+             ("game-monetization/experts/", MONEY_EXPERT_SECTIONS)]
+CONTENT_FOLDERS = ["topics", "gallery", "viral-games", "game-monetization"]
 LINK = re.compile(r"\]\(([^)\s#]+)(#[^)]*)?\)")
 QUOTE = re.compile(r"“([^”]+)”|\"([^\"]{20,})\"")
 MAX_QUOTE_WORDS = 25
@@ -34,7 +41,8 @@ def check_template(path, text, problems):
     if path.endswith("resource-index.md"):
         return
     expected = next((names for prefix, names in TEMPLATES if path.startswith(prefix)), [])
-    missing = [s for s in expected if s not in sections(text)]
+    found = sections(text)
+    missing = [s for s in expected if not any(name in found for name in s.split("|"))]
     if missing:
         problems.append(f"{path}: missing sections: {', '.join(missing)}")
     if "**Reviewed:**" not in "\n".join(text.splitlines()[:5]):

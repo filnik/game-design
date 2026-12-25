@@ -244,6 +244,8 @@ VG numbers are stable, like the GAM and GD numbers: add new items at the end and
 - [Onboarding and tutorials](../topics/game-design/craft/02-onboarding-and-tutorials.md) — the first minute.
 - [Social and multiplayer](../topics/game-design/systems/07-social-and-multiplayer.md) — rooms and moderation.
 - [Game concept procedure](../playbook/04-game-concept-procedure.md) — before there is a game to spread.
+- [Monetization playbook](../game-monetization/02-playbook.md) — what to charge, and whom.
+- [Spread and earn](../game-monetization/04-spread-and-earn.md) — keep payment from breaking the invitation.
 
 ## Sources
 

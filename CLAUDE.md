@@ -138,6 +138,21 @@ viral-games/                          # How games spread: cases, experts, and a 
     06-mike-rose.md  07-rami-ismail.md  08-emily-greer.md  09-eric-seufert.md  10-andrew-chen.md
     11-jonah-berger.md  12-duncan-watts.md  13-sinan-aral.md
 
+game-monetization/                    # How games earn: cases, experts, a playbook, and what earning does to spread
+  README.md                           # Index of the folder: one line per game and expert
+  01-how-games-earn.md                # What the cases share, money per player, wrong stories, expert disagreements
+  02-playbook.md                      # Steps from income needed to stop rule, ethics gate, MO-01…: checklist
+  03-channels-fees-and-rules.md       # Payment channels, store and portal terms, EU rules (ages fastest)
+  04-spread-and-earn.md               # What each way of earning does to invitations, timing, cost of a free crowd
+  games/                              # 12 cases of how a game earned
+    01-jackbox-party-packs.md  02-board-game-arena.md  03-geoguessr.md  04-chess-com-and-lichess.md
+    05-ludo-king.md  06-monopoly-go.md  07-among-us.md  08-vampire-survivors.md  09-threes-and-2048.md
+    10-crossy-road.md  11-wordle.md  12-dwarf-fortress.md
+  experts/                            # 10 people: what they advise, on what evidence, who disagrees
+    01-nicholas-lovell.md  02-will-luton.md  03-ramin-shokrizade.md  04-michail-katkoff.md
+    05-joost-van-dreunen.md  06-jake-birkett.md  07-torulf-jernstrom.md  08-daniel-cook.md
+    09-david-zendle.md  10-vineet-kumar.md
+
 playbook/
   01-proportion-matrix.md             # Product kind → essential, recommended, overkill, avoid
   02-gamify-procedure.md              # Steps of a gamification design

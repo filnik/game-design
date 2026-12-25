@@ -160,6 +160,65 @@ Named experts or studies, linked.
 ## Sources
 ```
 
+## Game monetization templates
+
+Files live in `game-monetization/games/` (80 to 140 lines) and `game-monetization/experts/` (60 to 110 lines). At least
+five sources per game and four per expert, one of them primary; when a case rests on fewer bulleted entries, each
+entry names several. Every money figure says whether it is a filed account, a company or maker claim, an estimate or a
+press report, gross or net when known, and its year. A worked calculation may use assumed round inputs, each labelled
+as an assumption and never offered as a benchmark.
+
+```markdown
+# <Game>
+
+**Reviewed:** 2026-12-25 · **Earns through:** <ways> · **Who pays:** <payer>
+
+> Two or three sentences: what it sells and the one thing to learn.
+
+## Snapshot
+Maker, platforms, audience, prices and the date read, best revenue figure with its kind.
+
+## Timeline
+Dated rows for the money events.
+
+## How it earns
+What is sold, to whom, what stays free, what is not known. ("How they earn" for two games in one file.)
+
+## Design moves
+Features that carry the model, linked to `topics/`.
+
+## What worked
+Each point with its kind of evidence.
+
+## What backfired or drew criticism
+Price complaints, lost trust, costs, harm, ethics and children.
+
+## Effect on spread
+What a newcomer meets, who pays so that others can join. Mark inferences.
+
+## Lessons to transfer
+Rules for a small team, "Does not transfer when…", what had to be true.
+
+## Sources
+```
+
+```markdown
+# <Name>
+
+**Reviewed:** 2026-12-25 · **Speaks from:** <games, data, research> · **Kind of evidence:** practitioner | data analyst | researcher
+
+> Two or three sentences: who this is and the one idea to take.
+
+## Who they are
+## What they advise
+("What the research says" for a researcher.)
+## How to apply it
+## Evidence and limits
+## Where others disagree
+## Related
+## Sources
+```
+
 ## Shared hypothetical examples
 
 Use these when a file needs a worked example, so the knowledge base reads as one piece. Pick the one or two that fit;
@@ -177,5 +236,5 @@ never attach invented metrics to them.
 ## Links
 
 Link other files with relative paths (`../psychology/01-self-determination-theory.md`). Link only files that exist
-in the [file map](../CLAUDE.md#file-map). Each file in `topics/`, `gallery/` and `viral-games/` should link at
-least two others.
+in the [file map](../CLAUDE.md#file-map). Each file in `topics/`, `gallery/`, `viral-games/` and `game-monetization/`
+should link at least two others.

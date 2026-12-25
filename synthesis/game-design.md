@@ -70,6 +70,14 @@ Check player control and pressure in the [ethics gate](../playbook/04-game-conce
 | Feasibility and cuts | [Prototyping and scope](../topics/game-design/craft/08-prototyping-and-scope.md) | Test the riskiest uncertainty cheaply and use a representative slice to test the pipeline. |
 | Commercial release | [Indie production and release](../topics/game-design/craft/09-indie-production-and-release.md) | Validate the audience, choose a publishing path, and assign owners to the store, launch, and patches. |
 
+### How games spread
+
+| Topic | File | Key concept |
+| --- | --- | --- |
+| Reach and sharing | [How games spread](../viral-games/01-how-games-spread.md) | Separate the object players pass on and the steps to play, which you can design, from the pickup by someone with an audience, which you cannot order. |
+| Plan for a small team | [Viral games playbook](../viral-games/02-playbook.md) | Check retention, shorten the receiver's path, bring the first players by hand, and prepare for a sudden rise. |
+| Cases and experts | [Viral games index](../viral-games/README.md) | Compare 15 dated cases and 13 advisers, with luck, counter-evidence, and the market each one speaks from. |
+
 ### Genres
 
 | Topic | File | Key concept |
@@ -122,6 +130,7 @@ Read each path from left to right.
 | Prepare a playtest | [Playcentric design](../topics/game-design/foundations/04-fullerton-playcentric-design.md) → [Playtesting and metrics](../topics/game-design/craft/06-playtesting-and-metrics.md) → [Playtest procedure](../playbook/04-game-concept-procedure.md#9-plan-playtests) → [Playtest plan](../playbook/templates/playtest-plan.md) | Questions, participant criteria, neutral tasks, observation rules, and decisions tied to evidence. |
 | Monetize without exploiting players | [Monetization and live ops](../topics/game-design/systems/08-monetization-and-live-ops.md) → [Proportion matrix](../playbook/01-proportion-matrix.md) → [Monetization and ethics gate](../playbook/04-game-concept-procedure.md#7-fit-monetization-and-run-the-ethics-gate) → [Ethical gamification](../topics/ethics/02-ethical-gamification.md) and [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) and [Loot-box law](../topics/ethics/03-loot-boxes-and-monetization-law.md) where applicable | A revenue model and capacity budget with a trace of spending, refusal, and fair access. |
 | Prepare a commercial release | [Indie production and release](../topics/game-design/craft/09-indie-production-and-release.md) → [Release check](../playbook/04-game-concept-procedure.md#release-check) | An audience hypothesis, publishing decision, storefront milestones, and a plan for support and patches. |
+| Give a finished game its best chance to spread | [How games spread](../viral-games/01-how-games-spread.md) → one close case in the [viral games index](../viral-games/README.md) → [Viral games playbook](../viral-games/02-playbook.md) → [Dark patterns](../topics/ethics/01-dark-patterns.md) | One object to send, a counted path to the first action, a list of first players, and a plan for the week it works. |
 
 For a review of a build or document, follow the [review procedure](../playbook/04-game-concept-procedure.md#review-mode) with the [game design checklist](../playbook/05-game-design-checklist.md).
 

@@ -47,6 +47,9 @@ A regular group can use shared shorthand in Free Chat to explain the order of si
 Chat lobby, players can use common prompts from the phrase builder without having to type. Test whether a
 player can also express the order of events, uncertainty, and an alibi before the timer expires.
 
+For the two years between release and the 2020 surge, see
+[how Among Us spread](../../viral-games/games/06-among-us.md).
+
 ## What backfired or drew criticism
 
 Willard says the prototype's constant crises were stressful and left too little time to gather clues for

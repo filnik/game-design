@@ -189,6 +189,7 @@ staffing, cadence, and winding down the service.
 - [Playtesting and metrics](06-playtesting-and-metrics.md) for observing whether players understand and enjoy the build.
 - [Design documents](07-design-documents.md) for choosing the pitch and production artifacts.
 - [Monetization and live operations](../systems/08-monetization-and-live-ops.md) for fitting a revenue model and ongoing commitments.
+- [Viral games playbook](../../../viral-games/02-playbook.md) for finding the first players, contacting creators and preparing for a sudden rise.
 
 ## Sources
 

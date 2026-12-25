@@ -142,6 +142,7 @@ a poor fit. Asynchronous solo challenges and private progress can serve players 
 - [Balance](04-balance.md) — test asymmetric matchups and skill bands.
 - [Minors and wellbeing](../../ethics/04-minors-and-wellbeing.md) — design age-appropriate contact and controls.
 - [Strava](../../../gallery/apps/02-strava.md) — examine acknowledgment and comparison in a fitness app.
+- [How games spread](../../../viral-games/01-how-games-spread.md) — see how rooms, turns and group play bring new players, and which invitations to refuse.
 
 ## Sources
 

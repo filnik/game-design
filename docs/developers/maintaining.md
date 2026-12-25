@@ -10,6 +10,7 @@
 | `topics/` | One file per framework or system | By hand, on the topic template |
 | `topics/resource-index.md` | Every file with its review date and source count, shared bibliography | Rebuilt after content changes |
 | `gallery/` | Case studies of apps and games | By hand, on the case study template |
+| `viral-games/` | How games spread: 15 cases, 13 experts, a synthesis, a playbook | By hand, on the viral games templates |
 | `playbook/` | Proportion matrix, procedures, checklists, templates | By hand |
 | `.claude/skills/` | The three skills | By hand |
 | `scripts/check_kb.py` | Structure, link and quotation checks | By hand |
@@ -32,8 +33,9 @@
 
 ## Adding a checklist item
 
-GAM and GD numbers are stable: other files and past audits cite them. Add new items at the end of their group with
-the next free number, and never renumber. A retired item keeps its number with the word "Retired" and the reason.
+GAM, GD and VG numbers are stable: other files and past audits cite them. GAM and GD live in `playbook/`, VG in
+`viral-games/02-playbook.md`. Add new items at the end of their group with the next free number, and never renumber. A
+retired item keeps its number with the word "Retired" and the reason.
 
 ## The review cycle
 
@@ -42,7 +44,10 @@ Every file has a `**Reviewed:**` date. Facts that change get "as of" that date. 
 1. `topics/ethics/03-loot-boxes-and-monetization-law.md` and `topics/ethics/04-minors-and-wellbeing.md`: every six
    months, and whenever a regulator acts. Check each legal status against the official source.
 2. `gallery/`: yearly. Products change their mechanics; record what changed rather than rewriting history.
-3. Other topic files: yearly, or when a major new study or meta-analysis appears.
+3. `viral-games/`: every six months for what ages quickly, that is store and social platform rules, wishlist ratios,
+   player counts and prices; yearly for the rest. When a case changes, check the comparisons in
+   `viral-games/01-how-games-spread.md` that use it.
+4. Other topic files: yearly, or when a major new study or meta-analysis appears.
 
 Update the review date only after checking the whole file, not after a one-line edit.
 

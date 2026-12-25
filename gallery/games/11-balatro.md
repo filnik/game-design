@@ -42,6 +42,8 @@ expanding testing once the systems began to work together. This is the solo deve
 
 The Game Awards' 2024 archive records wins for Best Independent Game, Best Debut Indie, and Best Mobile Game.
 That is evidence of recognition across formats. The awards do not isolate the effect of scoring feedback.
+For the demo, the streamers and the wishlists before launch, see
+[how Balatro spread](../../viral-games/games/13-balatro.md).
 
 ## What backfired or drew criticism
 

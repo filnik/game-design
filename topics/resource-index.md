@@ -3,9 +3,9 @@
 **Reviewed:** 2026-12-20 · **Applies to:** both · **Level:** reference
 
 Use the [decision matrix](../synthesis/decision-matrix.md) to find a reading path for a specific question. This index
-lists the topic and gallery files. Review dates come from file headers, including this index's own header. Count
-one entry per top-level bullet in each file's Sources section. An entry can cite several materials, and separate
-entries can draw on the same research, product, or account. Use the count as a bibliography inventory. Assess
+lists the topic, gallery and viral games files. Review dates come from file headers, including this index's own
+header. Count one entry per top-level bullet in each file's Sources section. An entry can cite several materials, and
+separate entries can draw on the same research, product, or account. Use the count as a bibliography inventory. Assess
 independence and evidence strength in the cited files. Primary entries include original research, firsthand accounts,
 and guidance from its issuing organization or author. Reviews that synthesize earlier findings and secondary reporting
 count toward the total. A dash means the primary-entry count has yet to be recorded. The index has no independent
@@ -101,6 +101,37 @@ Sources section.
 | [gallery/games/13-factorio.md](../gallery/games/13-factorio.md) | Factorio | games | game · factory automation and management simulation | 2026-12-20 | 4 | 3 |
 | [gallery/games/14-dominion.md](../gallery/games/14-dominion.md) | Dominion | games | game · tabletop competitive deckbuilder | 2026-12-20 | 5 | 5 |
 | [gallery/games/15-among-us.md](../gallery/games/15-among-us.md) | Among Us | games | game · multiplayer social deduction party game | 2026-12-20 | 8 | 8 |
+| [viral-games/README.md](../viral-games/README.md) | Viral games | games | index | 2026-12-25 | 0 | 0 |
+| [viral-games/01-how-games-spread.md](../viral-games/01-how-games-spread.md) | How games spread | games | foundation | 2026-12-25 | 0 | 0 |
+| [viral-games/02-playbook.md](../viral-games/02-playbook.md) | Playbook: give a game its best chance to spread | games | practice | 2026-12-25 | 0 | 0 |
+| [viral-games/games/01-flappy-bird.md](../viral-games/games/01-flappy-bird.md) | Flappy Bird | games | game · how it spread | 2026-12-25 | 8 | — |
+| [viral-games/games/02-2048.md](../viral-games/games/02-2048.md) | 2048 | games | game · how it spread | 2026-12-25 | 9 | — |
+| [viral-games/games/03-wordle.md](../viral-games/games/03-wordle.md) | Wordle | games | game · how it spread | 2026-12-25 | 7 | — |
+| [viral-games/games/04-agar-io.md](../viral-games/games/04-agar-io.md) | Agar.io | games | game · how it spread | 2026-12-25 | 9 | — |
+| [viral-games/games/05-suika-game.md](../viral-games/games/05-suika-game.md) | Suika Game | games | game · how it spread | 2026-12-25 | 7 | — |
+| [viral-games/games/06-among-us.md](../viral-games/games/06-among-us.md) | Among Us | games | game · how it spread | 2026-12-25 | 15 | — |
+| [viral-games/games/07-fall-guys.md](../viral-games/games/07-fall-guys.md) | Fall Guys | games | game · how it spread | 2026-12-25 | 12 | — |
+| [viral-games/games/08-lethal-company.md](../viral-games/games/08-lethal-company.md) | Lethal Company | games | game · how it spread | 2026-12-25 | 10 | — |
+| [viral-games/games/09-getting-over-it.md](../viral-games/games/09-getting-over-it.md) | Getting Over It with Bennett Foddy | games | game · how it spread | 2026-12-25 | 9 | — |
+| [viral-games/games/10-gartic-phone.md](../viral-games/games/10-gartic-phone.md) | Gartic Phone | games | game · how it spread | 2026-12-25 | 8 | — |
+| [viral-games/games/11-untitled-goose-game.md](../viral-games/games/11-untitled-goose-game.md) | Untitled Goose Game | games | game · how it spread | 2026-12-25 | 15 | — |
+| [viral-games/games/12-vampire-survivors.md](../viral-games/games/12-vampire-survivors.md) | Vampire Survivors | games | game · how it spread | 2026-12-25 | 14 | — |
+| [viral-games/games/13-balatro.md](../viral-games/games/13-balatro.md) | Balatro | games | game · how it spread | 2026-12-25 | 9 | — |
+| [viral-games/games/14-farmville.md](../viral-games/games/14-farmville.md) | FarmVille | games | game · how it spread | 2026-12-25 | 14 | — |
+| [viral-games/games/15-draw-something.md](../viral-games/games/15-draw-something.md) | Draw Something | games | game · how it spread | 2026-12-25 | 12 | — |
+| [viral-games/experts/01-chris-zukowski.md](../viral-games/experts/01-chris-zukowski.md) | Chris Zukowski | games | expert · data analyst | 2026-12-25 | 10 | — |
+| [viral-games/experts/02-simon-carless.md](../viral-games/experts/02-simon-carless.md) | Simon Carless | games | expert · data analyst | 2026-12-25 | 8 | — |
+| [viral-games/experts/03-derek-lieu.md](../viral-games/experts/03-derek-lieu.md) | Derek Lieu | games | expert · practitioner | 2026-12-25 | 6 | — |
+| [viral-games/experts/04-victoria-tran.md](../viral-games/experts/04-victoria-tran.md) | Victoria Tran | games | expert · practitioner | 2026-12-25 | 7 | — |
+| [viral-games/experts/05-ryan-clark.md](../viral-games/experts/05-ryan-clark.md) | Ryan Clark | games | expert · practitioner | 2026-12-25 | 5 | — |
+| [viral-games/experts/06-mike-rose.md](../viral-games/experts/06-mike-rose.md) | Mike Rose | games | expert · practitioner | 2026-12-25 | 6 | — |
+| [viral-games/experts/07-rami-ismail.md](../viral-games/experts/07-rami-ismail.md) | Rami Ismail | games | expert · practitioner | 2026-12-25 | 10 | — |
+| [viral-games/experts/08-emily-greer.md](../viral-games/experts/08-emily-greer.md) | Emily Greer | games | expert · practitioner | 2026-12-25 | 6 | — |
+| [viral-games/experts/09-eric-seufert.md](../viral-games/experts/09-eric-seufert.md) | Eric Seufert | games | expert · data analyst | 2026-12-25 | 2 | — |
+| [viral-games/experts/10-andrew-chen.md](../viral-games/experts/10-andrew-chen.md) | Andrew Chen | games | expert · practitioner | 2026-12-25 | 5 | — |
+| [viral-games/experts/11-jonah-berger.md](../viral-games/experts/11-jonah-berger.md) | Jonah Berger | games | expert · researcher | 2026-12-25 | 4 | — |
+| [viral-games/experts/12-duncan-watts.md](../viral-games/experts/12-duncan-watts.md) | Duncan Watts | games | expert · researcher | 2026-12-25 | 6 | — |
+| [viral-games/experts/13-sinan-aral.md](../viral-games/experts/13-sinan-aral.md) | Sinan Aral | games | expert · researcher | 2026-12-25 | 5 | — |
 
 ## Consolidated bibliography
 

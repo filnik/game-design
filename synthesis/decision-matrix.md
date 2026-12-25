@@ -98,6 +98,21 @@ Use the dated market and platform references in the linked ethics files to verif
 | Advisors sound alike or repeat the wrong line after translation. | [Voice, bark rules, and localized build review](../topics/game-design/craft/04-narrative-design.md#worked-example) → [UX and accessibility](../topics/game-design/craft/05-ux-and-accessibility.md) |
 | Prepare a playtest with observable success criteria. | [Playcentric design](../topics/game-design/foundations/04-fullerton-playcentric-design.md) → [Playtesting and metrics](../topics/game-design/craft/06-playtesting-and-metrics.md) → [Playtest procedure](../playbook/04-game-concept-procedure.md#9-plan-playtests) → [Playtest plan](../playbook/templates/playtest-plan.md) |
 
+## Games · reach and sharing
+
+| Symptom or task | Files to read in order |
+| --- | --- |
+| Nobody shares my game. | [Check that people stay](../viral-games/02-playbook.md#1-check-that-people-stay) → [What people pass on](../viral-games/01-how-games-spread.md#what-people-pass-on) → [Find what they already send](../viral-games/02-playbook.md#2-find-what-they-already-send) → [Wordle](../viral-games/games/03-wordle.md) for a result or [Gartic Phone](../viral-games/games/10-gartic-phone.md) for a room |
+| My game is out and nobody arrives. | [Bring the first people by hand](../viral-games/02-playbook.md#5-bring-the-first-people-by-hand) → [Chris Zukowski](../viral-games/experts/01-chris-zukowski.md) for Steam or [Emily Greer](../viral-games/experts/08-emily-greer.md) for the web and mobile → [If nothing happens](../viral-games/02-playbook.md#9-if-nothing-happens) |
+| Players invite friends but the friends do not stay. | [Diagnosis table](../viral-games/02-playbook.md#7-measure-honestly) → [Shorten the path for the receiver](../viral-games/02-playbook.md#3-shorten-the-path-for-the-receiver) → [Draw Something](../viral-games/games/15-draw-something.md) → [Onboarding and tutorials](../topics/game-design/craft/02-onboarding-and-tutorials.md) |
+| How do I get streamers to notice a small game? | [Simon Carless](../viral-games/experts/02-simon-carless.md) → [Vampire Survivors](../viral-games/games/12-vampire-survivors.md) and [Balatro](../viral-games/games/13-balatro.md) → [Pitch in five lines](../viral-games/experts/07-rami-ismail.md#how-to-apply-it) → [Safe and legal to show](../viral-games/02-playbook.md#4-make-it-safe-and-legal-to-show) |
+| My trailer or clips get no reaction. | [Derek Lieu](../viral-games/experts/03-derek-lieu.md) → [Ryan Clark](../viral-games/experts/05-ryan-clark.md) → [Untitled Goose Game](../viral-games/games/11-untitled-goose-game.md) |
+| Does my share or invite feature work? | [Measure honestly](../viral-games/02-playbook.md#7-measure-honestly) → [Andrew Chen](../viral-games/experts/10-andrew-chen.md) → [Sinan Aral](../viral-games/experts/13-sinan-aral.md) |
+| Is my invite reward spam? | [Ethics gate for sharing](../viral-games/02-playbook.md#8-ethics-gate) → [FarmVille](../viral-games/games/14-farmville.md) → [Dark patterns](../topics/ethics/01-dark-patterns.md) → [Minors and wellbeing](../topics/ethics/04-minors-and-wellbeing.md) when minors can play |
+| A clone of my game appeared. | [Copies follow](../viral-games/01-how-games-spread.md#7-copies-follow-usually-where-the-original-is-missing) → [2048](../viral-games/games/02-2048.md) and [Vampire Survivors](../viral-games/games/12-vampire-survivors.md) → [Chris Zukowski](../viral-games/experts/01-chris-zukowski.md) on answering with a public demo |
+| My game suddenly got popular and I am alone. | [Prepare for the week it works](../viral-games/02-playbook.md#6-prepare-for-the-week-it-works) → [Strained servers and people](../viral-games/01-how-games-spread.md#8-the-rise-strained-servers-and-people) → [Flappy Bird](../viral-games/games/01-flappy-bird.md) and [Wordle](../viral-games/games/03-wordle.md) → [Patches and support](../topics/game-design/craft/09-indie-production-and-release.md#support-players-and-ship-patches) |
+| Can I plan for my game to go viral? | [Read this before the patterns](../viral-games/01-how-games-spread.md#read-this-before-the-patterns) → [Duncan Watts](../viral-games/experts/12-duncan-watts.md) → [Eric Seufert](../viral-games/experts/09-eric-seufert.md) |
+
 ## Games · loops, balance, and systems
 
 | Symptom or task | Files to read in order |

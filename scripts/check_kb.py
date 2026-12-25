@@ -13,6 +13,14 @@ TOPIC_SECTIONS = ["The idea", "How to apply it", "Worked example", "Evidence and
                   "Common mistakes", "When not to use it", "Related", "Sources"]
 CASE_SECTIONS = ["Snapshot", "Design moves", "What worked", "What backfired or drew criticism",
                  "Lessons to transfer", "Sources"]
+VIRAL_GAME_SECTIONS = ["Snapshot", "Timeline", "How it spread", "Design moves", "What worked",
+                       "What backfired or drew criticism", "Lessons to transfer", "Sources"]
+VIRAL_EXPERT_SECTIONS = ["Who they are", "What they advise", "How to apply it", "Evidence and limits",
+                         "Where others disagree", "Related", "Sources"]
+# Path prefix → required sections. A file that matches no prefix needs only the review date.
+TEMPLATES = [("topics/", TOPIC_SECTIONS), ("gallery/", CASE_SECTIONS),
+             ("viral-games/games/", VIRAL_GAME_SECTIONS), ("viral-games/experts/", VIRAL_EXPERT_SECTIONS)]
+CONTENT_FOLDERS = ["topics", "gallery", "viral-games"]
 LINK = re.compile(r"\]\(([^)\s#]+)(#[^)]*)?\)")
 QUOTE = re.compile(r"“([^”]+)”|\"([^\"]{20,})\"")
 MAX_QUOTE_WORDS = 25
@@ -25,7 +33,7 @@ def sections(text):
 def check_template(path, text, problems):
     if path.endswith("resource-index.md"):
         return
-    expected = CASE_SECTIONS if path.startswith("gallery/") else TOPIC_SECTIONS
+    expected = next((names for prefix, names in TEMPLATES if path.startswith(prefix)), [])
     missing = [s for s in expected if s not in sections(text)]
     if missing:
         problems.append(f"{path}: missing sections: {', '.join(missing)}")
@@ -52,7 +60,7 @@ def check_quotes(path, text, problems):
 
 def main():
     problems = []
-    content = glob.glob("topics/**/*.md", recursive=True) + glob.glob("gallery/**/*.md", recursive=True)
+    content = [p for folder in CONTENT_FOLDERS for p in glob.glob(f"{folder}/**/*.md", recursive=True)]
     # glob skips hidden folders, so the local skills are added by name.
     every_md = [p for p in glob.glob("**/*.md", recursive=True) if not p.startswith("workspace/")]
     every_md += glob.glob(".claude/skills/**/*.md", recursive=True)

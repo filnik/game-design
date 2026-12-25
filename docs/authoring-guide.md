@@ -18,7 +18,10 @@ applications, so a file is judged by one test: could an agent apply it to a real
   the author's own site, the GDC Vault talk, the official documentation or ruling. Secondary sources (press,
   summaries, blogs about the framework) are allowed when no primary one exists, and are marked as secondary.
 - Every source in the list was opened during the review, or is a book cited by author, title, edition and year.
-  Never cite a URL that was not checked. If a claim could not be verified, write "(unverified)" next to it, or drop it.
+  Never cite a URL that was not checked. When a page is blocked or behind a paywall, replace it with another source
+  or leave the fact out: never read it through an archive, a cache or a repost to get around the block. An archived
+  copy is fine when the original no longer exists or its server does not answer; say which in the source, with the
+  date. If a claim could not be verified, write "(unverified)" next to it, or drop it.
 - Every number carries its source and year in the same sentence or table row. Never invent a statistic, a quote, a
   study or a company result, including "illustrative" ones. Invented examples are allowed only when they are
   clearly hypothetical products and carry no fake metrics.
@@ -94,6 +97,69 @@ For games and for apps, as concrete design rules. Say where the lesson does not 
 ## Sources
 ```
 
+## Viral games templates
+
+Files live in `viral-games/games/` (80 to 140 lines) and `viral-games/experts/` (60 to 110 lines). At least five
+sources per game and four per expert, one of them primary. Say for each important statement whether it is a documented
+fact, the creator's account, someone's interpretation or your inference.
+
+```markdown
+# <Game>
+
+**Reviewed:** 2026-12-25 · **Spread through:** <main channel> · **Team and budget:** <if known>
+
+> Two or three sentences: what happened and the one thing to learn from it.
+
+## Snapshot
+Creator, platform, release, price, what a session is, peak figures.
+
+## Timeline
+Dated rows from the first prototype or release to after the peak, with the quiet period.
+
+## How it spread
+What people sent, why, who amplified it and in which order, the newcomer's steps, what was chance.
+
+## Design moves
+Features that made it easy to spread or watch, linked to `topics/` or `gallery/`.
+
+## What worked
+Each point with its kind of evidence.
+
+## What backfired or drew criticism
+Copies, exhaustion, servers, spam, decline, harm.
+
+## Lessons to transfer
+Rules for a small team, "Does not transfer when…", what was luck, and counter-evidence.
+
+## Sources
+```
+
+```markdown
+# <Name>
+
+**Reviewed:** 2026-12-25 · **Speaks from:** <games, data, research> · **Kind of evidence:** practitioner | data analyst | researcher
+
+> Two or three sentences: who this is and the one idea to take.
+
+## Who they are
+Track record, and what they sell or whom they work for.
+
+## What they advise
+Five to eight pieces of advice, each with reason, evidence, date and place.
+
+## How to apply it
+Steps for this month and what each produces.
+
+## Evidence and limits
+What supports it, what contradicts it, platform and years.
+
+## Where others disagree
+Named experts or studies, linked.
+
+## Related
+## Sources
+```
+
 ## Shared hypothetical examples
 
 Use these when a file needs a worked example, so the knowledge base reads as one piece. Pick the one or two that fit;
@@ -111,4 +177,5 @@ never attach invented metrics to them.
 ## Links
 
 Link other files with relative paths (`../psychology/01-self-determination-theory.md`). Link only files that exist
-in the [file map](../CLAUDE.md#file-map). Each file in `topics/` and `gallery/` should link at least two others.
+in the [file map](../CLAUDE.md#file-map). Each file in `topics/`, `gallery/` and `viral-games/` should link at
+least two others.

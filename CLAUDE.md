@@ -125,6 +125,19 @@ gallery/
     06-stardew-valley.md  07-hades.md  08-celeste.md  09-clash-royale.md  10-pokemon-go.md  11-balatro.md
     12-reigns.md  13-factorio.md  14-dominion.md  15-among-us.md
 
+viral-games/                          # How games spread: cases, experts, and a playbook for a small team
+  README.md                           # Index of the folder: one line per game and expert
+  01-how-games-spread.md              # What the cases share, what people pass on, where the experts disagree
+  02-playbook.md                      # Steps from route to measurement, ethics gate, VG-01…: checklist
+  games/                              # 15 cases of how a game spread
+    01-flappy-bird.md  02-2048.md  03-wordle.md  04-agar-io.md  05-suika-game.md  06-among-us.md
+    07-fall-guys.md  08-lethal-company.md  09-getting-over-it.md  10-gartic-phone.md
+    11-untitled-goose-game.md  12-vampire-survivors.md  13-balatro.md  14-farmville.md  15-draw-something.md
+  experts/                            # 13 people: what they advise, on what evidence, who disagrees
+    01-chris-zukowski.md  02-simon-carless.md  03-derek-lieu.md  04-victoria-tran.md  05-ryan-clark.md
+    06-mike-rose.md  07-rami-ismail.md  08-emily-greer.md  09-eric-seufert.md  10-andrew-chen.md
+    11-jonah-berger.md  12-duncan-watts.md  13-sinan-aral.md
+
 playbook/
   01-proportion-matrix.md             # Product kind → essential, recommended, overkill, avoid
   02-gamify-procedure.md              # Steps of a gamification design
